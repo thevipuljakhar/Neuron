@@ -1,6 +1,26 @@
 [
   {
-    "id": "in-76cl6",
+    "id": "in-nlwam",
+    "title": "Morocco fertilizer supplies to India fall as West Asia turmoil disrupts production",
+    "summary": "Morocco's production faces constraints from as West Asia turmoil disrupts sulphuric acid supplies, prompting India to broaden its sourcing even as imports from traditional suppliers decline.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-01T13:31:14.000Z",
+    "region": "India",
+    "category": "Fossil",
+    "link": "https://www.livemint.com/industry/morocco-fertilizer-supplies-to-india-fall-as-west-asia-turmoil-disrupts-production-11796122081871.html"
+  },
+  {
+    "id": "in-a4933",
+    "title": "Khavda grid scare: Adani's Chinese equipment supplier under scrutiny after May failure",
+    "summary": "Equipment supplied by China’s TBEA to Adani Green Energy Ltd’s plants reacted slowly, and sometimes not at all, when the voltage fluctuated rapidly.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-01T06:40:05.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/energy/adani-khavda-grid-disturbance-chinese-firm-tbea-equipment-failure-11796093988953.html"
+  },
+  {
+    "id": "in-vqq5y",
     "title": "Centre nudges states to expand grid capacity to absorb more renewable energy",
     "summary": "The push for expanding transmission infrastructure comes amid growing instances of renewable power generation curtailment, mostly in Rajasthan and Gujarat, due to lack of evacuation capacity.",
     "source": "LiveMint",
@@ -10,7 +30,7 @@
     "link": "https://www.livemint.com/industry/energy/states-to-finalize-transmission-roadmaps-amid-growing-instances-of-renewable-energy-curtailment-11795960874592.html"
   },
   {
-    "id": "in-6esgx",
+    "id": "in-54xp8",
     "title": "Navi Mumbai airport faces crisis? Lufthansa, Emirates among 9 airlines halt cargo flights, says report – here's why",
     "summary": "Nine international airlines have temporarily suspended freighter operations at Navi Mumbai airport, citing cargo-handling capacity, infrastructure and staffing problems, according to a report. The dis...",
     "source": "LiveMint",
@@ -20,7 +40,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/navi-mumbai-airport-faces-crisis-lufthansa-emirates-among-9-airlines-halt-cargo-flights-says-report-heres-why-11795946467340.html"
   },
   {
-    "id": "in-pvet7",
+    "id": "in-rk8os",
     "title": "India's live events market set for packed last leg of the year",
     "summary": "The December quarter could account for up to 35% of the industry’s annual revenue as concerts, festivals and New Year celebrations fuel demand. But rising production costs and a shortage of venues thr...",
     "source": "LiveMint",
@@ -30,93 +50,63 @@
     "link": "https://www.livemint.com/industry/media/indias-live-events-market-set-for-packed-last-leg-of-the-year-11795784384447.html"
   },
   {
-    "id": "in-hy2td",
-    "title": "Haryana, Assam, Gujarat explore listing of state power utilities",
-    "summary": "The Maharashtra government also aims to list the Maharashtra State Electricity Distribution Co. Ltd (MSEDCL) by the end of FY27, says Pankaj Agarwal, secretary in the Union ministry of power.",
-    "source": "LiveMint",
-    "timestamp": "2026-11-28T13:32:02.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/haryana-assam-gujarat-explore-listing-of-state-power-utilities-11795868933240.html"
-  },
-  {
-    "id": "in-0x84j",
-    "title": "CEA allows phased repowering of old wind farms in 33% batches: Check how new rules ease upgrades for developers",
-    "summary": "The CEA reportedly introduced the procedure to provide developers with a practical route to upgrade older sites without requiring a simultaneous plant-wide switch",
-    "source": "LiveMint",
-    "timestamp": "2026-11-28T05:45:46.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/infrastructure/cea-allows-phased-repowering-of-old-wind-farms-in-33-batches-check-how-new-rules-ease-upgrades-for-developers-11795843372985.html"
-  },
-  {
-    "id": "in-szdsa",
-    "title": "Butter, ghee prices may surge as milk fat shortage squeezes supplies",
-    "summary": "The seasonal increase in production has been weaker than expected this year, leaving companies with less milk to replenish their inventories.",
-    "source": "LiveMint",
-    "timestamp": "2026-11-28T00:30:22.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/butter-ghee-prices-may-surge-as-milk-fat-shortage-squeezes-supplies-11795762281778.html"
-  },
-  {
-    "id": "us-3pw6d",
-    "title": "What to Know About the Energy Permitting Overhaul Bill Before US Congress - EnergyNow.com",
-    "summary": "What to Know About the Energy Permitting Overhaul Bill Before US Congress  EnergyNow.com",
+    "id": "us-hdvgd",
+    "title": "Op-Ed: How the US DOE is Laying the Groundwork for Southeast Asia’s Massive Undersea Grid - CleanTechnica",
+    "summary": "Op-Ed: How the US DOE is Laying the Groundwork for Southeast Asia’s Massive Undersea Grid  CleanTechnica",
     "source": "Google News US",
-    "timestamp": "2026-11-30T20:35:28.000Z",
+    "timestamp": "2026-12-01T12:28:10.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUMwcnRYa25zMC16OVVOZzVrdHNrYnpXaGVHcVYyUnFlTVNFUW5ZVFc2SjRVQUNUa1pUYWdkNnl6MGlueEU5RmJjR0ZCSk92OXphM1hwVWZBU0RLdktDa1hqR0ltWHAxZGlnSHRuM2ZmbnQ4aHhUUkpNeVExZlFwaTlxRU5wdnM3eHJHRlJXU2t0TVBCb2twY2EybzNKMVNCclJsemhZQ3Vzdw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUU9VbmQtSlFWZkVtV24xQWI4eFBYUnA2cUlMa2YzODkxVEh1V0ZMX2xDckVidjU5ZVFFYkNVNTdpS3phRnN3SmNCOTRWSXFTdXQ0dGZSWlhnb3dlTWZLU0NiZkZDbkVMWkNXeTFydV9SSUx3NWMyeU5Oa0hqTl9iLVFfZXlWeUlEanZ1dXBVb0tJZ29GekRFX0xPNS1GbzJheGgtOG9zamNIeDQzOW8tYkpxV3ZrWk1JSWVTSTRReGNkdXc?oc=5"
   },
   {
-    "id": "us-r2pje",
-    "title": "After outcry over high utility costs, D.C. poised to pass massive energy bill - The Washington Post",
-    "summary": "After outcry over high utility costs, D.C. poised to pass massive energy bill  The Washington Post",
+    "id": "us-jqx3n",
+    "title": "Renewables Lead Record US Grid Capacity Additions - Wisevoter",
+    "summary": "Renewables Lead Record US Grid Capacity Additions  Wisevoter",
     "source": "Google News US",
-    "timestamp": "2026-11-30T19:00:00.000Z",
+    "timestamp": "2026-12-01T11:35:01.000Z",
     "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHZOUDNGOXRmRVpFcjFvbXA2d2hldFY4ejFZaDBhRUc4VlJYZGVpb2doVXBCc21uTDhuY193WXlpQ1FNb0NNeVBUVXRCTENpemY2SGh2Qk1EN1l6ODNnY2ZsRDIzbVk0MUtwZ2QzeDFyNWthcjRwcmwxNjRtYXNIOG5SbENmS3BPekxmUnQ3cmx5YmVQTm5NYTBoczlya0M2eF8yUjgzMjA1YzR1dTNCSHpHMlJSUFRyZVNuc3UtOU0?oc=5"
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVHJ5NHpLVjRfWDVZNzhSTHhqRm5sUmVwbkpXczNZS2M2RVNKZExUTF9lRHdzYVF2OGM5WXBkTmk5YmJRSEpQbFBfNUl6QWs0U2tEakNtTWZRYW9IdmxqY09tVHpPcGlack9Nc0hmZUFBNGxuOXZGU3JacXpNRHFzSlNSQVFwYjJMRHZMOW9HZw?oc=5"
   },
   {
-    "id": "us-g8ttb",
-    "title": "Elon Musk’s mega data center in West Tennessee connects to TVA power grid - WSMV",
-    "summary": "Elon Musk’s mega data center in West Tennessee connects to TVA power grid  WSMV",
+    "id": "us-o5cmd",
+    "title": "Renewable energy in the US sets a record, 93% of new capacity - KOHA JONË",
+    "summary": "Renewable energy in the US sets a record, 93% of new capacity  KOHA JONË",
     "source": "Google News US",
-    "timestamp": "2026-11-30T18:31:00.000Z",
+    "timestamp": "2026-12-01T11:02:16.000Z",
     "region": "US",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWDY2Nklsbjd3UmkzclJjbFZ0VkJoTUQxWTZSU2duWEthZW9fai1faWFqaFFnSVBMS05VdGNsdExSUjhyaVo3R01iM1h1Q19NQ2xYSHBnallGNndQNWNJMHpNNUlsNXpFNTNfSHEtNzJYODZSNzNMY1EzdnFWVDEwS0Y5V2tRV1NodzBZSQ?oc=5"
+  },
+  {
+    "id": "gl-hpspf",
+    "title": "Green Power Market Growth Accelerated By Technological Advancements - openPR.com",
+    "summary": "Green Power Market Growth Accelerated By Technological Advancements  openPR.com",
+    "source": "Google News Global",
+    "timestamp": "2026-12-01T09:58:27.000Z",
+    "region": "Globe",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnEwTDE0SEJPS0ZDTDhUMFNHQnh2M2pHb1hMdVNQUi1MbFlGZGVXQjgtUXhtV3lPWDNKX0d1bmxFSkJEekU3SmtqbXpVa19xR1BuMXE4U0NROW5MamJyX3lyWE9VUWJXejl1cFFtOWhGSzdzWkFQakhxR2VfSTNqV0xJQ1dJLVV0bktVdkRPb3ZoalRLQmVkS2czRVBhajZN?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNHV5cmtIdTBodkNKaUZaVUNjTFdIMnVEbGJPV245ZGQ3c2VSWkpQaXZ6WFpoV2ZmNENhSnp5TGxhQ3dEVXZmQndGNmlfM0JKVmZ6Y3dPS3R3dFJYdndCR2dhR0l6clUxQ3kwd2hnYWNzTEFKaGJlc1VNMWh2RzhSTUx4UFpyS1g0bjZ2NUhsNFkyazlx?oc=5"
   },
   {
-    "id": "gl-l4whu",
-    "title": "Why is wind power essential to Namibia's emerging green hydrogen industry? - Latest news from Azerbaijan",
-    "summary": "Why is wind power essential to Namibia's emerging green hydrogen industry?  Latest news from Azerbaijan",
+    "id": "gl-lv1ta",
+    "title": "Experts meet in Nakuru to advance green hydrogen in Kenya - Kenya News Agency",
+    "summary": "Experts meet in Nakuru to advance green hydrogen in Kenya  Kenya News Agency",
     "source": "Google News Global",
-    "timestamp": "2026-11-30T19:19:27.000Z",
+    "timestamp": "2026-12-01T08:56:51.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWxmWUdiTjQ5dzQ0MHZpVEd5RlJHY213RXhzM1VyYWVBZmd4RmVEa0w5TFhnYU45RGkzdEQ5T2FuLTdkbzlIbUotZ0ZXWjhDSkNZb0VGbllDdUxhd0IxbVRsbFZhWnZKT3JySTgxak5BanRyLVRNQktCUGhBNXE5UkduUTVIV25uX1lPSXdtYU1HR2VyS2JmcVNB?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYkZIOFJFcmFuVkJfT3U2RlhyQ1p1QWo5a3hlZ1gyZDVjYVJRb2hPYktkNjRxLWN5djRzUFZzR0p1X243el9qODlRNkZzZk0wMERaSVZJbzVsSU9UYUpfU2x6Z1F0UER3VFJsWUZYR1BjVDZ0ZHZIMTRGRFZMS2Fya1M2eTNpeGZDU3p0MlhoRQ?oc=5"
   },
   {
-    "id": "gl-ny882",
-    "title": "Stock Market Week 48/26: RENIXX Rebounds from Low for the Year and Climbs Back Above 1,000 Points – Plug Power and Samsung SDI Post Double-Digit Gains – Nordex Declines - Renewable Energy Industry",
-    "summary": "Stock Market Week 48/26: RENIXX Rebounds from Low for the Year and Climbs Back Above 1,000 Points – Plug Power and Samsung SDI Post Double-Digit Gains – Nordex Declines  Renewable Energy Industry",
+    "id": "gl-ri9av",
+    "title": "Global Solar Market Set To Reach $974.7 Billion By 2031 As Clean Energy Technologies Accelerate - SolarQuarter",
+    "summary": "Global Solar Market Set To Reach $974.7 Billion By 2031 As Clean Energy Technologies Accelerate  SolarQuarter",
     "source": "Google News Global",
-    "timestamp": "2026-11-30T09:05:12.000Z",
+    "timestamp": "2026-12-01T03:59:59.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOVEhUbkdjT1hqa28wZDVUcWJoOVU0eFR5OTc2WGVLR1M0ME1JTHZJSGFuTndFR3J4Qzg3ekxkdWo4T0dOMk10dkhxZ09zc1M1R2hvNkw4OGUwS20zdW85NjRYYlZ4VUI3eVJvc1djMU05NFRLWFhjWU85TEE1YUdYUS1UVzFRT0hoYWhyZHRWNGFSck11bThGSGxGYUd6V24xOXFMX3FEQ1pRXzhfb0c2VnowaHc3bHk5Qnk5UDNJTFU2Zjlkb3o2eVBRNVo4TVFkdncwX1ZWY1hvcWFneDVTcmp5T3NjdnMweEZzMm1nUC1rbUZjYjdDOE5ja0pvc0VrbGIydDdFazYtZUFIWFBxSmZTbm5IMmh0ejBFWUN2OGhHZ0hlbTBWQzkzYnI5U0lTQ19KMDlLUXRncEQxR2FHNWdrUnptMmkxYVREQw?oc=5"
-  },
-  {
-    "id": "gl-1bppe",
-    "title": "IRENA Warns Global Energy Transition Needs Faster Renewable Deployment and USD 256 Trillion Investment by 2050—Report - SolarQuarter",
-    "summary": "IRENA Warns Global Energy Transition Needs Faster Renewable Deployment and USD 256 Trillion Investment by 2050—Report  SolarQuarter",
-    "source": "Google News Global",
-    "timestamp": "2026-11-30T04:22:54.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNlA4bjgxc0xCb2FmY1JXN3Qxa3d6djdwWmsxYmRNa013VlRmcFk0cnhkdmNTdU0tZWgzMnJqUVpJNnU0Yk9ZQTRrcVlMeGhaOW5iZkVlX29lNzVVVTNoUll6LW0zem5CWDBPRGg4Q0piR1ZaTVpzLXBvT0xtNFhsVUFkRjhsM1h0U2h3cURyN3FTLUJmSXhjODdSaXZyNE9IajNHSVhzSWlXTVh2MWxnWWlLVHQzZ2RaM0Z0TGRKQ3VuVE5XYk0zY2RjRWRQdmE2ZUhfUkp5dndlQWc2WVNTbVBjOWZkSHUwenc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0t1UExaaXo0Skd0X203QnhrejVSeEJDekR1cjVaSzNLSVk4OVl5SkdXUXZQcVQ4Y1dsLXpITWFGMDM1TXc1SUl4NWdFcXJLU2NiTEo2LTFJZmlGbV9RNFpxMnVON1Ria3FDT0ZwcXpEcUxWQ294Q3hOZ0lMVnBmZGZCTmgtMkpKaFFEdXdKRzFEdWxYVENTcWkzdE1fdEx2Z0dxbFUyYnZpVUVLR0RHZmU1R1NXM0lVU0xWNFZhbjF2b2VTSnhSTWJoQQ?oc=5"
   }
 ]
