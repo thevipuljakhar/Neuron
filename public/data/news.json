@@ -1,6 +1,6 @@
 [
   {
-    "id": "in-9uids",
+    "id": "in-otqlw",
     "title": "FICCI President Vijay Sankar explains why ‘trained electricians get better salaries than entry-level engineers’",
     "summary": "FICCI President Vijay Sankar said shortages of vocationally skilled workers can lead to trained electricians earning more than entry-level engineers. He attributed the gap to an oversupply of graduate...",
     "source": "LiveMint",
@@ -10,7 +10,7 @@
     "link": "https://www.livemint.com/industry/human-resource/ficci-president-vijay-sankar-explains-why-trained-electricians-get-better-salaries-than-entry-level-engineers-11796389753920.html"
   },
   {
-    "id": "in-py7vw",
+    "id": "in-2dj30",
     "title": "Big on size, short on buyers: Inside India’s  ₹62-trillion bond market trap",
     "summary": "India’s corporate bond market has grown rapidly, but a shortage of willing buyers is keeping companies from tapping its full potential. Why is a bigger market still struggling to find depth?",
     "source": "LiveMint",
@@ -20,7 +20,7 @@
     "link": "https://www.livemint.com/industry/banking/india-62-trillion-corporate-bond-market-liquidity-gap-11796288914517.html"
   },
   {
-    "id": "in-cn5s1",
+    "id": "in-u68e9",
     "title": "Insolvency talent pool entries dwindle even as cases rise",
     "summary": "The latest drop came amid a record cancellation of 207 registrations this fiscal year due to a regulatory crackdown, with the IBBI citing their failure to fulfil the continuing requirement of 'fit and...",
     "source": "LiveMint",
@@ -30,7 +30,7 @@
     "link": "https://www.livemint.com/industry/ip-registrations-ibc-ibbi-bankruptcy-11796210000313.html"
   },
   {
-    "id": "in-2e979",
+    "id": "in-li4xn",
     "title": "Pernod takes India to court amid UK trade standoff",
     "summary": "The India-UK pact, which took effect in July, has been embroiled in a major dispute after Indian investigators rattled the $65 billion alcohol industry, ordering that bulk Scotch concentrates used to...",
     "source": "LiveMint",
@@ -40,27 +40,17 @@
     "link": "https://www.livemint.com/industry/pernod-takes-india-to-court-amid-uk-trade-standoff-11796204093605.html"
   },
   {
-    "id": "us-bu2j0",
-    "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses - CNBC",
-    "summary": "Trump just signed a law to speed up energy projects. What it means for customers and businesses  CNBC\nAmerica Just Passed the Most Important Energy Law in a Generation  Council on Foreign Relations\nHo...",
+    "id": "us-3n7wv",
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses - CNBC",
+    "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses  CNBC\nAmerica Just Passed the Most Important Energy Law in a Generation  Council on Foreign Relations\nHo...",
     "source": "Google News US",
     "timestamp": "2026-12-05T13:54:33.000Z",
     "region": "US",
-    "category": "Renewable",
+    "category": "Grid",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzJ2b0lUSUd2UlBRMUd5TUlaem9jcXNxRFJoMU9jLVFpbE1USGhIWm1mcy1GSUFIVHFaMVl4NHluYTJ2elBoaEY5R0ZTdjEzTUphZlhxUkFBMjBpV2w1RHNSTXhzZmF5elhUMDd4dDQxcW9RYjJYQUVLcnJyM2VDX1paSdIBiAFBVV95cUxQSFRnMGtVNHhzVmhabzl0VzF2RHBFS0hOTE1BY0lyMWN2aU9jQTFVNzJScll2ZmFzTXA3NE94UHlRNWhEdTIzWkpELWhzNWlrS0JPdy1aaEZPM1Fhd1BfTnV1QzdQZnJ0LUpDeFUzRG1GbS1sclVrWlotdTJxbTI5OUFXNlZDcHpl?oc=5"
   },
   {
-    "id": "us-2hv2t",
-    "title": "Not Even Trump Can Stop the Tidal Wave of Solar Energy - Futurism",
-    "summary": "Not Even Trump Can Stop the Tidal Wave of Solar Energy  Futurism",
-    "source": "Google News US",
-    "timestamp": "2026-12-05T12:51:00.000Z",
-    "region": "US",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjBaTDhYYjNBenhwVzQyWVJ0VWUzaHVzRU9fcmNHS0pvQS0xbHZ0NGQ4RGNtOWF5RnNqbWhZaTF3MF9EMWxqYWtzdHVTRXNWMWJtUFdsVDVVR053X2RNd2lQdDdvRWEzWW9SMTBfNm1hRU0zSURpeW5fcHJSUUhvSUlaQ1lwRkNzZ0JPYmhUOHZ2R01ZUFF0OUxBUEg?oc=5"
-  },
-  {
-    "id": "us-50ono",
+    "id": "us-eo4h6",
     "title": "US Power Use to Beat Record Highs in 2026 and 2027 as AI Use Surges, EIA Says - EnergyNow.com",
     "summary": "US Power Use to Beat Record Highs in 2026 and 2027 as AI Use Surges, EIA Says  EnergyNow.com",
     "source": "Google News US",
@@ -70,17 +60,17 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVUxSkl0Q2MzOWVrV21zWHhWZ2lZaHRnRGdsWmxLa0t0VWhjcnFxbjFENEU1Zkhha29fMnR2M2xxeDRJbVFaNEM4Ri1ZUEpIODNpTkJPQm91UUlWbUZxcmI0bWV0bVBxMlg5TGVRVUhSdWdvMUVQS2gxYWVTc1U3aV9JRWlsank3ZUd4T0R2bzJDekZKYWZYMDBGVV9XalRjaGZuQVltMnJiTkdDQlE?oc=5"
   },
   {
-    "id": "gl-92bdw",
-    "title": "India becomes World’s third-largest renewable energy capacity holder: Pralhad Joshi - DD News",
-    "summary": "India becomes World’s third-largest renewable energy capacity holder: Pralhad Joshi  DD News",
-    "source": "Google News Global",
-    "timestamp": "2026-12-04T18:45:32.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVy1JYWJIalpkSV8tUlBSUHN6Z0JSQWpQTm85YXRhaDVTcUQ2TWJYYmc3VkJqQkN0ODZ6amMtRnoyTnh4RW1JVDZTV055WnhRRm4zd0EyVzNXMXRPREtsbDB0aW9PbHZNM3dmZXQ2WHVCTVpDTDMtZ0hQb1pPYlRvUVdETnJuUHhFZWZmbUtqTGd0a2Z3eWNoUEI0cHhBV2dySHdGZ2xzc08tU00?oc=5"
+    "id": "us-vb11o",
+    "title": "COMMENTARY: Grid investment is the next big energy boom - Reuters",
+    "summary": "COMMENTARY: Grid investment is the next big energy boom  Reuters",
+    "source": "Google News US",
+    "timestamp": "2026-12-05T07:15:25.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRyVzN6WDgtUEtrWHh2U2k1SHh5a0RvMjR0cXNJdlRYbE81MVlVUzhhSTBObDJBa3R3X1FXTEl5VlJaVHdnYWd2VUxPTzZJZ2g1Nll1X0ZVS1RkQzBKMy14dWJKREs1WURuVTdoUEhGR0c5MnVTODVQeEd4ZWVIYWVjNWF4RUtVUWZaRDFzckVYRVoxSjhwa2RjVXZyMEplYmNBMTBfMjVLaDdp?oc=5"
   },
   {
-    "id": "gl-t0pro",
+    "id": "gl-phvmc",
     "title": "Renewable Energy Continues to Grow Despite Global Resistance - Impakter",
     "summary": "Renewable Energy Continues to Grow Despite Global Resistance  Impakter",
     "source": "Google News Global",
@@ -90,7 +80,7 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVjYtZWd1Z1YwZGdTcmdORTI5V29tdVBpcEE5RDQwWEpFZUxWWXlwX29UV2NYM1Q2SnVUcFhyMDNocXI4cVl0LWF2elJzOUNsYVNqWXAzcUR2ZTc5V2k2U3NKNDFoVkhYazBlelRjcDFqZUdKTmZVMG54c2VDZjFUZU5qblJoZ1NrLVE?oc=5"
   },
   {
-    "id": "gl-he737",
+    "id": "gl-csjdp",
     "title": "Renewable energy is still growing globally, despite collapse of UN climate talks - Boston Herald",
     "summary": "Renewable energy is still growing globally, despite collapse of UN climate talks  Boston Herald",
     "source": "Google News Global",
@@ -98,5 +88,15 @@
     "region": "Globe",
     "category": "Renewable",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3U1FhRXk2SGMxaDZsT3ZfQVNTN2RJY1g3ZWNfVWtRUkMxRWFYc3dWMHFsMTE2NmNyQzFNMzE1eWhoLXItcmpNQnZsclN2MFFMb0x6WFRhc2FXVFNpVkhHT0VDaUV4WHBXcFRxOGMyZHVXN0pLdEtQWk5VNHYyUQ?oc=5"
+  },
+  {
+    "id": "gl-dgmk4",
+    "title": "Global Renewable Energy Market Shifts Towards Energy Storage And System Integration As Solar Demand Slows In 2026 - SolarQuarter",
+    "summary": "Global Renewable Energy Market Shifts Towards Energy Storage And System Integration As Solar Demand Slows In 2026  SolarQuarter",
+    "source": "Google News Global",
+    "timestamp": "2026-12-03T06:14:01.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2ZqOXZtdnBVVi0yMHJCdHlJV1R2QjZ5aFVIV0tpM2RHc0ZDaEdSaThQMjVqdHFrMFFYSDZfcjUyMElKNjQ1WVY1aXF6SUpWdWVsbXFCRHpIQ3o4UWxOa2pJeG9KYW5GNW9xdXRLcGJyZmd3anJwQXMyZDBDZzdDY0FNNTRCUlAtNE9jYlFrclNpd2o4Q1lJczRKNEVIRVh6Zkdzb29RQVRTM09PWUR1WmRLU0lOdE5sa19Sc1NiendRYWdOVnVYUDNlMU1xMDB1eXhXaUFjU1BNbU9Qem5fVjVHcUg?oc=5"
   }
 ]
