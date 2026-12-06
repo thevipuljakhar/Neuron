@@ -1,6 +1,56 @@
 [
   {
-    "id": "in-otqlw",
+    "id": "in-vbomt",
+    "title": "Mint Explainer | India eases bidding norms: will global oil majors take note?",
+    "summary": "Mint explains the Centre's push for attracting global energy companies by waiving separate financial requirements for foreign partners when the state-owned explorers meet the full net-worth criteria",
+    "source": "LiveMint",
+    "timestamp": "2026-12-06T12:11:33.000Z",
+    "region": "India",
+    "category": "Fossil",
+    "link": "https://www.livemint.com/industry/energy/india-eases-bidding-norms-will-global-oil-majors-take-note-11796535340249.html"
+  },
+  {
+    "id": "in-pqw8w",
+    "title": "World's fastest high-speed train? China's CR450 targets 400 kmph; Delhi-Kanpur journey can take just 1 hour",
+    "summary": "According to a report, China's upcoming high-speed train, CR450 is said to offer higher speed, enhanced safety, energy efficiency, passenger comfort and intelligent operations.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-06T12:00:36.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/infrastructure/worlds-fastest-high-speed-train-chinas-cr450-targets-400-kmph-delhi-kanpur-journey-can-take-just-1-hour-11796552141418.html"
+  },
+  {
+    "id": "in-xqkoa",
+    "title": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol &amp; diesel prices",
+    "summary": "The decision highlights the challenges facing India's energy transition, particularly the need to balance decarbonisation targets with the affordability of essential fuels",
+    "source": "LiveMint",
+    "timestamp": "2026-12-06T11:53:36.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/energy/government-drops-mandatory-10-green-hydrogen-requirement-for-oil-refineries-11796556731178.html"
+  },
+  {
+    "id": "in-agp7u",
+    "title": "Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far",
+    "summary": "Outages related to Standard Chartered were the top reported issues on Downdetector in countries including Singapore and India.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-06T06:53:04.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/banking/standard-chartered-digital-banking-services-hit-by-outages-in-india-singapore-japan-what-we-know-so-far-11796538772969.html"
+  },
+  {
+    "id": "in-bvwwa",
+    "title": "Maharashtra govt launches ‘Devyaan’ service: 340 km water taxi network with 44 routes across 27 locations | Details",
+    "summary": "Maharashtra Chief Minister Devendra Fadnavis has announced a 340-km water taxi network across Mumbai and MMR, with 44 routes and 27 locations. The trial run of India's first electric hydrofoil passeng...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-06T06:25:23.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/infrastructure/maharashtra-govt-launches-devyaan-service-340-km-water-taxi-network-with-44-routes-across-27-locations-details-11796537704013.html"
+  },
+  {
+    "id": "in-bzscm",
     "title": "FICCI President Vijay Sankar explains why ‘trained electricians get better salaries than entry-level engineers’",
     "summary": "FICCI President Vijay Sankar said shortages of vocationally skilled workers can lead to trained electricians earning more than entry-level engineers. He attributed the gap to an oversupply of graduate...",
     "source": "LiveMint",
@@ -10,7 +60,7 @@
     "link": "https://www.livemint.com/industry/human-resource/ficci-president-vijay-sankar-explains-why-trained-electricians-get-better-salaries-than-entry-level-engineers-11796389753920.html"
   },
   {
-    "id": "in-2dj30",
+    "id": "in-hut1p",
     "title": "Big on size, short on buyers: Inside India’s  ₹62-trillion bond market trap",
     "summary": "India’s corporate bond market has grown rapidly, but a shortage of willing buyers is keeping companies from tapping its full potential. Why is a bigger market still struggling to find depth?",
     "source": "LiveMint",
@@ -20,7 +70,7 @@
     "link": "https://www.livemint.com/industry/banking/india-62-trillion-corporate-bond-market-liquidity-gap-11796288914517.html"
   },
   {
-    "id": "in-u68e9",
+    "id": "in-zbrdb",
     "title": "Insolvency talent pool entries dwindle even as cases rise",
     "summary": "The latest drop came amid a record cancellation of 207 registrations this fiscal year due to a regulatory crackdown, with the IBBI citing their failure to fulfil the continuing requirement of 'fit and...",
     "source": "LiveMint",
@@ -30,47 +80,47 @@
     "link": "https://www.livemint.com/industry/ip-registrations-ibc-ibbi-bankruptcy-11796210000313.html"
   },
   {
-    "id": "in-li4xn",
-    "title": "Pernod takes India to court amid UK trade standoff",
-    "summary": "The India-UK pact, which took effect in July, has been embroiled in a major dispute after Indian investigators rattled the $65 billion alcohol industry, ordering that bulk Scotch concentrates used to...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-02T09:38:39.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/pernod-takes-india-to-court-amid-uk-trade-standoff-11796204093605.html"
-  },
-  {
-    "id": "us-3n7wv",
-    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses - CNBC",
-    "summary": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses  CNBC\nAmerica Just Passed the Most Important Energy Law in a Generation  Council on Foreign Relations\nHo...",
+    "id": "us-rj4j0",
+    "title": "‘Potentially revolutionary’: New permitting reform law could reshape US energy landscape - The Hill",
+    "summary": "‘Potentially revolutionary’: New permitting reform law could reshape US energy landscape  The Hill\nAmerica Just Passed the Most Important Energy Law in a Generation  Council on Foreign Relations\nTrump...",
     "source": "Google News US",
-    "timestamp": "2026-12-05T13:54:33.000Z",
+    "timestamp": "2026-12-06T11:00:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzJ2b0lUSUd2UlBRMUd5TUlaem9jcXNxRFJoMU9jLVFpbE1USGhIWm1mcy1GSUFIVHFaMVl4NHluYTJ2elBoaEY5R0ZTdjEzTUphZlhxUkFBMjBpV2w1RHNSTXhzZmF5elhUMDd4dDQxcW9RYjJYQUVLcnJyM2VDX1paSdIBiAFBVV95cUxQSFRnMGtVNHhzVmhabzl0VzF2RHBFS0hOTE1BY0lyMWN2aU9jQTFVNzJScll2ZmFzTXA3NE94UHlRNWhEdTIzWkpELWhzNWlrS0JPdy1aaEZPM1Fhd1BfTnV1QzdQZnJ0LUpDeFUzRG1GbS1sclVrWlotdTJxbTI5OUFXNlZDcHpl?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaFViLVg3OG5XcHdGRGg4WUtzcnd4bzE4ekJva1BhMlBhZ2t3RnMtMi1PLVUzQms4a0lSMW1VUXBnY0lFRmZaN05wblBrZUw0WC04a0w1SjdnYmx2RVN0QU1wRllIU3luS2VIV1FRUUhqTkcxNU5QeGxuU1djb1BrLW8xZTlkc2duVWhuVEh1R2MyQ2MydlNxTjYwanVKVG9RZ0w5VHozYlEyZ1FOREJSdjljVdIBuAFBVV95cUxPdWpKdkdYZ21FRnZRaE03QjZqczFCVFhZS0ZLZ0I0NG80bktEV3lRdEd4WVByRTk1a3VyelRMMW1VT2VxTC1jQVZGZTBac0ItVEJWSDFkRjJ3QjdTWVpJY0NtaW1CdURwd1g5OTBTWE4tQTlmT1FpX3Z1TDRZckRwN295SlVJMktTVmJDR25KbFlXZWJqYVZmbWhaaXcyMTBXZWJ3Z2ptcE5rcDRSR0dNRm1MY1RLakNZ?oc=5"
   },
   {
-    "id": "us-eo4h6",
-    "title": "US Power Use to Beat Record Highs in 2026 and 2027 as AI Use Surges, EIA Says - EnergyNow.com",
-    "summary": "US Power Use to Beat Record Highs in 2026 and 2027 as AI Use Surges, EIA Says  EnergyNow.com",
+    "id": "us-72zl9",
+    "title": "US Regulator Makes ‘Interventionist’ Pivot to Speed Data Centers - EnergyNow.com",
+    "summary": "US Regulator Makes ‘Interventionist’ Pivot to Speed Data Centers  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-05T10:29:45.000Z",
+    "timestamp": "2026-12-05T17:46:47.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVUxSkl0Q2MzOWVrV21zWHhWZ2lZaHRnRGdsWmxLa0t0VWhjcnFxbjFENEU1Zkhha29fMnR2M2xxeDRJbVFaNEM4Ri1ZUEpIODNpTkJPQm91UUlWbUZxcmI0bWV0bVBxMlg5TGVRVUhSdWdvMUVQS2gxYWVTc1U3aV9JRWlsank3ZUd4T0R2bzJDekZKYWZYMDBGVV9XalRjaGZuQVltMnJiTkdDQlE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnd3WmlXcVpnQ1UtYklyTGl4V3pZMVV4cjRXLW5VcnhWcjFTZDBfb1FDZl9qYUp6U19JV0lSb0Nac0YyYXNmUFVMaXNPUlU2ZmFUSjJsLVBYWjRLTS1PaW9XZ3h4Yng3YTM4ZW5kd0xKcnM1ZWdmbzItVzhHcWRiVUNpT2NncTZ3TWFqWTRzZ2hLSFkxcGJrag?oc=5"
   },
   {
-    "id": "us-vb11o",
-    "title": "COMMENTARY: Grid investment is the next big energy boom - Reuters",
-    "summary": "COMMENTARY: Grid investment is the next big energy boom  Reuters",
+    "id": "us-vs3eo",
+    "title": "US Grid’s $1 Trillion Problem Could Equal a $1 Billion Payout for Power CEOs - EnergyNow.com",
+    "summary": "US Grid’s $1 Trillion Problem Could Equal a $1 Billion Payout for Power CEOs  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-05T07:15:25.000Z",
+    "timestamp": "2026-12-05T17:17:28.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRyVzN6WDgtUEtrWHh2U2k1SHh5a0RvMjR0cXNJdlRYbE81MVlVUzhhSTBObDJBa3R3X1FXTEl5VlJaVHdnYWd2VUxPTzZJZ2g1Nll1X0ZVS1RkQzBKMy14dWJKREs1WURuVTdoUEhGR0c5MnVTODVQeEd4ZWVIYWVjNWF4RUtVUWZaRDFzckVYRVoxSjhwa2RjVXZyMEplYmNBMTBfMjVLaDdp?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWFYRC1zQUR3TWNZREZGazVtOWpIYmtBc0NrVUNTNjJEU3VQUEt4MWRHWjhkTGhleTY2WnJmNGczWEFLdmRwZXNpSlZRX19tSEtDa2tGcTV2bE9vX1NxVmtJUnk3YzF0NmtlSjcxblVfYjFMbGx2dmdybzhjWGhQRm5tNm1RckVJT1VnLWpBVF91dF85TlMxbkpHMnc1Nm5zNkI4em1mZw?oc=5"
   },
   {
-    "id": "gl-phvmc",
+    "id": "gl-wahzp",
+    "title": "South Africa and Japan strengthen hydrogen and green ammonia partnership - South African Daily",
+    "summary": "South Africa and Japan strengthen hydrogen and green ammonia partnership  South African Daily",
+    "source": "Google News Global",
+    "timestamp": "2026-12-04T22:45:00.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSVM0M1N1NTJ6Z1QtQTlMbWRmU01tNURMMTh4aGNUZVYtLU45Qk5sSUdCNE12VGFlajV2dU9IWlFRQzFWWVlsaGdaQ2tudUo3U1ZaRU1xQkhkcDNLazZyTnJ2ME1GU1NMLXZ2bm44M0VwTm5DUHp3RUJjbVFKR1NXSTlxQnYxblhCcjVqb3FwVV9mOG9CUE81UEtHMmRaeTFuUGFjOEFlR05BNVlqOEowdzU3MA?oc=5"
+  },
+  {
+    "id": "gl-cvt31",
     "title": "Renewable Energy Continues to Grow Despite Global Resistance - Impakter",
     "summary": "Renewable Energy Continues to Grow Despite Global Resistance  Impakter",
     "source": "Google News Global",
@@ -80,7 +130,7 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVjYtZWd1Z1YwZGdTcmdORTI5V29tdVBpcEE5RDQwWEpFZUxWWXlwX29UV2NYM1Q2SnVUcFhyMDNocXI4cVl0LWF2elJzOUNsYVNqWXAzcUR2ZTc5V2k2U3NKNDFoVkhYazBlelRjcDFqZUdKTmZVMG54c2VDZjFUZU5qblJoZ1NrLVE?oc=5"
   },
   {
-    "id": "gl-csjdp",
+    "id": "gl-3t7if",
     "title": "Renewable energy is still growing globally, despite collapse of UN climate talks - Boston Herald",
     "summary": "Renewable energy is still growing globally, despite collapse of UN climate talks  Boston Herald",
     "source": "Google News Global",
@@ -88,15 +138,5 @@
     "region": "Globe",
     "category": "Renewable",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3U1FhRXk2SGMxaDZsT3ZfQVNTN2RJY1g3ZWNfVWtRUkMxRWFYc3dWMHFsMTE2NmNyQzFNMzE1eWhoLXItcmpNQnZsclN2MFFMb0x6WFRhc2FXVFNpVkhHT0VDaUV4WHBXcFRxOGMyZHVXN0pLdEtQWk5VNHYyUQ?oc=5"
-  },
-  {
-    "id": "gl-dgmk4",
-    "title": "Global Renewable Energy Market Shifts Towards Energy Storage And System Integration As Solar Demand Slows In 2026 - SolarQuarter",
-    "summary": "Global Renewable Energy Market Shifts Towards Energy Storage And System Integration As Solar Demand Slows In 2026  SolarQuarter",
-    "source": "Google News Global",
-    "timestamp": "2026-12-03T06:14:01.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2ZqOXZtdnBVVi0yMHJCdHlJV1R2QjZ5aFVIV0tpM2RHc0ZDaEdSaThQMjVqdHFrMFFYSDZfcjUyMElKNjQ1WVY1aXF6SUpWdWVsbXFCRHpIQ3o4UWxOa2pJeG9KYW5GNW9xdXRLcGJyZmd3anJwQXMyZDBDZzdDY0FNNTRCUlAtNE9jYlFrclNpd2o4Q1lJczRKNEVIRVh6Zkdzb29RQVRTM09PWUR1WmRLU0lOdE5sa19Sc1NiendRYWdOVnVYUDNlMU1xMDB1eXhXaUFjU1BNbU9Qem5fVjVHcUg?oc=5"
   }
 ]
