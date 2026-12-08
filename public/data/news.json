@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-i6b6d",
+    "id": "in-s7nax",
+    "title": "India likely to stick to local solar cell rules as China supply concerns loom",
+    "summary": "Officials believe India's solar cell capacity can meet demand, while developers and integrated makers push for policy stability ahead of January rollout.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-08T00:15:33.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/energy/india-vs-china-solar-cell-module-manufacturing-solar-power-industry-11796634864287.html"
+  },
+  {
+    "id": "in-j41gq",
     "title": "Mint Explainer | India eases bidding norms: will global oil majors take note?",
     "summary": "Mint explains the Centre's push for attracting global energy companies by waiving separate financial requirements for foreign partners when the state-owned explorers meet the full net-worth criteria",
     "source": "LiveMint",
@@ -10,7 +20,7 @@
     "link": "https://www.livemint.com/industry/energy/india-eases-bidding-norms-will-global-oil-majors-take-note-11796535340249.html"
   },
   {
-    "id": "in-879vv",
+    "id": "in-mlsjj",
     "title": "World's fastest high-speed train? China's CR450 targets 400 kmph; Delhi-Kanpur journey can take just 1 hour",
     "summary": "According to a report, China's upcoming high-speed train, CR450 is said to offer higher speed, enhanced safety, energy efficiency, passenger comfort and intelligent operations.",
     "source": "LiveMint",
@@ -20,7 +30,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/worlds-fastest-high-speed-train-chinas-cr450-targets-400-kmph-delhi-kanpur-journey-can-take-just-1-hour-11796552141418.html"
   },
   {
-    "id": "in-8li9b",
+    "id": "in-gv89v",
     "title": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol &amp; diesel prices",
     "summary": "The decision highlights the challenges facing India's energy transition, particularly the need to balance decarbonisation targets with the affordability of essential fuels",
     "source": "LiveMint",
@@ -30,7 +40,7 @@
     "link": "https://www.livemint.com/industry/energy/government-drops-mandatory-10-green-hydrogen-requirement-for-oil-refineries-11796556731178.html"
   },
   {
-    "id": "in-f53lh",
+    "id": "in-jss96",
     "title": "Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far",
     "summary": "Outages related to Standard Chartered were the top reported issues on Downdetector in countries including Singapore and India.",
     "source": "LiveMint",
@@ -40,7 +50,7 @@
     "link": "https://www.livemint.com/industry/banking/standard-chartered-digital-banking-services-hit-by-outages-in-india-singapore-japan-what-we-know-so-far-11796538772969.html"
   },
   {
-    "id": "in-6ef7p",
+    "id": "in-qc7k9",
     "title": "Maharashtra govt launches ‘Devyaan’ service: 340 km water taxi network with 44 routes across 27 locations | Details",
     "summary": "Maharashtra Chief Minister Devendra Fadnavis has announced a 340-km water taxi network across Mumbai and MMR, with 44 routes and 27 locations. The trial run of India's first electric hydrofoil passeng...",
     "source": "LiveMint",
@@ -50,47 +60,37 @@
     "link": "https://www.livemint.com/industry/infrastructure/maharashtra-govt-launches-devyaan-service-340-km-water-taxi-network-with-44-routes-across-27-locations-details-11796537704013.html"
   },
   {
-    "id": "in-2ni39",
-    "title": "FICCI President Vijay Sankar explains why ‘trained electricians get better salaries than entry-level engineers’",
-    "summary": "FICCI President Vijay Sankar said shortages of vocationally skilled workers can lead to trained electricians earning more than entry-level engineers. He attributed the gap to an oversupply of graduate...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-04T14:00:24.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/human-resource/ficci-president-vijay-sankar-explains-why-trained-electricians-get-better-salaries-than-entry-level-engineers-11796389753920.html"
+    "id": "us-fgl4u",
+    "title": "US solar just hit 300 GW. It could double in five years. - Electrek",
+    "summary": "US solar just hit 300 GW. It could double in five years.  Electrek",
+    "source": "Google News US",
+    "timestamp": "2026-12-08T05:01:00.000Z",
+    "region": "US",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEFNcHJrVEJuNTdMcmhPWjFDdGlqQmt6TnFPRHFOMUR2emRLbG1vT0JTbVU4ZUJMSEZwOF9leW1DYnJwcmM5RlJzcTZxM1dMV18yR2JraV9sZWZsb0I3bTl5TGw2Skc1WGxLWGJkQzlLRDliaF9fOWk0ZHMxamptVll0RWNlWUc2UTllSEFoSQ?oc=5"
   },
   {
-    "id": "us-idy7t",
-    "title": "Venezuela puts power grid recovery plan before US energy official - BNamericas",
-    "summary": "Venezuela puts power grid recovery plan before US energy official  BNamericas",
+    "id": "us-2ygpi",
+    "title": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid - Fox News",
+    "summary": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid  Fox News",
     "source": "Google News US",
-    "timestamp": "2026-12-07T18:45:00.000Z",
+    "timestamp": "2026-12-08T00:07:30.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMzlmWEVRNlZkblc3LVZ2UnJMRHREdnFKWkRpbUFfdUdhUzFKNU9neGpYY2FGTWlaX3FxaXhBRDB5U3J2M2I5V3QzSHdPT2lSc1U5cXpETk0xUEE3MnFmWXBEdWZGY2d6cHd2Tmo5TjNtVG1XQ3dlM0EyWkpReXU1N2ZxdjZkRkx4WFhrYlkwTVdhdDRTMWEtNG1lcDVlTzh2RVE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Um9yeEM4c2NsN0J2Z3hKZmpIbTN1LWRNVW1HODZobnc0YlJXbG5DV0ZsVlA2eDJ0V2R2dUlfRmF0ZmNoNXhzeEFybFJOWjlqbmsySk1R?oc=5"
   },
   {
-    "id": "us-9ekej",
-    "title": "Air pollution from data centers' power use linked to premature deaths - Yahoo",
-    "summary": "Air pollution from data centers' power use linked to premature deaths  Yahoo",
+    "id": "us-bmsff",
+    "title": "Air pollution from data centers’ power use linked to premature deaths - The Washington Post",
+    "summary": "Air pollution from data centers’ power use linked to premature deaths  The Washington Post",
     "source": "Google News US",
-    "timestamp": "2026-12-07T12:24:42.000Z",
+    "timestamp": "2026-12-07T20:24:42.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZERwVHR3NHNuVjdDQ19ZcGNMejZORGc5R3BFQ1NSSEZTQXhIYWFUNlZwNkFzbzRZTmluMlBjOHJyRHk1WFpZV1dDb05sTXJuQy1rRUJCQl80M2p1ZTRLUktXZ3BVVXBUZlM3Y1l1TEV1aEp6Z1Z5cHMwS0k0bzJVWVVIQm9WdDAyNzlxbmZJYw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXRoY0J0dVY1d2R0VFpoOVFnOFJmMGVJdHpsV3h3UmZ2MDdDUUNyZ0VwYlpzM3NuMXBGaUFpQlpveWZvLVc3aFlBVzdNVEFQSVhNQ3dNZGxjTVlUNHhXRF9pZFZucHYxTFZjNy1ORTkyOHQ3cmFwX2ZRd2lyREIyUzR0d2N2elVrMVJhakhwUDFCNTVpY1E0TkZuYzZtdk9ULV9XdHR4Z19Lb0Z1eDlZ?oc=5"
   },
   {
-    "id": "us-glxly",
-    "title": "'Stretched to the limit': Heat wave prompts US electrical grid emergency - ABC News - Breaking News, Latest News and Videos",
-    "summary": "'Stretched to the limit': Heat wave prompts US electrical grid emergency  ABC News - Breaking News, Latest News and Videos",
-    "source": "Google News US",
-    "timestamp": "2026-12-07T11:10:30.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWR6SWxnZk5VYWhkc0t2X0RmV1VIS3RPS1ZuTHN5c0tGcmoxcXBJR2t1N0tDS0dhQUNzcFZ3c1NmVVdqN0hFUmdHdGZmMGNlSFFMVG44WnBLbjl4RXlEbDlORGZQQ3Q0TjNkbVF2V3dSOGRHZ09XQ2dRWWNDMWpDd081Q0g2cUZjMFIzV0xTZF93bGhUN19zSFJB0gGfAUFVX3lxTE81RGtaZ1dyZ2t6U1dKc1NKZzg5dm5qNTI1S1h5cmNzNkpCaWVYbGFuZlRWNzM5UmZCSDhaSEhmZlc2Z1luRU4wd3NaRkNJNC1qalpuYXJrWlVCR2tYY3F5WUgxUHZBYjhWc1VvV3hWNjc3QXNfaHdPcVFBVnM4d05vUTJiNUV2SW1xRlA5SWoyRHJPQVltOUdnTlVodWVJYw?oc=5"
-  },
-  {
-    "id": "gl-lx5n1",
+    "id": "gl-cyiyf",
     "title": "Stock Market Week 49/26: RENIXX Extends Recovery – Bloom Energy Gains 34 Percent, Green Plains and Grenergy Strong, XPeng and Daqo New Energy Under Pressure - Renewable Energy Industry",
     "summary": "Stock Market Week 49/26: RENIXX Extends Recovery – Bloom Energy Gains 34 Percent, Green Plains and Grenergy Strong, XPeng and Daqo New Energy Under Pressure  Renewable Energy Industry",
     "source": "Google News Global",
@@ -100,23 +100,23 @@
     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQVGRUSHpRVWpSZXJKdEFmYjg2bDdBajYtWWJad19UbFR0M1dOM3Vob180UXZEY1I5Q2dXcFA2cHFtQ0FTNXZWYW1BdE5HWEdpVWRlUTZMWTZtWGIwQk5JWTk4YXBDQzRsR3FCNHdJMHNmOXdva3l4VFhUMnV0dGZHWXJZSlVFU1RSSEVHZ0NtVFpMRGtUMHVOUmlRaDZiN3NJSHVuM3VST25qZHZZYkdiVkQtRGtqSXdKNWM0MFlWaG1HZEQ5TVJXeVZ5N01CZUVFVm16VERSdDFMXzJZcm92dXpHUjU2V3ozTEtreDBka1A4TGowUFRpY28ybVloclM0UzhZeEphbk0xdkRMVzN1eVpIbExGSTRpUG5obFJubThEUWNZa1ZZSlNkc0JjWk1aUktCWW45T1loZlRUaFE?oc=5"
   },
   {
-    "id": "gl-6vzxl",
-    "title": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 - GlobeNewswire",
-    "summary": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034  GlobeNewswire",
+    "id": "gl-3jz2z",
+    "title": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 at 15.41% CAGR as Energy Storage and Grid Modernization Accelerate the Global Energy Transition | Exclusive Report by The Insight Partners - Yahoo Finance",
+    "summary": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 at 15.41% CAGR as Energy Storage and Grid Modernization Accelerate the Global Energy Transition | Exclusive Report by The Insight Partners  Y...",
     "source": "Google News Global",
-    "timestamp": "2026-12-07T13:17:56.000Z",
+    "timestamp": "2026-12-07T13:17:00.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPaXFkOXpEYmlBaGZGRjl5VWhDMVdDc2pTWG50RUU0Y3RtZlFZVDdkVlF6TWhYOW9hU1Jsb0pXbWxWRGh1ZmxjYlgxeDY1NGhPM1k4ZFBZelFxel9iV0RLZjVSenE0WF9venkyUndSa2dDWXFFRFRFOW9nU3F4ckh1ZlJKaldOMjhwTmVhRGptS0JLbWJ2NEdWcG9WLTE2MHMzMmJ1QktFSl8ydUlWN2NfME1vc05zaENKNkVrZjRSOEJCbDBrdDk0R2pTMmxUVXRDMFFqSWFrd285WUlNQ3JsX1AySHVjdGJLRFpYVjdpWUJtbFBGeldkMy1rRkk4ZUtETWtWQjJHWEJCTmFEeFBiMkxxdVdGeURTSDgtVDd0eGhWZXhBLVhyTmUwU3ViRXpzUndRM1NEREZabWgxVWw5RElYVE5DNkk1QzVzLTR6RGZpMGpTWWh3anZ4LWhZU3VFZDNXN1c0cmZSZ1hI?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLThiY01PSUhnRGdjSmVILUZtNnc5YkVid09zM2p4NjZHcDZLYmtmdWdVc3ZvR1hLdThvS2pZN0RLQVFLcWVmR0dGZFVMTnVnVF8ySFRkSVowT290UTdJMEdyNXM2OGRaUzFwY084ajFQalZBTlVkYjVWakVnTmpsQUhBUUx4OVRRWmx5N1hhZXJNbDg?oc=5"
   },
   {
-    "id": "gl-z9o4u",
-    "title": "SPDA Appoints Ravi Verma as Joint CEO to Strengthen Renewable Energy Policy Advocacy - https://hrtoday.in/",
-    "summary": "SPDA Appoints Ravi Verma as Joint CEO to Strengthen Renewable Energy Policy Advocacy  https://hrtoday.in/",
+    "id": "gl-i7fwd",
+    "title": "Modular Power Converter Units Market To 2035: Data Center and Renewable Energy Demand Drives 7–9% CAGR - News and Statistics - IndexBox",
+    "summary": "Modular Power Converter Units Market To 2035: Data Center and Renewable Energy Demand Drives 7–9% CAGR - News and Statistics  IndexBox",
     "source": "Google News Global",
-    "timestamp": "2026-12-07T12:03:34.000Z",
+    "timestamp": "2026-12-07T10:11:12.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVJNVGdQWjZPU19IMU1wZ2hLUU1vMDVfei0yV3FObTF3eDJGWUlhSjBJSm9laVlNS1JzVFV6V2ZsQWVkX1l4LWtkaGh5VUxDZGpCaFhiejU4QW1uYW9pYWh1Tzk5Z3lCeFRIUkJQeDhxM1B2UlZoYy01NXNjdWFUd1ZoWUVwTTNEZzU1TUFQWDlIT1VTd1VPcUx3Z2RfQmRuZXN3SjRvMA?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSy1hZ1ZyVm1NR1BBZFRNQnRhTk9wSXdUa0dkNGlwVXdHTDNLaFJoTTF3aFFzMFVwVy1OMFlBcjRlYVBUVmlheUNpa05aV0pmZF9WYVowZDlIbVR3ZUwzeGM5RDExeFFsYmlPV2FQbFNRRDJRYW5DZ1VqNXFEUnNINXFFMWFINGsyRXBTMHVRMDVtaVdnV3gtOVJCWWtZXzd4d3JjLXpqZDBFVkowYTJwOFFkWlFUN0dLM0tRTS12WUhOb1E4UlZiWldZZ042VGlVVmhfeFZ3?oc=5"
   }
 ]
