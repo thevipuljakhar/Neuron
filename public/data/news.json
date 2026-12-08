@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-s7nax",
+    "id": "in-5sxn3",
+    "title": "Securing supply chains: the next challenge in India’s energy transition",
+    "summary": "At the Mint Leadership Dialogues in New Delhi, experts said India must secure access to technology, build globally competitive manufacturing capabilities and diversify supply chains to strengthen ener...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-08T12:42:20.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/energy/securing-supply-chains-the-next-challenge-in-india-s-energy-transition-11796635454838.html"
+  },
+  {
+    "id": "in-r9meu",
     "title": "India likely to stick to local solar cell rules as China supply concerns loom",
     "summary": "Officials believe India's solar cell capacity can meet demand, while developers and integrated makers push for policy stability ahead of January rollout.",
     "source": "LiveMint",
@@ -10,113 +20,63 @@
     "link": "https://www.livemint.com/industry/energy/india-vs-china-solar-cell-module-manufacturing-solar-power-industry-11796634864287.html"
   },
   {
-    "id": "in-j41gq",
-    "title": "Mint Explainer | India eases bidding norms: will global oil majors take note?",
-    "summary": "Mint explains the Centre's push for attracting global energy companies by waiving separate financial requirements for foreign partners when the state-owned explorers meet the full net-worth criteria",
-    "source": "LiveMint",
-    "timestamp": "2026-12-06T12:11:33.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/energy/india-eases-bidding-norms-will-global-oil-majors-take-note-11796535340249.html"
-  },
-  {
-    "id": "in-mlsjj",
-    "title": "World's fastest high-speed train? China's CR450 targets 400 kmph; Delhi-Kanpur journey can take just 1 hour",
-    "summary": "According to a report, China's upcoming high-speed train, CR450 is said to offer higher speed, enhanced safety, energy efficiency, passenger comfort and intelligent operations.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-06T12:00:36.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/infrastructure/worlds-fastest-high-speed-train-chinas-cr450-targets-400-kmph-delhi-kanpur-journey-can-take-just-1-hour-11796552141418.html"
-  },
-  {
-    "id": "in-gv89v",
-    "title": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol &amp; diesel prices",
-    "summary": "The decision highlights the challenges facing India's energy transition, particularly the need to balance decarbonisation targets with the affordability of essential fuels",
-    "source": "LiveMint",
-    "timestamp": "2026-12-06T11:53:36.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/energy/government-drops-mandatory-10-green-hydrogen-requirement-for-oil-refineries-11796556731178.html"
-  },
-  {
-    "id": "in-jss96",
-    "title": "Standard Chartered digital banking services hit by outages in India, Singapore, Japan: What we know so far",
-    "summary": "Outages related to Standard Chartered were the top reported issues on Downdetector in countries including Singapore and India.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-06T06:53:04.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/banking/standard-chartered-digital-banking-services-hit-by-outages-in-india-singapore-japan-what-we-know-so-far-11796538772969.html"
-  },
-  {
-    "id": "in-qc7k9",
-    "title": "Maharashtra govt launches ‘Devyaan’ service: 340 km water taxi network with 44 routes across 27 locations | Details",
-    "summary": "Maharashtra Chief Minister Devendra Fadnavis has announced a 340-km water taxi network across Mumbai and MMR, with 44 routes and 27 locations. The trial run of India's first electric hydrofoil passeng...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-06T06:25:23.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/infrastructure/maharashtra-govt-launches-devyaan-service-340-km-water-taxi-network-with-44-routes-across-27-locations-details-11796537704013.html"
-  },
-  {
-    "id": "us-fgl4u",
-    "title": "US solar just hit 300 GW. It could double in five years. - Electrek",
-    "summary": "US solar just hit 300 GW. It could double in five years.  Electrek",
+    "id": "us-xhg48",
+    "title": "Why WA residents are already prepared for power outages, emergencies - The Seattle Times",
+    "summary": "Why WA residents are already prepared for power outages, emergencies  The Seattle Times",
     "source": "Google News US",
-    "timestamp": "2026-12-08T05:01:00.000Z",
-    "region": "US",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEFNcHJrVEJuNTdMcmhPWjFDdGlqQmt6TnFPRHFOMUR2emRLbG1vT0JTbVU4ZUJMSEZwOF9leW1DYnJwcmM5RlJzcTZxM1dMV18yR2JraV9sZWZsb0I3bTl5TGw2Skc1WGxLWGJkQzlLRDliaF9fOWk0ZHMxamptVll0RWNlWUc2UTllSEFoSQ?oc=5"
-  },
-  {
-    "id": "us-2ygpi",
-    "title": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid - Fox News",
-    "summary": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid  Fox News",
-    "source": "Google News US",
-    "timestamp": "2026-12-08T00:07:30.000Z",
+    "timestamp": "2026-12-08T20:49:41.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Um9yeEM4c2NsN0J2Z3hKZmpIbTN1LWRNVW1HODZobnc0YlJXbG5DV0ZsVlA2eDJ0V2R2dUlfRmF0ZmNoNXhzeEFybFJOWjlqbmsySk1R?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGVza0Q2MVJBQVhnYVpMcnZEVHhDT0c1NTRsN2RPZzhBT1NEcHN5WWNxQ043akpNbVY4VW84NUtXMTJJNFU2UWtTQzRpVWJRUEJBRUx5Z3JaQk9WYm5RUVdwS1lwWTFxS2VpdUhaRGJIVTZvOGJSa25VTnNvdjc5NjNPc1lTM0NPdDA3Ylh2c2RLd3YxY3VlRGExV0JqNlN4RjZGdkhaUVMtQQ?oc=5"
   },
   {
-    "id": "us-bmsff",
-    "title": "Air pollution from data centers’ power use linked to premature deaths - The Washington Post",
-    "summary": "Air pollution from data centers’ power use linked to premature deaths  The Washington Post",
+    "id": "us-4n40o",
+    "title": "A Transformer Shortage Threatens the Age of Electricity - Carnegie Endowment for International Peace",
+    "summary": "A Transformer Shortage Threatens the Age of Electricity  Carnegie Endowment for International Peace",
     "source": "Google News US",
-    "timestamp": "2026-12-07T20:24:42.000Z",
+    "timestamp": "2026-12-08T18:32:59.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXRoY0J0dVY1d2R0VFpoOVFnOFJmMGVJdHpsV3h3UmZ2MDdDUUNyZ0VwYlpzM3NuMXBGaUFpQlpveWZvLVc3aFlBVzdNVEFQSVhNQ3dNZGxjTVlUNHhXRF9pZFZucHYxTFZjNy1ORTkyOHQ3cmFwX2ZRd2lyREIyUzR0d2N2elVrMVJhakhwUDFCNTVpY1E0TkZuYzZtdk9ULV9XdHR4Z19Lb0Z1eDlZ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMTRja01vXy1sQVUtUWxGczB6RS1wdTZLeWJ4N3JoX3ZyNUR1Zy1vY0hVRWNGQkYtTkYwMk1fWDV4SGcyZHZ6YkV2T3JvSW13MUZEUWNvSjVOS1NCUjRBcUZjWGQ4WTRaLUQ0dlpPX2RSQlVuX0pONXljZFJMcUJyQ2cybExxaEV2eG9yUFRYVEVXeDNqWG5aTGpwNURsN2lwQjFCUw?oc=5"
   },
   {
-    "id": "gl-cyiyf",
-    "title": "Stock Market Week 49/26: RENIXX Extends Recovery – Bloom Energy Gains 34 Percent, Green Plains and Grenergy Strong, XPeng and Daqo New Energy Under Pressure - Renewable Energy Industry",
-    "summary": "Stock Market Week 49/26: RENIXX Extends Recovery – Bloom Energy Gains 34 Percent, Green Plains and Grenergy Strong, XPeng and Daqo New Energy Under Pressure  Renewable Energy Industry",
-    "source": "Google News Global",
-    "timestamp": "2026-12-07T14:16:03.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQVGRUSHpRVWpSZXJKdEFmYjg2bDdBajYtWWJad19UbFR0M1dOM3Vob180UXZEY1I5Q2dXcFA2cHFtQ0FTNXZWYW1BdE5HWEdpVWRlUTZMWTZtWGIwQk5JWTk4YXBDQzRsR3FCNHdJMHNmOXdva3l4VFhUMnV0dGZHWXJZSlVFU1RSSEVHZ0NtVFpMRGtUMHVOUmlRaDZiN3NJSHVuM3VST25qZHZZYkdiVkQtRGtqSXdKNWM0MFlWaG1HZEQ5TVJXeVZ5N01CZUVFVm16VERSdDFMXzJZcm92dXpHUjU2V3ozTEtreDBka1A4TGowUFRpY28ybVloclM0UzhZeEphbk0xdkRMVzN1eVpIbExGSTRpUG5obFJubThEUWNZa1ZZSlNkc0JjWk1aUktCWW45T1loZlRUaFE?oc=5"
+    "id": "us-71lz8",
+    "title": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid - Fox Business",
+    "summary": "Chevron CEO says new permitting law will make it easier to build infrastructure, upgrade power grid  Fox Business",
+    "source": "Google News US",
+    "timestamp": "2026-12-08T18:05:02.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMWEwYmtaLTMwdGIxekNIbnQtbng5Y19FTkJDNHAyMG1SOWRHQ0ZObXE2bmx5QjR4dFdTb1lEWU1ZXy00M2llZlNrTjZWbVJrdVg3VmV6MWtQOGM?oc=5"
   },
   {
-    "id": "gl-3jz2z",
-    "title": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 at 15.41% CAGR as Energy Storage and Grid Modernization Accelerate the Global Energy Transition | Exclusive Report by The Insight Partners - Yahoo Finance",
-    "summary": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 at 15.41% CAGR as Energy Storage and Grid Modernization Accelerate the Global Energy Transition | Exclusive Report by The Insight Partners  Y...",
+    "id": "gl-qtfde",
+    "title": "Low-carbon energy: market trends and risk insights - Allianz Commercial",
+    "summary": "Low-carbon energy: market trends and risk insights  Allianz Commercial",
     "source": "Google News Global",
-    "timestamp": "2026-12-07T13:17:00.000Z",
+    "timestamp": "2026-12-08T22:56:23.000Z",
     "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLThiY01PSUhnRGdjSmVILUZtNnc5YkVid09zM2p4NjZHcDZLYmtmdWdVc3ZvR1hLdThvS2pZN0RLQVFLcWVmR0dGZFVMTnVnVF8ySFRkSVowT290UTdJMEdyNXM2OGRaUzFwY084ajFQalZBTlVkYjVWakVnTmpsQUhBUUx4OVRRWmx5N1hhZXJNbDg?oc=5"
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0U5YlhsT3hKNWZQVXFhSEQ4aGxXdkhkSU44SFFlaHB4NmFjZ3VoMUlzUkN1dWQzTm9udF9hay0wSDdXWlNGMk1wQmkzenF5M0s4dmJEcG56WGx6S3JHRkl0SlVpblpCaEVnSk1ZWjBfclNpajByZFNkeTVVdmdDYU9VeTQtZw?oc=5"
   },
   {
-    "id": "gl-i7fwd",
-    "title": "Modular Power Converter Units Market To 2035: Data Center and Renewable Energy Demand Drives 7–9% CAGR - News and Statistics - IndexBox",
-    "summary": "Modular Power Converter Units Market To 2035: Data Center and Renewable Energy Demand Drives 7–9% CAGR - News and Statistics  IndexBox",
+    "id": "gl-c410j",
+    "title": "Inside Washington’s New ‘Energy Dominance’ Strategy - Are The Democrats On Board? - The Friday Times",
+    "summary": "Inside Washington’s New ‘Energy Dominance’ Strategy - Are The Democrats On Board?  The Friday Times",
     "source": "Google News Global",
-    "timestamp": "2026-12-07T10:11:12.000Z",
+    "timestamp": "2026-12-08T19:50:46.000Z",
     "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSy1hZ1ZyVm1NR1BBZFRNQnRhTk9wSXdUa0dkNGlwVXdHTDNLaFJoTTF3aFFzMFVwVy1OMFlBcjRlYVBUVmlheUNpa05aV0pmZF9WYVowZDlIbVR3ZUwzeGM5RDExeFFsYmlPV2FQbFNRRDJRYW5DZ1VqNXFEUnNINXFFMWFINGsyRXBTMHVRMDVtaVdnV3gtOVJCWWtZXzd4d3JjLXpqZDBFVkowYTJwOFFkWlFUN0dLM0tRTS12WUhOb1E4UlZiWldZZ042VGlVVmhfeFZ3?oc=5"
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmhXNXpaYlJ0aVhaRjV6WkhjODJZLUg2OFQzY2ZWU1FpaWpQTXZGdmc5MWVGejhTODZsMnB6MU5UWERuR1dIRmYtVm84VUlSQ3NacXc1UXA1TDR1VGd0SUg1Mno4ZTQtMTdLdEpSa2s4VVdBd1Q1cllBVl9JOUNFaUpYZjQwWHVSLXZXZnN3eERLUWFnMmQ5ckVNMGMybGpRVXY3d0R0T0J1Mmg3?oc=5"
+  },
+  {
+    "id": "gl-edbxg",
+    "title": "AI-Powered Green Energy Solution from Yalong River and Huawei Wins Global Sustainable Industrial AI Award 2026 - IndexBox",
+    "summary": "AI-Powered Green Energy Solution from Yalong River and Huawei Wins Global Sustainable Industrial AI Award 2026  IndexBox",
+    "source": "Google News Global",
+    "timestamp": "2026-12-08T12:30:51.000Z",
+    "region": "Globe",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3YwWE9xNF9fS2pMMFRGN0t5LVN2bHRJZDFnRHVUajJibFhkR2JLNkpvQnI5aUU3bUliRG5mcW9zTC1SS1M1WVBoRGtiQ0xUWWpwRS1GVGRTc2g0Wld4eUV1eXVWWWpXU1hMTkNjVk9wbjhkdU1wcl9ERVhFNGd2TjJjSmJaYTNZaUZNVkpjRzFjWWdyazc4MHBGemFJUTFhek5CYm1wU201QXBvSUdaQXRMbUU2VWROakR3R19yeGgxSno2aDhmX0FRUGJ0SGZZakNfbkxhZw?oc=5"
   }
 ]
