@@ -1,6 +1,26 @@
 [
   {
-    "id": "in-304ty",
+    "id": "in-m64g6",
+    "title": "No Wi-Fi for hours? Will your broadband company have to pay you under TRAI's new rules?",
+    "summary": "TRAI has introduced new rules for wired broadband outages, including repair-time benchmarks and reporting requirements. Will customers get compensation?",
+    "source": "LiveMint",
+    "timestamp": "2026-12-09T15:51:00.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/telecom/no-wi-fi-for-hours-will-your-broadband-company-have-to-pay-you-under-trais-new-rules-11796823773488.html"
+  },
+  {
+    "id": "in-61jpy",
+    "title": "BaRupOn-IRP wins draw of lots over Coal India for most rare earth magnet raw material supplies",
+    "summary": "Both bidders sought zero sales-based incentives, triggering a tie-breaker draw of lots for annual rare earth oxide allocations from IREL.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-09T12:30:36.000Z",
+    "region": "India",
+    "category": "Fossil",
+    "link": "https://www.livemint.com/industry/manufacturing/barupon-irp-coal-india-rare-earth-magnet-raw-material-draw-of-lots-11796796418419.html"
+  },
+  {
+    "id": "in-ikicf",
     "title": "For rare earth scheme winners, the trophy is input security",
     "summary": "After Coal India and Prozeal, the selection of the BaRupOn-IRP consortium has pushed ReNew and Midwest Energy down from third and fourth to the fourth and fifth positions, respectively, the document s...",
     "source": "LiveMint",
@@ -10,7 +30,7 @@
     "link": "https://www.livemint.com/industry/energy/india-rare-earth-scheme-policy-coal-india-prozeal-renew-midwest-energy-11796721581685.html"
   },
   {
-    "id": "in-kqjju",
+    "id": "in-a5iq9",
     "title": "Securing supply chains: the next challenge in India’s energy transition",
     "summary": "At the Mint Leadership Dialogues in New Delhi, experts said India must secure access to technology, build globally competitive manufacturing capabilities and diversify supply chains to strengthen ener...",
     "source": "LiveMint",
@@ -20,7 +40,7 @@
     "link": "https://www.livemint.com/industry/energy/securing-supply-chains-the-next-challenge-in-india-s-energy-transition-11796635454838.html"
   },
   {
-    "id": "in-6j7aq",
+    "id": "in-yr8ee",
     "title": "India likely to stick to local solar cell rules as China supply concerns loom",
     "summary": "Officials believe India's solar cell capacity can meet demand, while developers and integrated makers push for policy stability ahead of January rollout.",
     "source": "LiveMint",
@@ -30,63 +50,63 @@
     "link": "https://www.livemint.com/industry/energy/india-vs-china-solar-cell-module-manufacturing-solar-power-industry-11796634864287.html"
   },
   {
-    "id": "us-nn76i",
-    "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah - Canary Media",
-    "summary": "Hotbed: The future of US geothermal energy is emerging in rural Utah  Canary Media",
+    "id": "us-l042y",
+    "title": "Canada’s Pembina Advances Gas-Fired Data Center Project - EnergyNow.com",
+    "summary": "Canada’s Pembina Advances Gas-Fired Data Center Project  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-09T08:30:00.000Z",
+    "timestamp": "2026-12-09T21:04:50.000Z",
     "region": "US",
     "category": "Fossil",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOGY0bktRR2lQX0dnbHpQT0EzUmc2a0paeGZGdm03cWljalpCdnlmUWU0ZTE5Qmx1dGFTTlhKWFJCeWlZbVFYTGhKNE5iOFZNWXFCMzVKNGFENThBMEZNOHJkTjBKZEp6NnRYM01xZXZocjE5ZzZ1TG1oVFR3X0VGYlRBLXpneTg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWhUODk4R0FKYWFkRGlrQTN0STlUdTFFUlRrQjJwcEtMOUNCNGRDXzhjaHkwdm1SYWp2Zk4wVnVxSG1CbUhYczFSUkVQN2E0Nkl2cm04QVBxMUdsN185RFpqbnN2NTFSbGNSYkNabjdhZFdzWWFJZXdBX1ZKcjhkeWtoQU4ydlduQjItZExR?oc=5"
   },
   {
-    "id": "us-7thyl",
-    "title": "Cuba Plunges into Darkness as Electric Grid Collapses - EnergyNow.com",
-    "summary": "Cuba Plunges into Darkness as Electric Grid Collapses  EnergyNow.com",
+    "id": "us-e0qqp",
+    "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction - POWER Magazine",
+    "summary": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction  POWER Magazine",
     "source": "Google News US",
-    "timestamp": "2026-12-09T00:24:27.000Z",
+    "timestamp": "2026-12-09T18:57:55.000Z",
+    "region": "US",
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVNtM21VZlc1T0t4WTBtcWh0TWI2RTZXb3lRV2lDTGFVMzBKY3ExUDE3MXlxSzR2eUE4Z0JDUXhxLTBuNDFoMnZRSXpGb3RYd3JCNTFfNnlZMFZ3OG9PUDRRbEZjdTdQd2NxZGVtOEZEVnZraU5HLW9rcG5ibHljMk5rU2NLODZ0b2Q5cHZsMFdyVndIWDVEb3NnWmpGckljVUdyQXdDM0FHV2ZoZzhZc3d1SldyNnUxN2V4emZpSERvUFVnQ2c?oc=5"
+  },
+  {
+    "id": "us-42fu1",
+    "title": "Former Trump FEMA official stresses power grid resilience - The Hill",
+    "summary": "Former Trump FEMA official stresses power grid resilience  The Hill",
+    "source": "Google News US",
+    "timestamp": "2026-12-09T15:40:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEQxRUhFOC1kOGVNRDU2VEFRcU02VTNFYlJoblF3TW0ya01SRF9kbXNWbWh0T0Zqbnh4NVhJZElZZ3Jic3NoR0QzLV8zb0c2UWQyeHlhbTkyUHh6MTNFQnRieUFld29mc2FmMHRpUVBKYW9CaHRMbUJmR0twVXZnOEtUNHJjcjl6TnRyag?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekRrQ2xoVldmM0F1ZkEyMThyXzliQmxjeDNwd2pWSUNCY0ZTRHlpTG5XUXpPNk93VXRudFg3cm80VVJtVkp6Mm0xSlpjOVQ2WlhQRFJCMFlWd1RKTUVZYTRISnZKMlFfTjBxeGtqbk5lU2dhRXBQUXZ0d2laNndPVEdVRnZlNXhiUXBrS25fc2ljZjRxZVHSAZsBQVVfeXFMTVExT0JwVUd5QkhNTGphbEk5eXFpNVoyU2VPa01PbGdjLWNXRHdybnEwc2NfRFNQNTc4VzJQeXRTcmlKRXp5UGpoby1ZdVVEb0FldU9pUDEzLUNKV0pqTDZmUnR2UjlqMHNoMERzZ1hjV0hfMXJOQnpDeDdLM3Zha1hVWmtaN1Z2b2NyMTlLNzBLZklNN1BlT0w1M3c?oc=5"
   },
   {
-    "id": "us-nx1wt",
-    "title": "EYEING MORE: Chevron Eyes More Deals to Power US Data Centers - EnergyNow.com",
-    "summary": "EYEING MORE: Chevron Eyes More Deals to Power US Data Centers  EnergyNow.com",
-    "source": "Google News US",
-    "timestamp": "2026-12-09T00:24:03.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUpidFR4a2x3cWVINllXNFJRZzlnT1UzVUJBUnBEMXRjSnpoeUx0VkdQbHh3WXdpSWZIcjdEd3Fyb0ZVbzZSLXZUM3ZyTDlmWC1sdEN4YlBsT1JvMlZfMDZ5c0s5djFzVkxTMUJSUVBvd2x4cWxpeHV5dnJOMmtOeTYwZ1lzZw?oc=5"
-  },
-  {
-    "id": "gl-hnw3e",
-    "title": "Low-carbon energy: market trends and risk insights - Allianz Commercial",
-    "summary": "Low-carbon energy: market trends and risk insights  Allianz Commercial",
+    "id": "gl-dwfin",
+    "title": "Renewable Energy Growth: Power Market Trends and (Re)Insurance risks - Beinsure",
+    "summary": "Renewable Energy Growth: Power Market Trends and (Re)Insurance risks  Beinsure",
     "source": "Google News Global",
-    "timestamp": "2026-12-08T22:56:24.000Z",
-    "region": "Globe",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR0U5YlhsT3hKNWZQVXFhSEQ4aGxXdkhkSU44SFFlaHB4NmFjZ3VoMUlzUkN1dWQzTm9udF9hay0wSDdXWlNGMk1wQmkzenF5M0s4dmJEcG56WGx6S3JHRkl0SlVpblpCaEVnSk1ZWjBfclNpajByZFNkeTVVdmdDYU9VeTQtZw?oc=5"
-  },
-  {
-    "id": "gl-xn6c7",
-    "title": "Inside Washington’s New ‘Energy Dominance’ Strategy - Are The Democrats On Board? - The Friday Times",
-    "summary": "Inside Washington’s New ‘Energy Dominance’ Strategy - Are The Democrats On Board?  The Friday Times",
-    "source": "Google News Global",
-    "timestamp": "2026-12-08T19:50:46.000Z",
-    "region": "Globe",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmhXNXpaYlJ0aVhaRjV6WkhjODJZLUg2OFQzY2ZWU1FpaWpQTXZGdmc5MWVGejhTODZsMnB6MU5UWERuR1dIRmYtVm84VUlSQ3NacXc1UXA1TDR1VGd0SUg1Mno4ZTQtMTdLdEpSa2s4VVdBd1Q1cllBVl9JOUNFaUpYZjQwWHVSLXZXZnN3eERLUWFnMmQ5ckVNMGMybGpRVXY3d0R0T0J1Mmg3?oc=5"
-  },
-  {
-    "id": "gl-0rn16",
-    "title": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 at 15.41% CAGR as Energy Storage and Grid Modernization Accelerate the Global Energy Transition | Exclusive Report by The Insight Partners - Yahoo Finance",
-    "summary": "Renewable Energy Market to Reach US$ 5.72 Trillion by 2034 at 15.41% CAGR as Energy Storage and Grid Modernization Accelerate the Global Energy Transition | Exclusive Report by The Insight Partners  Y...",
-    "source": "Google News Global",
-    "timestamp": "2026-12-07T13:17:00.000Z",
+    "timestamp": "2026-12-09T18:20:47.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLThiY01PSUhnRGdjSmVILUZtNnc5YkVid09zM2p4NjZHcDZLYmtmdWdVc3ZvR1hLdThvS2pZN0RLQVFLcWVmR0dGZFVMTnVnVF8ySFRkSVowT290UTdJMEdyNXM2OGRaUzFwY084ajFQalZBTlVkYjVWakVnTmpsQUhBUUx4OVRRWmx5N1hhZXJNbDg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFFVWDR3eGhTQ3RGZWQ4Z2ZpR2ZsQldmVTZJZzcwT2s0VHprT0w3S1AwcS1rclRpUFo3VW44b0FhbHE4VkxqR1FVQTcwelFOVmxaNnBVMHpvUmhDNC1tSXUyWFhZTWx2amhIR3dCaHNpTzFnOEhKeGdYOThhYUhDZzFJOWcycm9wS1hHOEROVjA?oc=5"
+  },
+  {
+    "id": "gl-6fxhq",
+    "title": "Mica Insulation Sheets Market To 2035: Electronics and Renewable Energy Drive Growth - News and Statistics - IndexBox",
+    "summary": "Mica Insulation Sheets Market To 2035: Electronics and Renewable Energy Drive Growth - News and Statistics  IndexBox",
+    "source": "Google News Global",
+    "timestamp": "2026-12-09T15:01:21.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaDVZczM5MXVnbHo4amVPY3ltMlFGTzVfQW5OcjBaRnIzdDZYUmJIeWh6OWVQWC1IWUFFS055TjBpbTVRcVI3U2FGdjVYSk5fZjVyQk1qUENXbHUwVm9rWWV0a3l1ZXZrcHJ1N2JTTDNJNkVibVp2YVB2TkZHQjh3SHBtSldzb0tveXlDb0VmTk1SOVJfUEZiQW9SNnc2MDJ4MlNJQVFoTU91YjB6UjNOSmkzNHRFWnJlT3FxU1Q2eUtnMkZvQ3d6RFBKalJLNnlkMlFJWg?oc=5"
+  },
+  {
+    "id": "gl-asyyg",
+    "title": "Renewable energy insurers face mounting climate and accumulation risks - Beinsure",
+    "summary": "Renewable energy insurers face mounting climate and accumulation risks  Beinsure",
+    "source": "Google News Global",
+    "timestamp": "2026-12-09T14:31:30.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHVaUzlvY1M2VEVadURqZUtWcUU1YldzUWRnMWtmNm1rTklvNjJiNGg1djV0NXladl91QUYyUlR1NXpVM1I1MG8yd3Faci04d0NLZ1VSYi00b3dpUTdBbEx1akVRN0E0TmdsQnF1TnJvTDdwejVKazNhbHZUMFJ3SFhTSUZLMnJfeGVYeGI5azNURV9VU19sTVp0VWFCUQ?oc=5"
   }
 ]
