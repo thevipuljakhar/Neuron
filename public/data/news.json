@@ -1,6 +1,26 @@
 [
   {
-    "id": "in-m64g6",
+    "id": "in-pnjj1",
+    "title": "India, US to finalise three energy agreements on coal gasification, strategic oil reserves and methane hydrates",
+    "summary": "The initiatives are part of the newly launched India-US Energy Security Partnership (ESP), which aims to strengthen bilateral collaboration across conventional energy sources, emerging technologies an...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-10T18:50:26.000Z",
+    "region": "India",
+    "category": "Fossil",
+    "link": "https://www.livemint.com/industry/india-us-to-finalise-three-energy-agreements-on-coal-gasification-strategic-oil-reserves-and-methane-hydrates-11796927225798.html"
+  },
+  {
+    "id": "in-6mg02",
+    "title": "‘Committed to building industries of tomorrow’: Toyo Engineering India marks 50 years, eyes growth in clean energy",
+    "summary": "Toyo Engineering India marked 50 years in the country, highlighting projects across energy, petrochemicals, fertilisers and manufacturing.&nbsp;",
+    "source": "LiveMint",
+    "timestamp": "2026-12-10T05:36:30.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/committed-to-building-industries-of-tomorrow-toyo-engineering-india-marks-50-years-eyes-growth-in-clean-energy-11796880165732.html"
+  },
+  {
+    "id": "in-kg497",
     "title": "No Wi-Fi for hours? Will your broadband company have to pay you under TRAI's new rules?",
     "summary": "TRAI has introduced new rules for wired broadband outages, including repair-time benchmarks and reporting requirements. Will customers get compensation?",
     "source": "LiveMint",
@@ -10,7 +30,7 @@
     "link": "https://www.livemint.com/industry/telecom/no-wi-fi-for-hours-will-your-broadband-company-have-to-pay-you-under-trais-new-rules-11796823773488.html"
   },
   {
-    "id": "in-61jpy",
+    "id": "in-nrj66",
     "title": "BaRupOn-IRP wins draw of lots over Coal India for most rare earth magnet raw material supplies",
     "summary": "Both bidders sought zero sales-based incentives, triggering a tie-breaker draw of lots for annual rare earth oxide allocations from IREL.",
     "source": "LiveMint",
@@ -20,7 +40,7 @@
     "link": "https://www.livemint.com/industry/manufacturing/barupon-irp-coal-india-rare-earth-magnet-raw-material-draw-of-lots-11796796418419.html"
   },
   {
-    "id": "in-ikicf",
+    "id": "in-914nc",
     "title": "For rare earth scheme winners, the trophy is input security",
     "summary": "After Coal India and Prozeal, the selection of the BaRupOn-IRP consortium has pushed ReNew and Midwest Energy down from third and fourth to the fourth and fifth positions, respectively, the document s...",
     "source": "LiveMint",
@@ -30,7 +50,7 @@
     "link": "https://www.livemint.com/industry/energy/india-rare-earth-scheme-policy-coal-india-prozeal-renew-midwest-energy-11796721581685.html"
   },
   {
-    "id": "in-a5iq9",
+    "id": "in-qmz48",
     "title": "Securing supply chains: the next challenge in India’s energy transition",
     "summary": "At the Mint Leadership Dialogues in New Delhi, experts said India must secure access to technology, build globally competitive manufacturing capabilities and diversify supply chains to strengthen ener...",
     "source": "LiveMint",
@@ -40,73 +60,63 @@
     "link": "https://www.livemint.com/industry/energy/securing-supply-chains-the-next-challenge-in-india-s-energy-transition-11796635454838.html"
   },
   {
-    "id": "in-yr8ee",
-    "title": "India likely to stick to local solar cell rules as China supply concerns loom",
-    "summary": "Officials believe India's solar cell capacity can meet demand, while developers and integrated makers push for policy stability ahead of January rollout.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-08T00:15:33.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/energy/india-vs-china-solar-cell-module-manufacturing-solar-power-industry-11796634864287.html"
+    "id": "us-5mgui",
+    "title": "Big Tech grid wars - Politico",
+    "summary": "Big Tech grid wars  Politico",
+    "source": "Google News US",
+    "timestamp": "2026-12-10T18:46:39.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbEpOdjhnd1I4RkpqRlBteEdxTDdZc2dicUpRX3lsa19jd0dNYUY0TlA5WU53QThGODZLaGJIQWVLaWdTUFVZQ3NlX2JycWFmZTlUbUhYeVdNVV9iMDJCdHp3YlBUSHFIS3Y3Mk5LbUhZdHdycGtjY29zazhxZkgtd1pqUTIwaVB1TDlFc2J6VkxzSHpR?oc=5"
   },
   {
-    "id": "us-l042y",
+    "id": "us-d7bcl",
     "title": "Canada’s Pembina Advances Gas-Fired Data Center Project - EnergyNow.com",
     "summary": "Canada’s Pembina Advances Gas-Fired Data Center Project  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-09T21:04:50.000Z",
+    "timestamp": "2026-12-10T17:21:52.000Z",
     "region": "US",
     "category": "Fossil",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWhUODk4R0FKYWFkRGlrQTN0STlUdTFFUlRrQjJwcEtMOUNCNGRDXzhjaHkwdm1SYWp2Zk4wVnVxSG1CbUhYczFSUkVQN2E0Nkl2cm04QVBxMUdsN185RFpqbnN2NTFSbGNSYkNabjdhZFdzWWFJZXdBX1ZKcjhkeWtoQU4ydlduQjItZExR?oc=5"
   },
   {
-    "id": "us-e0qqp",
-    "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction - POWER Magazine",
-    "summary": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction  POWER Magazine",
+    "id": "us-dfsye",
+    "title": "US House passes energy-permitting bill fixes, sending to Trump - Reuters",
+    "summary": "US House passes energy-permitting bill fixes, sending to Trump  Reuters",
     "source": "Google News US",
-    "timestamp": "2026-12-09T18:57:55.000Z",
-    "region": "US",
-    "category": "Fossil",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVNtM21VZlc1T0t4WTBtcWh0TWI2RTZXb3lRV2lDTGFVMzBKY3ExUDE3MXlxSzR2eUE4Z0JDUXhxLTBuNDFoMnZRSXpGb3RYd3JCNTFfNnlZMFZ3OG9PUDRRbEZjdTdQd2NxZGVtOEZEVnZraU5HLW9rcG5ibHljMk5rU2NLODZ0b2Q5cHZsMFdyVndIWDVEb3NnWmpGckljVUdyQXdDM0FHV2ZoZzhZc3d1SldyNnUxN2V4emZpSERvUFVnQ2c?oc=5"
-  },
-  {
-    "id": "us-42fu1",
-    "title": "Former Trump FEMA official stresses power grid resilience - The Hill",
-    "summary": "Former Trump FEMA official stresses power grid resilience  The Hill",
-    "source": "Google News US",
-    "timestamp": "2026-12-09T15:40:00.000Z",
+    "timestamp": "2026-12-10T10:40:29.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekRrQ2xoVldmM0F1ZkEyMThyXzliQmxjeDNwd2pWSUNCY0ZTRHlpTG5XUXpPNk93VXRudFg3cm80VVJtVkp6Mm0xSlpjOVQ2WlhQRFJCMFlWd1RKTUVZYTRISnZKMlFfTjBxeGtqbk5lU2dhRXBQUXZ0d2laNndPVEdVRnZlNXhiUXBrS25fc2ljZjRxZVHSAZsBQVVfeXFMTVExT0JwVUd5QkhNTGphbEk5eXFpNVoyU2VPa01PbGdjLWNXRHdybnEwc2NfRFNQNTc4VzJQeXRTcmlKRXp5UGpoby1ZdVVEb0FldU9pUDEzLUNKV0pqTDZmUnR2UjlqMHNoMERzZ1hjV0hfMXJOQnpDeDdLM3Zha1hVWmtaN1Z2b2NyMTlLNzBLZklNN1BlT0w1M3c?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT21fWGtOQ3RwZlI1Z0RVemNxRWs3aUhxSDJ4YWhRdVB5QWhWVU1IeHZLWGVzNmlXVnB6eGVhM2VGejJYbjhRMHhVQzNWRWpQUFBMdV82NW0wRUY5eEpBb2lxR1U0aUU3b0pFbFg5QUtKUmYyTXZUd3VvQ2FJUDJFQnFEeUVyT183ZE5KaEFZNW9zenZqWUtmbmFfMzNPVW9YMHlyTTkwSTNrcTZBWF9PZw?oc=5"
   },
   {
-    "id": "gl-dwfin",
-    "title": "Renewable Energy Growth: Power Market Trends and (Re)Insurance risks - Beinsure",
-    "summary": "Renewable Energy Growth: Power Market Trends and (Re)Insurance risks  Beinsure",
+    "id": "gl-uaiws",
+    "title": "Electrification: The Next Frontier in the Clean Energy Transition - Yale E360",
+    "summary": "Electrification: The Next Frontier in the Clean Energy Transition  Yale E360",
     "source": "Google News Global",
-    "timestamp": "2026-12-09T18:20:47.000Z",
+    "timestamp": "2026-12-10T13:36:51.000Z",
     "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFFVWDR3eGhTQ3RGZWQ4Z2ZpR2ZsQldmVTZJZzcwT2s0VHprT0w3S1AwcS1rclRpUFo3VW44b0FhbHE4VkxqR1FVQTcwelFOVmxaNnBVMHpvUmhDNC1tSXUyWFhZTWx2amhIR3dCaHNpTzFnOEhKeGdYOThhYUhDZzFJOWcycm9wS1hHOEROVjA?oc=5"
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZXdVSkloRHBMNzZ5T2dsRUxOYWlmT2VGVWU3cGtDaFpjSThMTDN1M0Nhak9GcjIzckhuT0hOQlJUUGZpeTYwTWdzWTQwU2x4clJEaXI1TWVZdw?oc=5"
   },
   {
-    "id": "gl-6fxhq",
-    "title": "Mica Insulation Sheets Market To 2035: Electronics and Renewable Energy Drive Growth - News and Statistics - IndexBox",
-    "summary": "Mica Insulation Sheets Market To 2035: Electronics and Renewable Energy Drive Growth - News and Statistics  IndexBox",
+    "id": "gl-9helk",
+    "title": "Renewables overtake coal with 33.4% of global electricity, but CO₂ emissions keep rising - CEO Magazyn",
+    "summary": "Renewables overtake coal with 33.4% of global electricity, but CO₂ emissions keep rising  CEO Magazyn",
     "source": "Google News Global",
-    "timestamp": "2026-12-09T15:01:21.000Z",
+    "timestamp": "2026-12-10T12:42:16.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaDVZczM5MXVnbHo4amVPY3ltMlFGTzVfQW5OcjBaRnIzdDZYUmJIeWh6OWVQWC1IWUFFS055TjBpbTVRcVI3U2FGdjVYSk5fZjVyQk1qUENXbHUwVm9rWWV0a3l1ZXZrcHJ1N2JTTDNJNkVibVp2YVB2TkZHQjh3SHBtSldzb0tveXlDb0VmTk1SOVJfUEZiQW9SNnc2MDJ4MlNJQVFoTU91YjB6UjNOSmkzNHRFWnJlT3FxU1Q2eUtnMkZvQ3d6RFBKalJLNnlkMlFJWg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xRk0tUkV2czYwVkZqQV9SclJfdnlPQXJacnNyYVlHOHczcDd1ckI2NFVEQU1jbm9pMnd4R25wRHBhM2FlUTl4aVR0OGY1c0RvUnZmUGpYR2FQSWtxV2VDTUxScW95TU5TLVFTWUl2dXZ1TTMyM3Q0SjZmcHg?oc=5"
   },
   {
-    "id": "gl-asyyg",
-    "title": "Renewable energy insurers face mounting climate and accumulation risks - Beinsure",
-    "summary": "Renewable energy insurers face mounting climate and accumulation risks  Beinsure",
+    "id": "gl-3t05i",
+    "title": "Interview with Santosh Kumar Sarangi: “India remains steadfast in its transition to clean energy” - Renewable Watch",
+    "summary": "Interview with Santosh Kumar Sarangi: “India remains steadfast in its transition to clean energy”  Renewable Watch",
     "source": "Google News Global",
-    "timestamp": "2026-12-09T14:31:30.000Z",
+    "timestamp": "2026-12-10T11:50:27.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHVaUzlvY1M2VEVadURqZUtWcUU1YldzUWRnMWtmNm1rTklvNjJiNGg1djV0NXladl91QUYyUlR1NXpVM1I1MG8yd3Faci04d0NLZ1VSYi00b3dpUTdBbEx1akVRN0E0TmdsQnF1TnJvTDdwejVKazNhbHZUMFJ3SFhTSUZLMnJfeGVYeGI5azNURV9VU19sTVp0VWFCUQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzVfdXdheEpQaGhKclZCTHdVWHQzZW45ODBlTV9NNVk4dmZOZjgxejhjZWxPVUpLSEZBNnhfVVpRSmpfaWtiMWVXTUczazRZbzhsUmM1bHFjVVZnWV9pcEliQlpXRHM1Yy1xMWJMcWtIOHpQY0hZRGZ5bEpQM1dwSTlSQ2J4YVA4LXVDMklqdFp1LTlfMXVfbjFGVWIwZ0dGZ3NfTmItM1hLQ3dfS0hGZkdzb2pNQ0FKdnRzUjVnazVDX285Zi1NRk13TEhKaTRPZGtPX2lVVU4?oc=5"
   }
 ]
