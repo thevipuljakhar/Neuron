@@ -1,6 +1,26 @@
 [
   {
-    "id": "in-bp6j1",
+    "id": "in-8romp",
+    "title": "Centre may raise rooftop solar scheme outlay to  ₹1 trillion",
+    "summary": "The government is weighing a larger budget for its household rooftop solar programme amid growing adoption and concerns about meeting its installation target. Alongside possible additional funding, it...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-14T07:05:28.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/pm-surya-ghar-scheme-outlay-may-rise-to-rs-1-trillion-in-budget-11797221491977.html"
+  },
+  {
+    "id": "in-9z2nz",
+    "title": "Kotak Bank faces major outage across India, UPI, net banking, ATMs affected — What customers need to know",
+    "summary": "Kotak Bank outage: Problem reports by users on Downdetector, which tracks real-time outages across websites, apps, internet providers, banks, and games, peaked at 8:36 am on Monday (December 14).",
+    "source": "LiveMint",
+    "timestamp": "2026-12-14T04:07:17.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/banking/kotak-bank-faces-major-outage-across-india-upi-net-banking-atms-affected-what-customers-need-to-know-11797220837922.html"
+  },
+  {
+    "id": "in-6bjmv",
     "title": "Oil prices fall nearly 6% on hopes of Iran war de-escalation",
     "summary": "Brent and WTI fell more than 5% after political shifts in Washington and Israel raised hopes of easing tensions and restoring supplies through the Strait of Hormuz, offering some relief to oil-importi...",
     "source": "LiveMint",
@@ -10,7 +30,7 @@
     "link": "https://www.livemint.com/industry/energy/oil-prices-plunge-nearly-6-amid-hopes-of-ease-in-west-asia-tensions-brent-below-85bbl-11796995243816.html"
   },
   {
-    "id": "in-golxt",
+    "id": "in-1ybdn",
     "title": "Data centres may draw a third of power in Mumbai, Hyderabad, Chennai by FY30: Moody’s",
     "summary": "Moody’s said flat 24/7 data centre loads will force state-level supply planning as capacity heads toward 7 GW by 2030, while analysts flag substation and transmission lags.",
     "source": "LiveMint",
@@ -20,103 +40,63 @@
     "link": "https://www.livemint.com/industry/energy/data-centres-power-demand-mumbai-hyderabad-chennai-2030-moodys-11796972050831.html"
   },
   {
-    "id": "in-pmxfl",
-    "title": "India, US to finalise three energy agreements on coal gasification, strategic oil reserves and methane hydrates",
-    "summary": "The initiatives are part of the newly launched India-US Energy Security Partnership (ESP), which aims to strengthen bilateral collaboration across conventional energy sources, emerging technologies an...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-10T18:50:26.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/india-us-to-finalise-three-energy-agreements-on-coal-gasification-strategic-oil-reserves-and-methane-hydrates-11796927225798.html"
-  },
-  {
-    "id": "in-3jftg",
-    "title": "‘Committed to building industries of tomorrow’: Toyo Engineering India marks 50 years, eyes growth in clean energy",
-    "summary": "Toyo Engineering India marked 50 years in the country, highlighting projects across energy, petrochemicals, fertilisers and manufacturing.&nbsp;",
-    "source": "LiveMint",
-    "timestamp": "2026-12-10T05:36:30.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/committed-to-building-industries-of-tomorrow-toyo-engineering-india-marks-50-years-eyes-growth-in-clean-energy-11796880165732.html"
-  },
-  {
-    "id": "in-9fz0x",
-    "title": "No Wi-Fi for hours? Will your broadband company have to pay you under TRAI's new rules?",
-    "summary": "TRAI has introduced new rules for wired broadband outages, including repair-time benchmarks and reporting requirements. Will customers get compensation?",
-    "source": "LiveMint",
-    "timestamp": "2026-12-09T15:51:00.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/telecom/no-wi-fi-for-hours-will-your-broadband-company-have-to-pay-you-under-trais-new-rules-11796823773488.html"
-  },
-  {
-    "id": "in-rknjb",
-    "title": "BaRupOn-IRP wins draw of lots over Coal India for most rare earth magnet raw material supplies",
-    "summary": "Both bidders sought zero sales-based incentives, triggering a tie-breaker draw of lots for annual rare earth oxide allocations from IREL.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-09T12:30:36.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/manufacturing/barupon-irp-coal-india-rare-earth-magnet-raw-material-draw-of-lots-11796796418419.html"
-  },
-  {
-    "id": "us-czsua",
-    "title": "Delmarva Power prepares energy grid for winter storms, cold weather - WDEL",
-    "summary": "Delmarva Power prepares energy grid for winter storms, cold weather  WDEL",
+    "id": "us-imlfc",
+    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin - CNBC",
+    "summary": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin  CNBC",
     "source": "Google News US",
-    "timestamp": "2026-12-13T12:00:00.000Z",
+    "timestamp": "2026-12-14T18:41:25.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd244TElDT3MwaG1BOUVKQnZUaWVrTFhJY0otWkR0WjFENFNGUDV2amVUZzBDMkpoNDVRSXVzVVNySUM0Mmk0V1VGaC1PTmRVMWtNRXJoNktpSnM3d1RxTkxZbVN4TTVrTG9OVi13SE1DSVlpVW94eVl4anNoc3lld3dDb0xYY21zV3FLekk3Vm94UU9CLThieGdYeHU2VTJ1aXZQZmZGOXBqTGExdkYwNGJ3NmxrZm93cUw5d0VRc3JFTFFLc0ZpQkQ3VmpJY3pIeDY2M28yVlB3Zw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGRnTWlHR3dxbGhwbjNqV1c0d3piOVpQX1hCOGxGNFVaSXNwbEgtVzVXcjVlamN2cHpLSTZuUk5TQjIxUlc3X2xSMFhtVUlJTDh0ZXAtcVhRblRpMmZPTmxWNnZKRUtWR2xRTFJLejhHdE54NzZuY04tRjNpdzZnOFp3dDU2a05QVlJyQUN6cGljS1FuUENFZ0lKbDJpY29QcmfSAacBQVVfeXFMTjZ3ellBMUl6aGRsSG11LXBJTEJFSHJ0YjI1RVRCME1JTEV6NHZZM3N1Vkc4Y1lWY0NzcWRNM2VsWlE4bVljeHFTUWJ3ZjdHZW5FT2xzOURHRFJ6WnhRN2xZQmZrbFh0VjFCMUgxYVROeHFMclRwTkJ5d2QtVXlHTkVwdXcwVlZUc1pPN09QQjVSVUE5bUJBTG1DZkg1b0Z2WXkwSEJHeEE?oc=5"
   },
   {
-    "id": "us-vhvq5",
-    "title": "Trump Puts Off Threat to Bomb Iran Power Grid, Iranian Agency Denies Report of Talks to End War - EnergyNow",
-    "summary": "Trump Puts Off Threat to Bomb Iran Power Grid, Iranian Agency Denies Report of Talks to End War  EnergyNow",
+    "id": "us-521pa",
+    "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
+    "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-12T19:20:25.000Z",
+    "timestamp": "2026-12-14T13:51:18.000Z",
+    "region": "US",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
+  },
+  {
+    "id": "us-bw3hh",
+    "title": "Parts of the U.S. grid are now dirtier than China’s - Yale Climate Connections",
+    "summary": "Parts of the U.S. grid are now dirtier than China’s  Yale Climate Connections",
+    "source": "Google News US",
+    "timestamp": "2026-12-14T12:00:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjNuNUdVb1BYMEYydmludWlfdURzckNpdXlDZHBnazY5b0ZjYkRVZHowZVFEa3pFY2kwMVM3MU52SEdnSnRFZFN1eGRmbXBQc1pIRGF1YlNLOFFiMXhFR0RNTTNUQTZKVVU2d1pDZ2VQTW9iTDRDQVRRelRjZGU5VHUzQVBwX3JaRS00SXpFMXBEM3k1blQ3WW1MNjk1V2NvdzZwY1dmOTdCWmxqMWFMTXhKUF81a1M2NVcwbEw4OVphZw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGRfbWtZRk1DZEFRdHpnUFhMT2tHTGY3UVBoNVlwVGUyRU44X2lSMU5ybkhFUEkwbmtfbjQxWEFZVnZob1JuMkRsOGhtWlZ6bHJrRElnMzNEZ2xxSUdGSW1pdXc3a09Hb1JGeUE5NVVfVUxsbThOT0VVd0EwVHZ0bGM0clBnUE9CSk5OeVlyczY4TmRGRnVZYw?oc=5"
   },
   {
-    "id": "us-elc8o",
-    "title": "3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval - Yahoo Finance",
-    "summary": "3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval  Yahoo Finance",
-    "source": "Google News US",
-    "timestamp": "2026-12-12T16:08:59.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUV3bmFjZnBlMS03XzhBcGg1Z19ydHBqVi1oaTJUNHNnb1N3ZDk4MWxnWFdrZVNlelFoMDQ4QnJQeHJVbjA1OGVVS0FtNDJJc3liM282Sk5NOEN1T0tXX2ZOZUFzLVVKaHBDSHpaZzdkVHk2X2JKcW41enJSQTdKd3ZjaU9MZ0pxY2Fj?oc=5"
-  },
-  {
-    "id": "gl-tiapu",
-    "title": "Chinese tech boosts clean energy transition - China Daily",
-    "summary": "Chinese tech boosts clean energy transition  China Daily",
+    "id": "gl-x2fcz",
+    "title": "US Solar Market Growth to Average 47 GW Annually Through 2031, Wood Mackenzie Finds - CarbonCredits.com",
+    "summary": "US Solar Market Growth to Average 47 GW Annually Through 2031, Wood Mackenzie Finds  CarbonCredits.com",
     "source": "Google News Global",
-    "timestamp": "2026-12-13T23:37:20.000Z",
-    "region": "Globe",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JV21Ub3Rrc21VeUlHeEJYZ016cjU5N2dDWk8zb2o0T2VxXzlSbHVPd2NFYlBuNWo2WEgxcU02MUdWaGZLNWctTm5Lb1NEYTNVY2lWWkh5YkNfX3JsUkpleDExTGJMNjNBN216VE9DMGQ1LXktYm5oeXZmbVROdw?oc=5"
-  },
-  {
-    "id": "gl-zkpi5",
-    "title": "Renewable Energy Growth: Power Market Trends and (Re)Insurance risks - Beinsure",
-    "summary": "Renewable Energy Growth: Power Market Trends and (Re)Insurance risks  Beinsure",
-    "source": "Google News Global",
-    "timestamp": "2026-12-09T18:20:47.000Z",
+    "timestamp": "2026-12-14T16:37:05.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSFFVWDR3eGhTQ3RGZWQ4Z2ZpR2ZsQldmVTZJZzcwT2s0VHprT0w3S1AwcS1rclRpUFo3VW44b0FhbHE4VkxqR1FVQTcwelFOVmxaNnBVMHpvUmhDNC1tSXUyWFhZTWx2amhIR3dCaHNpTzFnOEhKeGdYOThhYUhDZzFJOWcycm9wS1hHOEROVjA?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3FtN1dkTTY0bzNGQ2RYb3U2Y1RqSnVCY3VoUUtQSmsyUFJlWGtnSVptZld4ZDFxeXlYTkhGU0pFTEpDNDUwMUJ2QU55VllaV0tSNy05WUdOVmFnRm9CTjRJRWVsaDl6VEp2X2wtSUdZd3ZXLXJKMG1kMUVxNzlVOXZ0MFNtUkNTX0hOTjNqM1hmU2hjdHZSY0R2UmhfSkhFVlFqVEtCWGREOTBJZkE?oc=5"
   },
   {
-    "id": "gl-9fqdg",
-    "title": "Renewable energy growth brings evolving risks - Heavy Lift & Project Forwarding International",
-    "summary": "Renewable energy growth brings evolving risks  Heavy Lift & Project Forwarding International",
+    "id": "gl-mb41k",
+    "title": "ING sees global solar capacity rising 17%, wind power 11% in 2027 - Trend News Agency",
+    "summary": "ING sees global solar capacity rising 17%, wind power 11% in 2027  Trend News Agency",
     "source": "Google News Global",
-    "timestamp": "2026-12-09T10:24:26.000Z",
+    "timestamp": "2026-12-14T15:17:10.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdE1lTUtoNlNVNUpKdjliQ1ZjMnN4S3hCa095LUZEb3R5MXV2R2dKc3p0T1N1d2Z5WElaUDY1V2EwSVVuRF9wSmRoc25wM3VnSjNSTGkyNFE4M2pxektaQ0lxNTNYV0ZpZGVReWwzOXEwT0NDOFFKcm9XdzJZZmQ1a3VDVnJaNUR5TTBZQ19NOTRwd3Y5azVOa1o4RQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFbWFCY2NWQXlQNjd2Ykc5YkxteTVnak5tZjJxNGNHUmU0VXU4MVhsU2JrY012S1p6X1c1bkRGdGQ1MlBuRXV6clhLcllGZnl1?oc=5"
+  },
+  {
+    "id": "gl-tr1nv",
+    "title": "Global Wave Energy Market Forecast to Hit USD 876.8 Million by 2036 Amid Rising Renewable Energy Investments | FMI - EIN News",
+    "summary": "Global Wave Energy Market Forecast to Hit USD 876.8 Million by 2036 Amid Rising Renewable Energy Investments | FMI  EIN News",
+    "source": "Google News Global",
+    "timestamp": "2026-12-14T11:47:00.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSktib1BiZHRTQ2FFa3cyNU1fempGWnFDZkhUNkJzMTM1bkR6MFpCdmpFVUNHSmpUVHQ3eEtXMXdsVUxXdFhfa1hlUm8wa3F0NWtjbFVBQnR6UmRkSWQ2bV9EalVVOWk0U09tanpHVnlmX0ItVmllUFBDTVI0N0oxTnpkWUw1a1d5aWNiSExPZUx4WlBLN1kzR3l3eDlCNjBTQThwSHBRdkt2b21vOTk2QWhTc3Z3QmlHNHRwaDNCWTRhUnBWWG52R2V6N0xLZ2lMOHFtWXZJWUJ1aGh6Um4tUHVlRFBTMmR4Z0E?oc=5"
   }
 ]
