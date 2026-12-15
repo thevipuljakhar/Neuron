@@ -1,6 +1,26 @@
 [
   {
-    "id": "in-8romp",
+    "id": "in-9lbfr",
+    "title": "India-US trade deal: Energy ties offer India a hedge against West Asia turmoil",
+    "summary": "A proposed $500 billion purchase of US goods over five years could expand India's access to American energy supplies, strengthen diversification and help cushion the economy against volatile oil price...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-15T07:16:57.000Z",
+    "region": "India",
+    "category": "Fossil",
+    "link": "https://www.livemint.com/industry/energy/indiaus-trade-deal-energy-ties-offer-india-a-hedge-against-west-asia-turmoil-11792394613829.html"
+  },
+  {
+    "id": "in-xs6lp",
+    "title": "NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants",
+    "summary": "The government is pushing for long-term loans to make nuclear power projects and their tariffs viable.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-15T01:00:54.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html"
+  },
+  {
+    "id": "in-xu6g3",
     "title": "Centre may raise rooftop solar scheme outlay to  ₹1 trillion",
     "summary": "The government is weighing a larger budget for its household rooftop solar programme amid growing adoption and concerns about meeting its installation target. Alongside possible additional funding, it...",
     "source": "LiveMint",
@@ -10,7 +30,7 @@
     "link": "https://www.livemint.com/industry/pm-surya-ghar-scheme-outlay-may-rise-to-rs-1-trillion-in-budget-11797221491977.html"
   },
   {
-    "id": "in-9z2nz",
+    "id": "in-0tghn",
     "title": "Kotak Bank faces major outage across India, UPI, net banking, ATMs affected — What customers need to know",
     "summary": "Kotak Bank outage: Problem reports by users on Downdetector, which tracks real-time outages across websites, apps, internet providers, banks, and games, peaked at 8:36 am on Monday (December 14).",
     "source": "LiveMint",
@@ -20,83 +40,63 @@
     "link": "https://www.livemint.com/industry/banking/kotak-bank-faces-major-outage-across-india-upi-net-banking-atms-affected-what-customers-need-to-know-11797220837922.html"
   },
   {
-    "id": "in-6bjmv",
-    "title": "Oil prices fall nearly 6% on hopes of Iran war de-escalation",
-    "summary": "Brent and WTI fell more than 5% after political shifts in Washington and Israel raised hopes of easing tensions and restoring supplies through the Strait of Hormuz, offering some relief to oil-importi...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-11T14:28:06.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/energy/oil-prices-plunge-nearly-6-amid-hopes-of-ease-in-west-asia-tensions-brent-below-85bbl-11796995243816.html"
-  },
-  {
-    "id": "in-1ybdn",
-    "title": "Data centres may draw a third of power in Mumbai, Hyderabad, Chennai by FY30: Moody’s",
-    "summary": "Moody’s said flat 24/7 data centre loads will force state-level supply planning as capacity heads toward 7 GW by 2030, while analysts flag substation and transmission lags.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-11T08:05:28.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/energy/data-centres-power-demand-mumbai-hyderabad-chennai-2030-moodys-11796972050831.html"
-  },
-  {
-    "id": "us-imlfc",
-    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin - CNBC",
-    "summary": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin  CNBC",
+    "id": "us-c56kd",
+    "title": "The Right Way to Fix Electricity Markets - Heatmap News",
+    "summary": "The Right Way to Fix Electricity Markets  Heatmap News",
     "source": "Google News US",
-    "timestamp": "2026-12-14T18:41:25.000Z",
+    "timestamp": "2026-12-15T16:27:54.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGRnTWlHR3dxbGhwbjNqV1c0d3piOVpQX1hCOGxGNFVaSXNwbEgtVzVXcjVlamN2cHpLSTZuUk5TQjIxUlc3X2xSMFhtVUlJTDh0ZXAtcVhRblRpMmZPTmxWNnZKRUtWR2xRTFJLejhHdE54NzZuY04tRjNpdzZnOFp3dDU2a05QVlJyQUN6cGljS1FuUENFZ0lKbDJpY29QcmfSAacBQVVfeXFMTjZ3ellBMUl6aGRsSG11LXBJTEJFSHJ0YjI1RVRCME1JTEV6NHZZM3N1Vkc4Y1lWY0NzcWRNM2VsWlE4bVljeHFTUWJ3ZjdHZW5FT2xzOURHRFJ6WnhRN2xZQmZrbFh0VjFCMUgxYVROeHFMclRwTkJ5d2QtVXlHTkVwdXcwVlZUc1pPN09QQjVSVUE5bUJBTG1DZkg1b0Z2WXkwSEJHeEE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QaTVzbmstajFyc2JmSmZsWkFJMzV1aWtFLXhqX0pPYVVfSTJwNkJLX0NQUURUaDRfWnk3Y3JLNUdjWG5HcGk0UktDajl2d3l1V2ZDOVVrTmNJaDZkOEYxbGxITQ?oc=5"
   },
   {
-    "id": "us-521pa",
-    "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
-    "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
+    "id": "us-p3qtg",
+    "title": "GETTING MIDTERMS ATTENTION – Power Bills and Data Centers Cast Rare Spotlight on Utilities in US Midterms - EnergyNow.com",
+    "summary": "GETTING MIDTERMS ATTENTION – Power Bills and Data Centers Cast Rare Spotlight on Utilities in US Midterms  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-14T13:51:18.000Z",
-    "region": "US",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
-  },
-  {
-    "id": "us-bw3hh",
-    "title": "Parts of the U.S. grid are now dirtier than China’s - Yale Climate Connections",
-    "summary": "Parts of the U.S. grid are now dirtier than China’s  Yale Climate Connections",
-    "source": "Google News US",
-    "timestamp": "2026-12-14T12:00:00.000Z",
+    "timestamp": "2026-12-15T13:46:06.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGRfbWtZRk1DZEFRdHpnUFhMT2tHTGY3UVBoNVlwVGUyRU44X2lSMU5ybkhFUEkwbmtfbjQxWEFZVnZob1JuMkRsOGhtWlZ6bHJrRElnMzNEZ2xxSUdGSW1pdXc3a09Hb1JGeUE5NVVfVUxsbThOT0VVd0EwVHZ0bGM0clBnUE9CSk5OeVlyczY4TmRGRnVZYw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZEx2b2N5em5xYm5abUhfQlpVekFlOXZkd01tMnozY3piNkkzR3JEbEFzd0NRaEdhZHk5M3QxU0xNdkhaaTlnLWdNZEpVNmNIanNPbFFkVHJPX2tCLVVhS045dFhOb1hOQ0tDdVM2Vm10ZmZpMmI0LXNpQWdoR0ZXRl9fQ2Vwd1JaUVZEOXBZR3ZSZTlvVVh6dXpuU25oTVREYlk4RVUxRS1zczRwUjFWMmhTRDNwSlZKRWJZOWJOSEJDbGd1YXhaQlNiZDc5Nm8?oc=5"
   },
   {
-    "id": "gl-x2fcz",
-    "title": "US Solar Market Growth to Average 47 GW Annually Through 2031, Wood Mackenzie Finds - CarbonCredits.com",
-    "summary": "US Solar Market Growth to Average 47 GW Annually Through 2031, Wood Mackenzie Finds  CarbonCredits.com",
-    "source": "Google News Global",
-    "timestamp": "2026-12-14T16:37:05.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3FtN1dkTTY0bzNGQ2RYb3U2Y1RqSnVCY3VoUUtQSmsyUFJlWGtnSVptZld4ZDFxeXlYTkhGU0pFTEpDNDUwMUJ2QU55VllaV0tSNy05WUdOVmFnRm9CTjRJRWVsaDl6VEp2X2wtSUdZd3ZXLXJKMG1kMUVxNzlVOXZ0MFNtUkNTX0hOTjNqM1hmU2hjdHZSY0R2UmhfSkhFVlFqVEtCWGREOTBJZkE?oc=5"
+    "id": "us-85knb",
+    "title": "Cuba’s National Electric Grid Collapses, Reason Unknown - EnergyNow.com",
+    "summary": "Cuba’s National Electric Grid Collapses, Reason Unknown  EnergyNow.com",
+    "source": "Google News US",
+    "timestamp": "2026-12-15T13:30:10.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5"
   },
   {
-    "id": "gl-mb41k",
-    "title": "ING sees global solar capacity rising 17%, wind power 11% in 2027 - Trend News Agency",
-    "summary": "ING sees global solar capacity rising 17%, wind power 11% in 2027  Trend News Agency",
+    "id": "gl-n6lpx",
+    "title": "NZ’s renewables surge fuels demand for specialist energy cover - Insurance Business",
+    "summary": "NZ’s renewables surge fuels demand for specialist energy cover  Insurance Business",
     "source": "Google News Global",
-    "timestamp": "2026-12-14T15:17:10.000Z",
+    "timestamp": "2026-12-15T15:44:09.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFbWFCY2NWQXlQNjd2Ykc5YkxteTVnak5tZjJxNGNHUmU0VXU4MVhsU2JrY012S1p6X1c1bkRGdGQ1MlBuRXV6clhLcllGZnl1?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZlhDMkFSX0ZqblNpNEt1OUI1UkZkNUg0X0ozbGxWLU5TNzdzTUxaRHVBeTYxUE9fTTN1Z0ZzR3oxeVhacGVCMGNGWXpmSk80SzZDdFhtVjJaQWItMmM1U2lCdjRWUEFUM05yMW5UODdhYWlPR3hVMEJvcWhpNG8xY2JYUnZYN05xcDNPZWFkanJ3Nkt2d21oOVlJSi1KczNKS1BNQjhsb0lnUGhsbnhvNnhGYjk2OXBsTWJtbmJlcjFCV210WFhITGVqUXA?oc=5"
   },
   {
-    "id": "gl-tr1nv",
-    "title": "Global Wave Energy Market Forecast to Hit USD 876.8 Million by 2036 Amid Rising Renewable Energy Investments | FMI - EIN News",
-    "summary": "Global Wave Energy Market Forecast to Hit USD 876.8 Million by 2036 Amid Rising Renewable Energy Investments | FMI  EIN News",
+    "id": "gl-0i59v",
+    "title": "Divert-Produced Renewable Natural Gas Reaches Japan Through Mitsubishi Corporation Partnership - jiji press",
+    "summary": "Divert-Produced Renewable Natural Gas Reaches Japan Through Mitsubishi Corporation Partnership  jiji press",
     "source": "Google News Global",
-    "timestamp": "2026-12-14T11:47:00.000Z",
+    "timestamp": "2026-12-15T14:22:00.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSktib1BiZHRTQ2FFa3cyNU1fempGWnFDZkhUNkJzMTM1bkR6MFpCdmpFVUNHSmpUVHQ3eEtXMXdsVUxXdFhfa1hlUm8wa3F0NWtjbFVBQnR6UmRkSWQ2bV9EalVVOWk0U09tanpHVnlmX0ItVmllUFBDTVI0N0oxTnpkWUw1a1d5aWNiSExPZUx4WlBLN1kzR3l3eDlCNjBTQThwSHBRdkt2b21vOTk2QWhTc3Z3QmlHNHRwaDNCWTRhUnBWWG52R2V6N0xLZ2lMOHFtWXZJWUJ1aGh6Um4tUHVlRFBTMmR4Z0E?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81S1k5Zk9fQUxNWUctb1VEUDBpLWp4WlZoZkMwNVZRRzhKSHJaS3FUOVI5VDlndG1peVo1NUoyUV9kY2JONm5xSkdxMUxCUG1PbVh1NmV6UQ?oc=5"
+  },
+  {
+    "id": "gl-ve4zc",
+    "title": "Elan Energy Commits GBP 3 Mn Investment in UK to Create 55 Skilled Jobs in Renewable Energy - Energetica India Magazine",
+    "summary": "Elan Energy Commits GBP 3 Mn Investment in UK to Create 55 Skilled Jobs in Renewable Energy  Energetica India Magazine",
+    "source": "Google News Global",
+    "timestamp": "2026-12-15T10:48:38.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXZpTXlSMXpGVmVwNlNwWWtXM0IwbUY3dW1tcGF6UGlqU05OR1lmR2poRjFiM3hWNFVnU0JSM0JsU0hFQXpoaGRIVk92MjdpRzE0Y2xudkdGNk9ISXJhQUd1cU1hQ2d5V0dqd2JHN3F6X3laWGZMT1d6a3ZSZjNldHk5ZGJFNHRhcEQ5VHpjaE81VXZNdWF0bjUxMVZaVk0tYWIwZzM2cGhhVFZYZjFYQ1dxaEhRYURlYUFTRE03TzB4TURDb2NwMg?oc=5"
   }
 ]
