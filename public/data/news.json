@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-9lbfr",
+    "id": "in-3q5bv",
+    "title": "Centre weighs 40% import duty on electric trucks as Chinese rivals gain ground",
+    "summary": "Indian automakers want higher tariffs to curb cheaper Chinese imports, but gaps in domestic truck portfolios and a shortage of high-capacity chargers remain obstacles to electric freight adoption.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-16T00:39:35.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/centre-weighs-40-import-duty-on-electric-trucks-as-chinese-rivals-gain-ground-11797324568437.html"
+  },
+  {
+    "id": "in-m3gig",
     "title": "India-US trade deal: Energy ties offer India a hedge against West Asia turmoil",
     "summary": "A proposed $500 billion purchase of US goods over five years could expand India's access to American energy supplies, strengthen diversification and help cushion the economy against volatile oil price...",
     "source": "LiveMint",
@@ -10,7 +20,7 @@
     "link": "https://www.livemint.com/industry/energy/indiaus-trade-deal-energy-ties-offer-india-a-hedge-against-west-asia-turmoil-11792394613829.html"
   },
   {
-    "id": "in-xs6lp",
+    "id": "in-z73jn",
     "title": "NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants",
     "summary": "The government is pushing for long-term loans to make nuclear power projects and their tariffs viable.",
     "source": "LiveMint",
@@ -20,7 +30,7 @@
     "link": "https://www.livemint.com/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html"
   },
   {
-    "id": "in-xu6g3",
+    "id": "in-abm51",
     "title": "Centre may raise rooftop solar scheme outlay to  ₹1 trillion",
     "summary": "The government is weighing a larger budget for its household rooftop solar programme amid growing adoption and concerns about meeting its installation target. Alongside possible additional funding, it...",
     "source": "LiveMint",
@@ -30,73 +40,63 @@
     "link": "https://www.livemint.com/industry/pm-surya-ghar-scheme-outlay-may-rise-to-rs-1-trillion-in-budget-11797221491977.html"
   },
   {
-    "id": "in-0tghn",
-    "title": "Kotak Bank faces major outage across India, UPI, net banking, ATMs affected — What customers need to know",
-    "summary": "Kotak Bank outage: Problem reports by users on Downdetector, which tracks real-time outages across websites, apps, internet providers, banks, and games, peaked at 8:36 am on Monday (December 14).",
-    "source": "LiveMint",
-    "timestamp": "2026-12-14T04:07:17.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/banking/kotak-bank-faces-major-outage-across-india-upi-net-banking-atms-affected-what-customers-need-to-know-11797220837922.html"
-  },
-  {
-    "id": "us-c56kd",
-    "title": "The Right Way to Fix Electricity Markets - Heatmap News",
-    "summary": "The Right Way to Fix Electricity Markets  Heatmap News",
+    "id": "us-yx88q",
+    "title": "Texas grid operator finds 286 proposed data centers seeking power without a single customer - Yahoo",
+    "summary": "Texas grid operator finds 286 proposed data centers seeking power without a single customer  Yahoo",
     "source": "Google News US",
-    "timestamp": "2026-12-15T16:27:54.000Z",
+    "timestamp": "2026-12-16T00:27:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QaTVzbmstajFyc2JmSmZsWkFJMzV1aWtFLXhqX0pPYVVfSTJwNkJLX0NQUURUaDRfWnk3Y3JLNUdjWG5HcGk0UktDajl2d3l1V2ZDOVVrTmNJaDZkOEYxbGxITQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON3RKMWZDYzZ5M1IwNGMtdW9lZlptb3VLRVpucmpuTE56UjZCYTdxRDdhMERqaHV2ZUJFSjFOYzV0UkRCRk1kR0M1ck5wVWFycVlyMm1ZekpJT1MxMmFOMjhVRGFaMEIxTDVTdGxOUWZtMHNsa2ZiYzJnMG9CQ0psUEdGOENSd1hucjAw?oc=5"
   },
   {
-    "id": "us-p3qtg",
-    "title": "GETTING MIDTERMS ATTENTION – Power Bills and Data Centers Cast Rare Spotlight on Utilities in US Midterms - EnergyNow.com",
-    "summary": "GETTING MIDTERMS ATTENTION – Power Bills and Data Centers Cast Rare Spotlight on Utilities in US Midterms  EnergyNow.com",
+    "id": "us-ab7oo",
+    "title": "New York State’s Electricity Reserves are Shrinking, Grid Operator Says - EnergyNow.com",
+    "summary": "New York State’s Electricity Reserves are Shrinking, Grid Operator Says  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-15T13:46:06.000Z",
+    "timestamp": "2026-12-15T23:08:06.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZEx2b2N5em5xYm5abUhfQlpVekFlOXZkd01tMnozY3piNkkzR3JEbEFzd0NRaEdhZHk5M3QxU0xNdkhaaTlnLWdNZEpVNmNIanNPbFFkVHJPX2tCLVVhS045dFhOb1hOQ0tDdVM2Vm10ZmZpMmI0LXNpQWdoR0ZXRl9fQ2Vwd1JaUVZEOXBZR3ZSZTlvVVh6dXpuU25oTVREYlk4RVUxRS1zczRwUjFWMmhTRDNwSlZKRWJZOWJOSEJDbGd1YXhaQlNiZDc5Nm8?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUnd2Mzlud1pXbndtOVNUNU5PQjR2NVpfeHRrNTJWQlhXbmhITWQ2Z0t2WmcwaDVrU296Z0RMa3dEYlh5amlJSE4tTl9ndW5FUHA4YWJOU2pMc2FtLWhROENCWUV0R1JmbTZnSDhWNG9HaG5rbHdjVUVsNmcyb1VtaG9TaWJycElScmVrY0FoTGp2OEFiNTZIakFMWDlKUExRbHc?oc=5"
   },
   {
-    "id": "us-85knb",
-    "title": "Cuba’s National Electric Grid Collapses, Reason Unknown - EnergyNow.com",
-    "summary": "Cuba’s National Electric Grid Collapses, Reason Unknown  EnergyNow.com",
+    "id": "us-h62rn",
+    "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
+    "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-15T13:30:10.000Z",
+    "timestamp": "2026-12-15T22:56:36.000Z",
     "region": "US",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
+  },
+  {
+    "id": "gl-obv40",
+    "title": "Solar panel recycling ingenuity earns global industry recognition - The National Tribune",
+    "summary": "Solar panel recycling ingenuity earns global industry recognition  The National Tribune",
+    "source": "Google News Global",
+    "timestamp": "2026-12-16T08:19:29.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUJQVGZiMURxQTdoS1p4VkVoSjY0X29YNlNaUmJvR0ZBcnpiWG5RMDdzb2FubEhhQklNNHE5QWkyWEtTSTlnOU4xaU9KaE9EWXN6M1E1TlRwWWFUQmVGUk1VZjVCVE5MNEtoSlBKeV9VUVpvX1ZYZDVMQlJQV1FGczRyM01BRG4tN3BwQkdFbUVwcFFmZUpaUGJjR0ZSQVpEU0Nv?oc=5"
+  },
+  {
+    "id": "gl-6ewqb",
+    "title": "Hyde Hydrogen Energy Secures Series C Investment from Forders River – Reshaping the Global Energy Production Mode - 36Kr",
+    "summary": "Hyde Hydrogen Energy Secures Series C Investment from Forders River – Reshaping the Global Energy Production Mode  36Kr",
+    "source": "Google News Global",
+    "timestamp": "2026-12-16T08:01:11.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZERTYUtyNzVySjVVcHhQX0laZ1pKR3MzdFJtVlBET1dUYnhIMGxHWFNlZVA1dFRXMVJweFV3bHA2TTBCb05waDBnUmpTTjMwVnpr?oc=5"
+  },
+  {
+    "id": "gl-y4zwn",
+    "title": "Energy Evolution Awards & Conference 2027 – 2nd Edition: Powering the Global Transition Towards a Sustainable Energy Future - Cryptopolitan",
+    "summary": "Energy Evolution Awards & Conference 2027 – 2nd Edition: Powering the Global Transition Towards a Sustainable Energy Future  Cryptopolitan",
+    "source": "Google News Global",
+    "timestamp": "2026-12-16T05:35:41.000Z",
+    "region": "Globe",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5"
-  },
-  {
-    "id": "gl-n6lpx",
-    "title": "NZ’s renewables surge fuels demand for specialist energy cover - Insurance Business",
-    "summary": "NZ’s renewables surge fuels demand for specialist energy cover  Insurance Business",
-    "source": "Google News Global",
-    "timestamp": "2026-12-15T15:44:09.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZlhDMkFSX0ZqblNpNEt1OUI1UkZkNUg0X0ozbGxWLU5TNzdzTUxaRHVBeTYxUE9fTTN1Z0ZzR3oxeVhacGVCMGNGWXpmSk80SzZDdFhtVjJaQWItMmM1U2lCdjRWUEFUM05yMW5UODdhYWlPR3hVMEJvcWhpNG8xY2JYUnZYN05xcDNPZWFkanJ3Nkt2d21oOVlJSi1KczNKS1BNQjhsb0lnUGhsbnhvNnhGYjk2OXBsTWJtbmJlcjFCV210WFhITGVqUXA?oc=5"
-  },
-  {
-    "id": "gl-0i59v",
-    "title": "Divert-Produced Renewable Natural Gas Reaches Japan Through Mitsubishi Corporation Partnership - jiji press",
-    "summary": "Divert-Produced Renewable Natural Gas Reaches Japan Through Mitsubishi Corporation Partnership  jiji press",
-    "source": "Google News Global",
-    "timestamp": "2026-12-15T14:22:00.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81S1k5Zk9fQUxNWUctb1VEUDBpLWp4WlZoZkMwNVZRRzhKSHJaS3FUOVI5VDlndG1peVo1NUoyUV9kY2JONm5xSkdxMUxCUG1PbVh1NmV6UQ?oc=5"
-  },
-  {
-    "id": "gl-ve4zc",
-    "title": "Elan Energy Commits GBP 3 Mn Investment in UK to Create 55 Skilled Jobs in Renewable Energy - Energetica India Magazine",
-    "summary": "Elan Energy Commits GBP 3 Mn Investment in UK to Create 55 Skilled Jobs in Renewable Energy  Energetica India Magazine",
-    "source": "Google News Global",
-    "timestamp": "2026-12-15T10:48:38.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXZpTXlSMXpGVmVwNlNwWWtXM0IwbUY3dW1tcGF6UGlqU05OR1lmR2poRjFiM3hWNFVnU0JSM0JsU0hFQXpoaGRIVk92MjdpRzE0Y2xudkdGNk9ISXJhQUd1cU1hQ2d5V0dqd2JHN3F6X3laWGZMT1d6a3ZSZjNldHk5ZGJFNHRhcEQ5VHpjaE81VXZNdWF0bjUxMVZaVk0tYWIwZzM2cGhhVFZYZjFYQ1dxaEhRYURlYUFTRE03TzB4TURDb2NwMg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmxRUnAtRUxvOXFTNjhQU0FFSVBocmVpV1JlOENMWjJwVjBDakdJcGJ4ZEJZYmpnR2t0d0dOT0FmTlUzTEhmcmQydXp3b3FhZW5vQ1QzbFFRdmtzMDVrRGpJWVRha19RTGtxa19wc242dWE2VjNNa28wd3U0c0RSekZtdXZKRnRhX0pOWjVhZzk2UDNkUmpmWlFOYm84aDNiU2p6M0c5TWY4ZmVETFN0bllyU0dhTDA5dDJvTUNfMTdjdjJ4b0RrdDNUMFEzV3FxaU1LNjlaSlVxQ2U1eGl6aHhJWQ?oc=5"
   }
 ]
