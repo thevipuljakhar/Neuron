@@ -1,6 +1,6 @@
 [
   {
-    "id": "in-zcg97",
+    "id": "in-gb15g",
     "title": "India explores commercial model to use battery storage for grid stability",
     "summary": "The role of BESS systems for grid stabilization gains importance after a 13 May disturbance led to a sudden loss of almost 9 gigawatts of power from the grid at Khavda in Gujarat, where India’s larges...",
     "source": "LiveMint",
@@ -10,7 +10,7 @@
     "link": "https://www.livemint.com/industry/commercial-model-battery-energy-storage-systems-grid-stability-india-11797489805013.html"
   },
   {
-    "id": "in-qb5w2",
+    "id": "in-v4d1x",
     "title": "The new film jubilee: theatrical longevity is making a comeback in the OTT era",
     "summary": "With titles like Dhurandhar: The Revenge and Hanuman Ansh crossing 100 days, exhibitors say sustained theatrical holds and repeat footfalls are back in focus despite faster digital windows.",
     "source": "LiveMint",
@@ -20,7 +20,7 @@
     "link": "https://www.livemint.com/industry/media/indian-films-theatrical-runs-100-days-dhurandhar-drishyam-3-11797405853907.html"
   },
   {
-    "id": "in-x9qfp",
+    "id": "in-1hazn",
     "title": "Centre weighs 40% import duty on electric trucks as Chinese rivals gain ground",
     "summary": "Indian automakers want higher tariffs to curb cheaper Chinese imports, but gaps in domestic truck portfolios and a shortage of high-capacity chargers remain obstacles to electric freight adoption.",
     "source": "LiveMint",
@@ -30,37 +30,57 @@
     "link": "https://www.livemint.com/industry/centre-weighs-40-import-duty-on-electric-trucks-as-chinese-rivals-gain-ground-11797324568437.html"
   },
   {
-    "id": "us-we2wa",
-    "title": "Solar could nearly double its share of US electricity under new law, industry group says - Yahoo",
-    "summary": "Solar could nearly double its share of US electricity under new law, industry group says  Yahoo",
+    "id": "us-3xgco",
+    "title": "Can hackers shut down the US power grid? - globaloilshock.com",
+    "summary": "Can hackers shut down the US power grid?  globaloilshock.com",
     "source": "Google News US",
-    "timestamp": "2026-12-17T14:08:00.000Z",
+    "timestamp": "2026-12-17T19:49:02.000Z",
     "region": "US",
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGRCOU1EY0NiWjFXemhJZDBoUTd2OGhhVG5zdmhsRG9yTW9ZZGR6TjJIdU5pQmZXb3dQejhxVXp6bmJIN2E5V1g5c0JnUHc3RTdvWTlFZ3JXR0ExOV8xNnpDam5jZVZtRWgyZU1JUUdiOGg2X3ZKQWY2VkMyVjJwODVvOTdxSVh0UDVFS0t0NzFjZG1XbVE?oc=5"
+  },
+  {
+    "id": "us-i50tq",
+    "title": "13 States Demand Overhaul of Largest US Power Grid - Yahoo",
+    "summary": "13 States Demand Overhaul of Largest US Power Grid  Yahoo",
+    "source": "Google News US",
+    "timestamp": "2026-12-17T18:19:41.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlZBRS1FN0t1dEJsT3dqUVhvR19GTnRQVURhTE1EcXBDUXBlcnhOTk44Y3d1UzJKS2d2dm5xbldmSVFmNG9QTUNtMU1iMGhHVW9YeXRrTTNRb3pGQmthZHJyTTZKWUMxcnJQNFdXWDI5ZWtXS2tHblRHeU9hcWRWSC1UM2VLTG5xa0hhQ3NXdEhTWGtVQXA1eQ?oc=5"
+  },
+  {
+    "id": "us-m1ik2",
+    "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand - The Register",
+    "summary": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand  The Register",
+    "source": "Google News US",
+    "timestamp": "2026-12-17T18:09:41.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNa1VwcDFzWDB1amJzckFNXzFTOHJveXlLLWZKTy1EbHRIY0wwNmJHdFFLQ2dXQW93Unh0TlV3VkppM01Hc2Itb0p3TnU2dTR3R1dvcGFGSXVwLW9pVXlOSjZjWVNjVlA0dURaY19iTmVJcjJlMGxoQzIyalVzM3htQ002amNZT0psLVZObjVIcV8teF9GNEo4dExrR2hka0M3TW1pS3Y5TW9SVEdjalN3S0NaQ2Qxd0F4bmtjbHFKVTEtQkQtSjYtSEdsUDFiZHBVX21OS0hVR1JjczN0UThOS0JqWXFTRDJJ?oc=5"
+  },
+  {
+    "id": "gl-zfsfz",
+    "title": "China's clean energy system key to affordable, inclusive global transition: expert - 巴士的報",
+    "summary": "China's clean energy system key to affordable, inclusive global transition: expert  巴士的報",
+    "source": "Google News Global",
+    "timestamp": "2026-12-17T14:15:00.000Z",
+    "region": "Globe",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb3JOZ2lXcmoxUTVaYlJLWEhYV3praTd2MWVoMnd4UFY4eUVuRl83enZpZkkyT085ZEVZc2t4TG9uWkZtdFcyXzZWSVhiQ0pYT2VVcVZzV0x4amlJNUFCWGljZ05VMmxsZGx2NVp6R2ZMSFNBV3JSZU9xdzdoVEZHUFYxaWNqQjJJU20wYVpXUEpaWjFzVEE5TDRQZkExa1dFWkl2azJsOXBwMFNHOWlzZDZ3dFFiekRsM2lYa3NRNE9JUFNQVXllQjFtaw?oc=5"
+  },
+  {
+    "id": "gl-tgsn8",
+    "title": "Offshore Wind Energy: Vestas Identifies Cause of Rotor Blade Failure – Shares Rise Sharply - Renewable Energy Industry",
+    "summary": "Offshore Wind Energy: Vestas Identifies Cause of Rotor Blade Failure – Shares Rise Sharply  Renewable Energy Industry",
+    "source": "Google News Global",
+    "timestamp": "2026-12-17T11:40:19.000Z",
+    "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTFObm1yWkFHTkhoaW1fUEowWnNISHU3SzVFWUp6WUFkamJZZmk5SUtSRnRfWTRZaUFLd2V5eTBCUHhtODdYSURlNHNXWHk2NjdxeUNrY25VZXBkOG0weXU0cGJGcDRPX2N4X3NMLXJONkZpaGM1M0hhcnFmbFBuLUc1NlRhQ2lzcUJ6X053?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORktfaFcyellZeFp5RDBrdzhWdUFSeFRGV0JSTDV0QnJ6OU5LQkhEUWlIdklTX1E4N2w0LWlTenpqd01KOFd2MTdNS3VVdnBueHRIUVgta05xZnFOMDNCaU9VeU05blZjRW1qVFVMNDBOdmdoMXdXTWVxVE9qSjREdjlHUGJadC1mSEdKVXNacTluaGotN0xNYzBCMDlzOEE3VTFPMVhMc0tlVHNxZXdqRTc3ZjVxT1ZZYTJoa3VOWlBhUFljU0hQTGhsdTNmRWxENnBlN1RRemJydy1BUWRKbGlHNkFEdzdZ?oc=5"
   },
   {
-    "id": "us-vkutx",
-    "title": "Ohio approves new rules to protect FirstEnergy customers from data center costs - Cleveland.com",
-    "summary": "Ohio approves new rules to protect FirstEnergy customers from data center costs  Cleveland.com",
-    "source": "Google News US",
-    "timestamp": "2026-12-17T11:30:00.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX2xXbndEZzFlYUxDT1c5QnNlUW1ZU0ZGZ0s4ZmY2YW43SjZXZlJGdDNMQ2htd19CNTY5dWRkUnIwNlFkQ3c3OUZRNGloNFRqbWVwSGsyRERYWnYyaXJ0SEtiQjZOdWxVQ2VBSGM2WXVLeVhQTDdoZ2hPLUZLR2tVS1p1bndIVUxSLU1MTGtGRDdJaGl1WEhudUo2WXRwX0NNZllEdExPQkVRRHVZWklJVFFZRFNKRWEyRFI5Q3VTWXo?oc=5"
-  },
-  {
-    "id": "us-zm4up",
-    "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says - ABC News - Breaking News, Latest News and Videos",
-    "summary": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says  ABC News - Breaking News, Latest News and Videos",
-    "source": "Google News US",
-    "timestamp": "2026-12-17T08:22:40.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUkzTWpka01hQjBxQVRNZEhOWHZETDQ3LTd5cFQzdGRsQTdXLUI0SjhDRktjanBOX0JESFJOQWMzVWNWSnZXd3Uzby1SaXlQMHg4SWxsVkVJUnFaWXE3NG00c2p2R1pTSEhrYnhhMlRzZ08yQmZJSTJDTDAzN2ZaMlhNZ0NjVWE5VW93ajlRNlhUN2JfUjVBV1l3b0ZBcjh5Q01LNkFaZ053MmNZ0gGyAUFVX3lxTE05RjBQN0ZOeHB3bUpIc21aTGJuRk1hTmVQLXEwWWJYdnVsRVFFY05rcDFoRThWOGZwWjdrVE5sNVNWNk11YkZUYk5aOFh2MmlJcEpFd3ZaQUtEVTZtbDdleVBjaUR6ZVo1cmpySTNweXBFMEVKZVBsN1YzYkFrOUxFWF8yai1FMHJST0tWZGNlMEZvdkNGbUV1MExKZWpPdTBBbkdvcUZ4eW5QWDgwalBFQmc?oc=5"
-  },
-  {
-    "id": "gl-mvwf1",
+    "id": "gl-lgto8",
     "title": "World Renewable Energy Aggregation Controllers - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
     "summary": "World Renewable Energy Aggregation Controllers - Market Analysis, Forecast, Size, Trends and Insights  IndexBox",
     "source": "Google News Global",
@@ -68,25 +88,5 @@
     "region": "Globe",
     "category": "Renewable",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR1VDT0s2VWUybl96aEdzblRCYkoxWTQ0M1RteDd3a2pzRm03S2ttdnZ6V1NOS1ZncG5kYmVkMS1BdG9Bc0h3M3pIQkpIeG5XUjN2bGNMaXVFeUxpMmdLTGVHdlpOYklUQ21tX0pjZDBQNW0xeld2Znl2dEN1bUtqRmNrcGhMV0tIZVN1Z1pJRUwxS0dXRXNINHMwVlM0dVhwbWxyUG5hN3VTcmNtckFMa3pzWDVBVXI5UVJqQ1ZYMk5rYjRWOHA3UTd5ZHBZc1prZWdmNzRHYklqQWdkRldKR2htbDJGeV91d3B1V0owYmNsSV85c1ZZQw?oc=5"
-  },
-  {
-    "id": "gl-4qi0k",
-    "title": "Phoenix International Contributes Expertise to the Wave Energy Sector - Marine Link",
-    "summary": "Phoenix International Contributes Expertise to the Wave Energy Sector  Marine Link",
-    "source": "Google News Global",
-    "timestamp": "2026-12-16T15:59:36.000Z",
-    "region": "Globe",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGajdLb2FPVDVkSXRPMl9tWFktdmJ3YTQ4ekVQMExSYUdQWkNybTA1dzJaNjBVUDJxQnQ2SGtXYmZMNzhIamRaeGYzazR3VXgtR2ttZ2V1b1h6MlM2RkhWNjJ5N0hESWRyLS1MV3J5MWxpbjlsdm1KeVlMeE8?oc=5"
-  },
-  {
-    "id": "gl-enp87",
-    "title": "Deloitte Romania assisted international renewable energy group CCE Holding in the sale of its Romanian project portfolio to Zephyrus Wing Energies - Deloitte",
-    "summary": "Deloitte Romania assisted international renewable energy group CCE Holding in the sale of its Romanian project portfolio to Zephyrus Wing Energies  Deloitte",
-    "source": "Google News Global",
-    "timestamp": "2026-12-16T12:28:56.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeGoybDYxUFJBbDEzRHZiRVVSVUlMcVJHQlY0UHNHUTdJY1ZTU3EtRkRjVnUwbDgxLXZTekhBVjhwOHp2MjhPbThpWU9vR3I5Z19sS05TbkdUM2dmbkpOendGcHFqS2dzOHdvNU9QSkZVcGlTcEtkeFZTc3MyY3Q3NGczRUUtUEhCN2lPUXBOR3JXUC1lV3dyNU44ZUJqRzJRVzN5M0dmZm1PRDNxcV9zb3psMFBNeHRKV29GWktQS3hBZy1DOV9mOVBkc0d5N2c1SnZ0UGVWQUR6Vm1RNEZWMWFYaEhaakNDT0VMZVE2VDZmWFU5MjdrWF83SnA5YmZFV0MzalRUdTNSeTBHRlVHV1BzYm5YSFhwcGVDT21xeFR4ZGg3dTl5UzRtenVBMUVXemc?oc=5"
   }
 ]
