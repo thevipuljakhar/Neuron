@@ -1,16 +1,26 @@
 [
   {
-    "id": "in-exigo",
-    "title": "India telecom in 2027: tariff hikes, satellite disruption and the AI race",
-    "summary": "Operators are counting on tariff increases to lift returns, even as Vodafone Idea's funding needs, satellite internet regulation and investments in AI infrastructure shape the sector's next phase.",
+    "id": "in-zcg97",
+    "title": "India explores commercial model to use battery storage for grid stability",
+    "summary": "The role of BESS systems for grid stabilization gains importance after a 13 May disturbance led to a sudden loss of almost 9 gigawatts of power from the grid at Khavda in Gujarat, where India’s larges...",
     "source": "LiveMint",
-    "timestamp": "2026-12-17T03:00:31.000Z",
+    "timestamp": "2026-12-17T07:38:06.000Z",
     "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/telecom/india-telecom-tariff-hikes-satellite-internet-ai-jio-airtel-vodafone-idea-2027-11797325358802.html"
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/commercial-model-battery-energy-storage-systems-grid-stability-india-11797489805013.html"
   },
   {
-    "id": "in-c76z3",
+    "id": "in-qb5w2",
+    "title": "The new film jubilee: theatrical longevity is making a comeback in the OTT era",
+    "summary": "With titles like Dhurandhar: The Revenge and Hanuman Ansh crossing 100 days, exhibitors say sustained theatrical holds and repeat footfalls are back in focus despite faster digital windows.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-17T05:27:58.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/media/indian-films-theatrical-runs-100-days-dhurandhar-drishyam-3-11797405853907.html"
+  },
+  {
+    "id": "in-x9qfp",
     "title": "Centre weighs 40% import duty on electric trucks as Chinese rivals gain ground",
     "summary": "Indian automakers want higher tariffs to curb cheaper Chinese imports, but gaps in domestic truck portfolios and a shortage of high-capacity chargers remain obstacles to electric freight adoption.",
     "source": "LiveMint",
@@ -20,57 +30,47 @@
     "link": "https://www.livemint.com/industry/centre-weighs-40-import-duty-on-electric-trucks-as-chinese-rivals-gain-ground-11797324568437.html"
   },
   {
-    "id": "in-j04zr",
-    "title": "India-US trade deal: Energy ties offer India a hedge against West Asia turmoil",
-    "summary": "A proposed $500 billion purchase of US goods over five years could expand India's access to American energy supplies, strengthen diversification and help cushion the economy against volatile oil price...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-15T07:16:57.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/energy/indiaus-trade-deal-energy-ties-offer-india-a-hedge-against-west-asia-turmoil-11792394613829.html"
-  },
-  {
-    "id": "in-untdw",
-    "title": "NTPC in talks with SBI, PFC, World Bank for loans with over 40-year tenures to set up nuclear power plants",
-    "summary": "The government is pushing for long-term loans to make nuclear power projects and their tariffs viable.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-15T01:00:54.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/energy/ntpc-talks-sbi-pfc-world-bank-loans-40-year-tenures-nuclear-power-plants-11796986425994.html"
-  },
-  {
-    "id": "us-bonwr",
-    "title": "AI Infrastructure Stocks Power Up. These 2 Stocks Jump. - Investor's Business Daily",
-    "summary": "AI Infrastructure Stocks Power Up. These 2 Stocks Jump.  Investor's Business Daily",
+    "id": "us-we2wa",
+    "title": "Solar could nearly double its share of US electricity under new law, industry group says - Yahoo",
+    "summary": "Solar could nearly double its share of US electricity under new law, industry group says  Yahoo",
     "source": "Google News US",
-    "timestamp": "2026-12-16T21:19:00.000Z",
+    "timestamp": "2026-12-17T14:08:00.000Z",
+    "region": "US",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTFObm1yWkFHTkhoaW1fUEowWnNISHU3SzVFWUp6WUFkamJZZmk5SUtSRnRfWTRZaUFLd2V5eTBCUHhtODdYSURlNHNXWHk2NjdxeUNrY25VZXBkOG0weXU0cGJGcDRPX2N4X3NMLXJONkZpaGM1M0hhcnFmbFBuLUc1NlRhQ2lzcUJ6X053?oc=5"
+  },
+  {
+    "id": "us-vkutx",
+    "title": "Ohio approves new rules to protect FirstEnergy customers from data center costs - Cleveland.com",
+    "summary": "Ohio approves new rules to protect FirstEnergy customers from data center costs  Cleveland.com",
+    "source": "Google News US",
+    "timestamp": "2026-12-17T11:30:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRE92cFZjVzJEeHdoLVNoMWxBcERlSVhZZ1hyRzVvYjZjRld4MVc0eFVxVXZRRW9LdFAtN2RFc2pURk02SmF5LUtaN2JPcjdIZWJieHBSUE0tUlpZb1R2MWJ6d0JNOE4xaFNRV29kTS1ZUi1SckN6TFZJYlppNDJvZlZpWHFIVnFWb0x0ZWVWNzF3ODEzYks5TnBsN1dRUGV1b1lB?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX2xXbndEZzFlYUxDT1c5QnNlUW1ZU0ZGZ0s4ZmY2YW43SjZXZlJGdDNMQ2htd19CNTY5dWRkUnIwNlFkQ3c3OUZRNGloNFRqbWVwSGsyRERYWnYyaXJ0SEtiQjZOdWxVQ2VBSGM2WXVLeVhQTDdoZ2hPLUZLR2tVS1p1bndIVUxSLU1MTGtGRDdJaGl1WEhudUo2WXRwX0NNZllEdExPQkVRRHVZWklJVFFZRFNKRWEyRFI5Q3VTWXo?oc=5"
   },
   {
-    "id": "us-k81ex",
-    "title": "Biggest US Grid PJM Proposes Canceling May 2027 Power Auction - Bloomberg.com",
-    "summary": "Biggest US Grid PJM Proposes Canceling May 2027 Power Auction  Bloomberg.com",
+    "id": "us-zm4up",
+    "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says - ABC News - Breaking News, Latest News and Videos",
+    "summary": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says  ABC News - Breaking News, Latest News and Videos",
     "source": "Google News US",
-    "timestamp": "2026-12-16T21:06:30.000Z",
+    "timestamp": "2026-12-17T08:22:40.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUtfOE9URUtfd0htQ25JanFJa20xSzNKQVFZVXdUNnFOcTl2Mm1IbFo2V29hWFpYU2NJSEZRWUhjY0ZZalN1TTRpcmk0MFBWOWNjbXhsS3JIdnlPdGxYeXdVTk5YVHUzUzY4bTVlQTVlZFlsc3lqUnNjbW5kYk1idkd0MEs2U1I0RUQ5STd0Y2ZRTlpNdlBPYmRBRm53OGNYVTU0YVFOaw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUkzTWpka01hQjBxQVRNZEhOWHZETDQ3LTd5cFQzdGRsQTdXLUI0SjhDRktjanBOX0JESFJOQWMzVWNWSnZXd3Uzby1SaXlQMHg4SWxsVkVJUnFaWXE3NG00c2p2R1pTSEhrYnhhMlRzZ08yQmZJSTJDTDAzN2ZaMlhNZ0NjVWE5VW93ajlRNlhUN2JfUjVBV1l3b0ZBcjh5Q01LNkFaZ053MmNZ0gGyAUFVX3lxTE05RjBQN0ZOeHB3bUpIc21aTGJuRk1hTmVQLXEwWWJYdnVsRVFFY05rcDFoRThWOGZwWjdrVE5sNVNWNk11YkZUYk5aOFh2MmlJcEpFd3ZaQUtEVTZtbDdleVBjaUR6ZVo1cmpySTNweXBFMEVKZVBsN1YzYkFrOUxFWF8yai1FMHJST0tWZGNlMEZvdkNGbUV1MExKZWpPdTBBbkdvcUZ4eW5QWDgwalBFQmc?oc=5"
   },
   {
-    "id": "us-p5omu",
-    "title": "Largest US grid operator's use of emergency actions to keep lights on reached records in 2026 - Reuters",
-    "summary": "Largest US grid operator's use of emergency actions to keep lights on reached records in 2026  Reuters",
-    "source": "Google News US",
-    "timestamp": "2026-12-16T20:55:06.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNS1lTUV92U3pYSk9tWHZDenlyemtsQVpReVFwOXVFU2FPaVV5aHYtbi03MHhIUHRLei01UzB6XzU5TVRoMGpNUE1yQnNGeU9Vb29jR0w5Q1hobnp1YnNMbkhhamFHLVFfUDZ3SGZvZWxEQmlFcVZvVkZpeUFlb211dXBLVThjWWJUZnJ0c1pGVXdTcHpqdWNYQ2plZVI1eTIwWF9JWVI2WVJpcFJUSDc3d21fSlo1c3hnbTNUSGhpQ1RNTHNVU1NzREpaXzY2QQ?oc=5"
+    "id": "gl-mvwf1",
+    "title": "World Renewable Energy Aggregation Controllers - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+    "summary": "World Renewable Energy Aggregation Controllers - Market Analysis, Forecast, Size, Trends and Insights  IndexBox",
+    "source": "Google News Global",
+    "timestamp": "2026-12-17T11:31:10.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR1VDT0s2VWUybl96aEdzblRCYkoxWTQ0M1RteDd3a2pzRm03S2ttdnZ6V1NOS1ZncG5kYmVkMS1BdG9Bc0h3M3pIQkpIeG5XUjN2bGNMaXVFeUxpMmdLTGVHdlpOYklUQ21tX0pjZDBQNW0xeld2Znl2dEN1bUtqRmNrcGhMV0tIZVN1Z1pJRUwxS0dXRXNINHMwVlM0dVhwbWxyUG5hN3VTcmNtckFMa3pzWDVBVXI5UVJqQ1ZYMk5rYjRWOHA3UTd5ZHBZc1prZWdmNzRHYklqQWdkRldKR2htbDJGeV91d3B1V0owYmNsSV85c1ZZQw?oc=5"
   },
   {
-    "id": "gl-tpki2",
+    "id": "gl-4qi0k",
     "title": "Phoenix International Contributes Expertise to the Wave Energy Sector - Marine Link",
     "summary": "Phoenix International Contributes Expertise to the Wave Energy Sector  Marine Link",
     "source": "Google News Global",
@@ -80,23 +80,13 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGajdLb2FPVDVkSXRPMl9tWFktdmJ3YTQ4ekVQMExSYUdQWkNybTA1dzJaNjBVUDJxQnQ2SGtXYmZMNzhIamRaeGYzazR3VXgtR2ttZ2V1b1h6MlM2RkhWNjJ5N0hESWRyLS1MV3J5MWxpbjlsdm1KeVlMeE8?oc=5"
   },
   {
-    "id": "gl-clsyg",
-    "title": "Energy employment continues to grow globally - Enlit World",
-    "summary": "Energy employment continues to grow globally  Enlit World",
+    "id": "gl-enp87",
+    "title": "Deloitte Romania assisted international renewable energy group CCE Holding in the sale of its Romanian project portfolio to Zephyrus Wing Energies - Deloitte",
+    "summary": "Deloitte Romania assisted international renewable energy group CCE Holding in the sale of its Romanian project portfolio to Zephyrus Wing Energies  Deloitte",
     "source": "Google News Global",
-    "timestamp": "2026-12-16T09:22:42.000Z",
-    "region": "Globe",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFRmZUpoYVAzUTJ5WGVkUDlBRUd0MW8yVkJPUFFiUXZZWERZRGE3MnJXcTFteWlOSGRCUWJrZFFmU2ZXcmEtdUxaME45c2JqOTczQkNJbFVzQTFheWxpbmY0TEV3U19lNGdqajNtTGxmN0lEeHd3WmFvaWVXT2thSTdn?oc=5"
-  },
-  {
-    "id": "gl-pe9zr",
-    "title": "Hyde Hydrogen Energy Secures Series C Investment from Forders River – Reshaping the Global Energy Production Mode - 36Kr",
-    "summary": "Hyde Hydrogen Energy Secures Series C Investment from Forders River – Reshaping the Global Energy Production Mode  36Kr",
-    "source": "Google News Global",
-    "timestamp": "2026-12-16T08:01:11.000Z",
+    "timestamp": "2026-12-16T12:28:56.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZERTYUtyNzVySjVVcHhQX0laZ1pKR3MzdFJtVlBET1dUYnhIMGxHWFNlZVA1dFRXMVJweFV3bHA2TTBCb05waDBnUmpTTjMwVnpr?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQeGoybDYxUFJBbDEzRHZiRVVSVUlMcVJHQlY0UHNHUTdJY1ZTU3EtRkRjVnUwbDgxLXZTekhBVjhwOHp2MjhPbThpWU9vR3I5Z19sS05TbkdUM2dmbkpOendGcHFqS2dzOHdvNU9QSkZVcGlTcEtkeFZTc3MyY3Q3NGczRUUtUEhCN2lPUXBOR3JXUC1lV3dyNU44ZUJqRzJRVzN5M0dmZm1PRDNxcV9zb3psMFBNeHRKV29GWktQS3hBZy1DOV9mOVBkc0d5N2c1SnZ0UGVWQUR6Vm1RNEZWMWFYaEhaakNDT0VMZVE2VDZmWFU5MjdrWF83SnA5YmZFV0MzalRUdTNSeTBHRlVHV1BzYm5YSFhwcGVDT21xeFR4ZGg3dTl5UzRtenVBMUVXemc?oc=5"
   }
 ]
