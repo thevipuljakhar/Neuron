@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-u4qwe",
+    "id": "in-gm90f",
+    "title": "Critical minerals: 2027 to test India’s self-reliance push",
+    "summary": "After a year of policy announcements and incentives, the focus shifts to execution as India seeks to build domestic refining, recycling and rare earth magnet capacity and reduce import dependence—all...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-18T04:00:36.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/critical-minerals-2027-to-test-india-s-self-reliance-push-11796399399903.html"
+  },
+  {
+    "id": "in-dzy3r",
     "title": "India’s 2027 energy security battle: finding more oil, building bigger buffers",
     "summary": "After 2026's supply disruptions exposed the risks of import dependence, India is looking to diversify crude sourcing, ramp up domestic exploration and expand strategic reserves in 2027.",
     "source": "LiveMint",
@@ -10,7 +20,7 @@
     "link": "https://www.livemint.com/industry/energy/indias-2027-energy-security-battle-finding-more-oil-building-bigger-buffers-11797489719964.html"
   },
   {
-    "id": "in-xeaix",
+    "id": "in-liix2",
     "title": "India’s green energy push in 2027 to focus on storage, grid expansion",
     "summary": "India’s renewable capacity has reached 303GW, but the next phase of its energy transition will depend on storage, transmission and reliable power delivery. Analysts expect hybrid and firm renewable pr...",
     "source": "LiveMint",
@@ -20,7 +30,7 @@
     "link": "https://www.livemint.com/industry/energy/india-green-energy-push-2027-storage-transmission-capacity-hybrid-solar-power-11796398673499.html"
   },
   {
-    "id": "in-5oh2p",
+    "id": "in-9svs6",
     "title": "BIS turns up the heat on powerbank makers, Ambrane loses licence",
     "summary": "BIS is tightening scrutiny of powerbank makers following the cancellation of market leader Ambrane’s registration licence.",
     "source": "LiveMint",
@@ -30,7 +40,7 @@
     "link": "https://www.livemint.com/industry/manufacturing/ambrane-india-powerbank-fire-safety-hazard-flights-11797496053465.html"
   },
   {
-    "id": "in-3r24z",
+    "id": "in-qruf5",
     "title": "India explores commercial model to use battery storage for grid stability",
     "summary": "The role of BESS systems for grid stabilization gains importance after a 13 May disturbance led to a sudden loss of almost 9 gigawatts of power from the grid at Khavda in Gujarat, where India’s larges...",
     "source": "LiveMint",
@@ -40,7 +50,7 @@
     "link": "https://www.livemint.com/industry/commercial-model-battery-energy-storage-systems-grid-stability-india-11797489805013.html"
   },
   {
-    "id": "in-qqolh",
+    "id": "in-ijus4",
     "title": "The new film jubilee: theatrical longevity is making a comeback in the OTT era",
     "summary": "With titles like Dhurandhar: The Revenge and Hanuman Ansh crossing 100 days, exhibitors say sustained theatrical holds and repeat footfalls are back in focus despite faster digital windows.",
     "source": "LiveMint",
@@ -50,27 +60,17 @@
     "link": "https://www.livemint.com/industry/media/indian-films-theatrical-runs-100-days-dhurandhar-drishyam-3-11797405853907.html"
   },
   {
-    "id": "in-qe012",
-    "title": "Centre weighs 40% import duty on electric trucks as Chinese rivals gain ground",
-    "summary": "Indian automakers want higher tariffs to curb cheaper Chinese imports, but gaps in domestic truck portfolios and a shortage of high-capacity chargers remain obstacles to electric freight adoption.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-16T00:39:35.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/centre-weighs-40-import-duty-on-electric-trucks-as-chinese-rivals-gain-ground-11797324568437.html"
-  },
-  {
-    "id": "us-g1hbm",
-    "title": "Data centers across DMV could be shut down to prevent rolling blackouts in the summer - WJLA",
-    "summary": "Data centers across DMV could be shut down to prevent rolling blackouts in the summer  WJLA\nCutting power to data centers may be only way to prevent rolling outages in summer, grid agency says  ABC Ne...",
+    "id": "us-nnui4",
+    "title": "US startup wins DOE approval to run nuclear reactor powering NVIDIA system off-grid - Interesting Engineering",
+    "summary": "US startup wins DOE approval to run nuclear reactor powering NVIDIA system off-grid  Interesting Engineering",
     "source": "Google News US",
-    "timestamp": "2026-12-18T02:59:58.000Z",
+    "timestamp": "2026-12-18T01:38:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONjdvcjMwcVhzQXJZamZVNF9uOVkyNlktSzJWM2hmZ21SWEtuenF1ZmowYzl0YlBsTTNJeXJpY0FLY1lab2R3SlgyUmQwT3I5eWlxeHF5QTFsd3RCWHlIbE9RSDhtSTFhWUoyRmVsNlItWkZmbEVFeTNxV0VHZnFYMjZod1dsS0R4M3oxRzZkNzlneFdqclRQdS1MVWotWjdOai1DXzUwREluNlBTb0pLcEFISXVaOGNjekFNVzRCTXhneWhSMXU0bHJJU1cyRkFNQ1JYUTdEeDNKdEZPbjFBSnNaeXpjUkVnZGtyeUxJd3ZYWl9GU3E2blliaEg2QkE4RTJ3?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1pUN3lFTXBYeTZpNFB6RmZ5QjhUd3hYTURyLUg0anFjWHhtU19Nem1HOVZiWXhlajc5OS1NVHl6RWo0dTlSNUEtOXBiUC03RFBkTTNtQXBpOGdyOUFSeTVmZXNvN1d6aG9aSVN2S294ZWpVWTJVU2FQZzVGck5nc0hFeGZiZkE0V1IzS1pXYk1YZUI5VHc?oc=5"
   },
   {
-    "id": "us-u2w7s",
+    "id": "us-ruyp0",
     "title": "U.S. Battery Storage Hits Record Highs Despite Policy Rollbacks - Crude Oil Prices Today | OilPrice.com",
     "summary": "U.S. Battery Storage Hits Record Highs Despite Policy Rollbacks  Crude Oil Prices Today | OilPrice.com",
     "source": "Google News US",
@@ -80,43 +80,43 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPalgwOVBKejkwOWFyS0UwZ0dGeEZUcVlLbXMweFc2V0t4VHZGTXFhcWlKMGFsZ0kzMm8za21yV1N6Vy1xUDRadzZ1Y1I5bW1TMU1UTlN2N3Jocm9xcWZRWlM3N0xteTJsZVBWMXV0amd0OHg1SWxWUUhTMDF2MDN0UHAxVmhtMzdibmVUSkY0VEdVU29na2JYa2ZaUnJLTmt2WDAtOG5lZ0h4WmpWZkHSAbMBQVVfeXFMT2FTRkJiVXNzUjRpMVJ0Q215cWVtV1RnX1g3SmFTLXNVZ0FLSTNPaHNPLTdLdDdDNTRCdUVoY1IxTHJoSC0ya1RDXzcxaU1LUzI1SHhSYmRVcGZFOFIxNEhmVEFTdXNWTEJ3ZDRydUNXX0ZoLU1EYURESlVsX3ppM0Z4b19zU1I2b042SkR4QkFsanh2c0pnQWtDMU43cTNQc0dMYUxOdWVieE9aME1fV3EwZXc?oc=5"
   },
   {
-    "id": "us-x7t67",
-    "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
-    "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
+    "id": "us-ykve7",
+    "title": "Iran Vows to Respond to US Strikes, Says US Energy Companies’ Facilities are ‘Exposed’ - EnergyNow.com",
+    "summary": "Iran Vows to Respond to US Strikes, Says US Energy Companies’ Facilities are ‘Exposed’  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-17T22:59:58.000Z",
+    "timestamp": "2026-12-17T23:01:00.000Z",
     "region": "US",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcV9uQXRCTm5tOHBuaTJwNV9UMldBcXRTSWxzRHZzanNfSXRheldfYkdHYzRHZVFRbDNWOTRvNmhXLXV2cWVyaWZYZnhVTmtJN3llNEc4ZXlNaXdIMlY3UjQxc2NBUW9lZmlLajRUb3kyMmhjVEowMGlBU2J5TXBwZWF0WjRYeFNlMUhVTEdEYk1ObHB4QVo4SnZNNFlwMzRIWm0yQWtFamJjZFlpcEUxMjl2cw?oc=5"
   },
   {
-    "id": "gl-2z2vi",
-    "title": "Making the most of every ray: The next chapter of solar and energy storage - Asian Power",
-    "summary": "Making the most of every ray: The next chapter of solar and energy storage  Asian Power",
+    "id": "gl-mlzsy",
+    "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage - Energy-Storage.News",
+    "summary": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage  Energy-Storage.News",
     "source": "Google News Global",
-    "timestamp": "2026-12-18T02:09:49.000Z",
+    "timestamp": "2026-12-18T08:46:07.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGJKVHdHcUJEemtZV0J0R1NNM0E0aFp0WURJNUpLakYzRzRsRGFqakE4dVBQVUczZzIxZWJrbWdFWWlTUFFfNHVINmU5c0ltc1RucGhkbGlYcWRlVHAxV2wwU0hrVGVfV1cyaVBxc3FDb1pwQXl5V2RWaS1KYnBjeW85bGdDc2dYdE9HZ0tPMmFmbUgxOURjVHRUZUVyMTdRSHUtbHlJbUVBZjNKaHdJYzNMSXV5THJLLWE4Y0tB?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVhvUFZoSXJ3UDljZ2FxLTJ6OXJMd0JwRU9tZ3lXREpNMjVERDVtQ2hYNmtGQkJDRnRpWlppdktKYk1aWVNRcWs0YVRqWjFpT0liTHhPcTBVRTlTZGJKMkp4NEhZMHJRTjJjN0tfbm00cFlPSVFFT3hzMUY3c0RzUVpsTzR4elk1dG1OR1hqRUpZMDNNLXBNbmdfdzd5TVhkckJMcUtucHVwZw?oc=5"
   },
   {
-    "id": "gl-hodl4",
-    "title": "China's clean energy system key to affordable, inclusive global transition: expert - 巴士的報",
-    "summary": "China's clean energy system key to affordable, inclusive global transition: expert  巴士的報",
+    "id": "gl-kp5a0",
+    "title": "How Does the iShares Global Clean Energy ETF (NASDAQ:ICLN) Screen Companies in Renewable Energy? - Kalkine",
+    "summary": "How Does the iShares Global Clean Energy ETF (NASDAQ:ICLN) Screen Companies in Renewable Energy?  Kalkine",
     "source": "Google News Global",
-    "timestamp": "2026-12-17T14:15:00.000Z",
+    "timestamp": "2026-12-18T05:59:00.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2JNWEpJbFNESS0zemtaWldzY19qdDN5MHlHajUxY1RqeVVJUURXV3lhc2ZnS0ppYTNsUWlybzFkV1gweU1VOFR4RGhQYmxEQmFYbDFVVjMxUGFSU2F4WGlaaFJiV09DSWxvRjlud3hFUjVTZXdYTmdjX2RFOGpkMjNFdGlRQy1EN21aaEhOUW5fOW02bThNbTNYT2dvOC1XT0tRcEhyU1o5UHdzUFFjU3kzbm4ySWJjUEduU2xOc3VQQmtjaHc?oc=5"
+  },
+  {
+    "id": "gl-5ld14",
+    "title": "BIM Energy and Huali Group collaborate on DPPA, aiming to green the global supply chain. - Vietnam.vn",
+    "summary": "BIM Energy and Huali Group collaborate on DPPA, aiming to green the global supply chain.  Vietnam.vn",
+    "source": "Google News Global",
+    "timestamp": "2026-12-18T05:38:35.000Z",
     "region": "Globe",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb3JOZ2lXcmoxUTVaYlJLWEhYV3praTd2MWVoMnd4UFY4eUVuRl83enZpZkkyT085ZEVZc2t4TG9uWkZtdFcyXzZWSVhiQ0pYT2VVcVZzV0x4amlJNUFCWGljZ05VMmxsZGx2NVp6R2ZMSFNBV3JSZU9xdzdoVEZHUFYxaWNqQjJJU20wYVpXUEpaWjFzVEE5TDRQZkExa1dFWkl2azJsOXBwMFNHOWlzZDZ3dFFiekRsM2lYa3NRNE9JUFNQVXllQjFtaw?oc=5"
-  },
-  {
-    "id": "gl-7hdhj",
-    "title": "Offshore Wind Energy: Vestas Identifies Cause of Rotor Blade Failure – Shares Rise Sharply - Renewable Energy Industry",
-    "summary": "Offshore Wind Energy: Vestas Identifies Cause of Rotor Blade Failure – Shares Rise Sharply  Renewable Energy Industry",
-    "source": "Google News Global",
-    "timestamp": "2026-12-17T11:40:19.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORktfaFcyellZeFp5RDBrdzhWdUFSeFRGV0JSTDV0QnJ6OU5LQkhEUWlIdklTX1E4N2w0LWlTenpqd01KOFd2MTdNS3VVdnBueHRIUVgta05xZnFOMDNCaU9VeU05blZjRW1qVFVMNDBOdmdoMXdXTWVxVE9qSjREdjlHUGJadC1mSEdKVXNacTluaGotN0xNYzBCMDlzOEE3VTFPMVhMc0tlVHNxZXdqRTc3ZjVxT1ZZYTJoa3VOWlBhUFljU0hQTGhsdTNmRWxENnBlN1RRemJydy1BUWRKbGlHNkFEdzdZ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1RRMHEtdjdBOWlhNTZscTkxZlpUZC10eTdBY3Yydk5CZC0zU2tqdG9MbDRKT2ZtanRCM2dsOTJ6aHJPVGtNS0hMZWxLWXhHWWFzdjlqRVdNYVo3WHZtOF9RaUg4SHVaclpaQzh0anNqRXdQcjJGVGx2N2NBbERsS3dvTFNRRnY0aGV2UGgyeTRybDNTVFJ4Z2JfamZtNDBWOXQxVVFjVEZ6eUE?oc=5"
   }
 ]
