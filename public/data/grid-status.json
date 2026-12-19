@@ -1,27 +1,27 @@
 {
   "india": {
-    "demand": 244.8,
+    "demand": 236.9,
     "capacity": 435.5,
-    "frequency": 50,
-    "deficit": 0.4,
+    "frequency": 49.95,
+    "deficit": 0.2,
     "status": "Normal",
-    "renewablesInstant": 79.1,
-    "updateTime": "2026-12-19T03:36:44.093Z"
+    "renewablesInstant": 80.9,
+    "updateTime": "2026-12-19T09:49:38.773Z"
   },
   "us": {
-    "demand": 717.8,
+    "demand": 726.3,
     "capacity": 1250.2,
-    "reserveMargin": 18.7,
+    "reserveMargin": 17.8,
     "status": "Normal",
-    "renewablesInstant": 176.7,
-    "updateTime": "2026-12-19T03:36:44.093Z"
+    "renewablesInstant": 192,
+    "updateTime": "2026-12-19T09:49:38.773Z"
   },
   "global": {
-    "euGasStorage": 73.1,
+    "euGasStorage": 73.2,
     "globalDemandGrowth": 2.8,
-    "lngFleetActive": 646,
+    "lngFleetActive": 652,
     "coalPhaseoutRate": -1.2,
     "status": "Normal",
-    "updateTime": "2026-12-19T03:36:44.093Z"
+    "updateTime": "2026-12-19T09:49:38.773Z"
   }
 }
