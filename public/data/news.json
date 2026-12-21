@@ -1,6 +1,6 @@
 [
   {
-    "id": "in-gbub2",
+    "id": "in-sq3wb",
     "title": "Noida Airport to get CAT III certification soon? What it means for flights during Delhi-NCR fog",
     "summary": "Noida International Airport is expected to receive CAT III certification soon, allowing suitably equipped aircraft to land in significantly reduced visibility. The move could help minimise fog-related...",
     "source": "LiveMint",
@@ -10,7 +10,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/noida-airport-to-get-cat-iii-certification-soon-what-it-means-for-flights-during-delhi-ncr-fog-11797833116380.html"
   },
   {
-    "id": "in-1xpue",
+    "id": "in-1zta0",
     "title": "From promise to execution: India to add 1GW data centre capacity in 2027",
     "summary": "The growth in data centres faces significant challenges, particularly the availability of adequate power infrastructure to support the expected 1GW capacity addition.",
     "source": "LiveMint",
@@ -20,7 +20,7 @@
     "link": "https://www.livemint.com/industry/infotech/data-centres-capacity-addition-2027-power-infrastructure-challenges-gpus-ai-11797422442801.html"
   },
   {
-    "id": "in-a63nd",
+    "id": "in-yic7t",
     "title": "ISA to help Indian solar firms tap Africa's green energy market",
     "summary": "The move would help Indian companies gain experience in Africa and grow their market share in a region largely dominated by Chinese players.",
     "source": "LiveMint",
@@ -30,7 +30,7 @@
     "link": "https://www.livemint.com/industry/energy/isa-to-help-indian-green-energy-firms-develop-projects-in-africa-says-chief-ashish-khanna-11797764956182.html"
   },
   {
-    "id": "in-qi7r7",
+    "id": "in-7rq28",
     "title": "Inside POWERGRID’s  ₹440 crore data centre: Why the 14 MW facility matters for India’s digital infra push | Explained",
     "summary": "POWERGRID has entered the commercial data centre business with a  ₹440 crore, 14 MW facility in Haryana. The Manesar centre can expand from 250 to 1,000 racks and offers sovereign cloud and GPU capaci...",
     "source": "LiveMint",
@@ -40,7 +40,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html"
   },
   {
-    "id": "in-a0wao",
+    "id": "in-bkt5z",
     "title": "NHAI launches Structural Health Monitoring of reinforced soil walls: Here’s how it works and what its benefits are",
     "summary": "NHAI has launched a structural health monitoring system for critical reinforced earth and reinforced soil walls along National Highways. The initiative will use geotechnical sensors and an automated w...",
     "source": "LiveMint",
@@ -50,93 +50,63 @@
     "link": "https://www.livemint.com/industry/infrastructure/nhai-launches-structural-health-monitoring-of-reinforced-soil-walls-here-s-how-it-works-and-what-its-benefits-are-11797672073347.html"
   },
   {
-    "id": "in-zn1q9",
-    "title": "What is PM-SETU? Govt clears  ₹200 cr plan for Gujarat ITI cluster led by Borosil; what will the investment focus on?",
-    "summary": "The Centre has approved a  ₹200 crore plan to upgrade five government ITIs in Gujarat’s Bharuch-Ankleshwar region under PM-SETU, with Borosil Renewables leading the industry consortium.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-18T18:20:53.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/infrastructure/what-is-pm-setu-govt-clears-200-cr-plan-for-gujarat-iti-cluster-led-by-borosil-what-will-the-investment-focus-on-11797616567067.html"
-  },
-  {
-    "id": "in-lr2t2",
-    "title": "No further extension on local sourcing norms for solar cells, says govt",
-    "summary": "The ALMM List-II mandate will take effect on 1 January 2027, requiring solar cells used in covered projects to be sourced from approved domestic manufacturers, despite industry concerns over potential...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-18T12:39:30.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/no-further-extension-on-local-sourcing-norms-for-solar-cells-11797593958793.html"
-  },
-  {
-    "id": "in-grfwa",
-    "title": "105 storeys tall, 2,000MW capacity! China's mega dam set to become world's tallest; 10 key details to know",
-    "summary": "Apart from electricity generation, the reservoir is expected to play an important role in water regulation, flood management and supporting downstream hydropower stations along the Dadu River.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-18T12:33:00.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/infrastructure/105-storeys-tall-2-000mw-capacity-chinas-mega-dam-set-to-become-worlds-tallest-10-key-details-to-know-11797593797917.html"
-  },
-  {
-    "id": "us-e892a",
-    "title": "‘Monumental’: Energy regulator sees major power shift from permitting law - Politico",
-    "summary": "‘Monumental’: Energy regulator sees major power shift from permitting law  Politico",
+    "id": "us-7jnqj",
+    "title": "Trump keeps Minnesota coal plant open amid its clean energy transition - Yahoo",
+    "summary": "Trump keeps Minnesota coal plant open amid its clean energy transition  Yahoo",
     "source": "Google News US",
-    "timestamp": "2026-12-21T10:00:00.000Z",
+    "timestamp": "2026-12-21T20:00:00.000Z",
+    "region": "US",
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONGxQY3JTZVM4eG1xWmpLMEVQTFF6cE01V2tQMms5QXV5SFZIdGFWRnE5WnpveHF1d01iMFBPNk9tN09VY0lQZHkwMXpzeWg5SVY4V2FfZi13ZnlvOWpCZjVxdTRQUXVPaUljSjVjZG9nbHoyY0VvYmdyUkJUZDRMU1RzQm83TEVJX0xhS1FpMA?oc=5"
+  },
+  {
+    "id": "us-b0t52",
+    "title": "Sponsored Content: Solving the AI and Energy Paradox - Politico",
+    "summary": "Sponsored Content: Solving the AI and Energy Paradox  Politico",
+    "source": "Google News US",
+    "timestamp": "2026-12-21T19:19:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjU4cEU1VjNEdEJNd3drM18tN1hwWEZLMFYzVC1iVTZGbVZ5T2hwbGhvZEl6aC14WU5IeENadEtGM29VYzJVMVF4cGlsZ1dyU19rSVJ2MzlYUjVsVTJiMTgwYlRVRlVmRUV5MWMyVHhIcmxfRVpBYUF5V0lycWhLdldPNy1PYVBJQ3gtSXlvSGthaTA?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzhxcGVjb3RVMmdfUmM1MGctc0t3YnNuZ3dNNFZENVlybG1GMVZWdVpVdE5qR3phSFpOYXQwQWtCY05hcHRDa3NoWWNRYmxfbnR1SHljbFZTUkVlSi03YUFsZUVUa2hQQXd3YkxDSF9meDVtUGwwdnRIbFVBN25VbUJtZ214MzdtQjJ1UnJ3?oc=5"
   },
   {
-    "id": "us-y2uc4",
-    "title": "New York faces a looming energy crisis. How we must act | Opinion - The Journal News | lohud.com",
-    "summary": "New York faces a looming energy crisis. How we must act | Opinion  The Journal News | lohud.com",
+    "id": "us-kje6o",
+    "title": "Iran Vows to Respond to US Strikes, Says US Energy Companies’ Facilities are ‘Exposed’ - EnergyNow.com",
+    "summary": "Iran Vows to Respond to US Strikes, Says US Energy Companies’ Facilities are ‘Exposed’  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-21T08:05:00.000Z",
+    "timestamp": "2026-12-21T19:12:26.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3h5OGVqUXplOVhJMnE0UnprVDdQZ1pXQWNFSjJfY3lSZGVKZXpXQmR5UWhZUkZSclU2a2QwTTZfNWtCVzJpN0FCY0JKWmtTeEsyWWRMVUc5ZkNxMGMwOFdhUEN4eDNERGF0c1QzczI5VDFpRVA0THVjRmhsYjZnbDZYQUFfT3RHaVlaVExHYXp3TFBtcUZv?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcV9uQXRCTm5tOHBuaTJwNV9UMldBcXRTSWxzRHZzanNfSXRheldfYkdHYzRHZVFRbDNWOTRvNmhXLXV2cWVyaWZYZnhVTmtJN3llNEc4ZXlNaXdIMlY3UjQxc2NBUW9lZmlLajRUb3kyMmhjVEowMGlBU2J5TXBwZWF0WjRYeFNlMUhVTEdEYk1ObHB4QVo4SnZNNFlwMzRIWm0yQWtFamJjZFlpcEUxMjl2cw?oc=5"
   },
   {
-    "id": "us-101uy",
-    "title": "Cuba’s National Electric Grid Collapses, Reason Unknown - EnergyNow.com",
-    "summary": "Cuba’s National Electric Grid Collapses, Reason Unknown  EnergyNow.com",
-    "source": "Google News US",
-    "timestamp": "2026-12-21T07:52:06.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5"
-  },
-  {
-    "id": "gl-4fsyy",
-    "title": "India turns to transmission, storage to sustain renewable growth: S&P Global Energy - ANI News",
-    "summary": "India turns to transmission, storage to sustain renewable growth: S&P Global Energy  ANI News",
+    "id": "gl-s5sj2",
+    "title": "Calumet to Attend UBS Global Energy & Utilities Conference - Howl.link",
+    "summary": "Calumet to Attend UBS Global Energy & Utilities Conference  Howl.link",
     "source": "Google News Global",
-    "timestamp": "2026-12-21T10:46:00.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXRqQVdlVExGNGc3My1vRW1fZ3BSSGVxZnJlLWlNbnVIMHBIdHY5YmViTmIxSXpsYlRjWkp6NUNlZG5XcmlRc2s2a1NHUHNEMTlQN3JDUnU0S0Zlb0FyTlBNcWpiM2tmdHVSVkpKeExjT3FCMjN5VFVWQ3ZPTXZaSm1UX1FweDFIMGI0V0ZGVFEtVWFrdld4ZXdyclByMzNoNGc3bWtlVnA1WURUV0ZEcmUxd0I4UF9POTBEa1ZLa3g5Ni1keDZjRE9HTm1SRDFE?oc=5"
-  },
-  {
-    "id": "gl-v4w0m",
-    "title": "Global buyers, lenders must co-finance Bangladesh's green energy shift: Titumir - United News of Bangladesh",
-    "summary": "Global buyers, lenders must co-finance Bangladesh's green energy shift: Titumir  United News of Bangladesh",
-    "source": "Google News Global",
-    "timestamp": "2026-12-21T10:09:37.000Z",
+    "timestamp": "2026-12-21T11:12:00.000Z",
     "region": "Globe",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFhEMGJ4V3NjT0VaQ3VOU1BLRHFibkF3U2Y0X3NjVzFtUF9ic29ZWlZNX1VPaHIwQnZoWXYwNVNvejV1WWlndEVhbW0zeEVjTlhCeHJpTk16eEpuT1JabGxldk5JdVlTTHBaU05SakxpRlI4M2hnc0xqOGxubkdFRk1TR2tLY3FVZnZpRl9adVQtV3l0TTRRQXgtUVhHVmtMVF9MZnpydGxFOHhFOVpFWVo1RU84WGlKeE85ag?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEMFJfMzRTSlpLSzJPSTZCTnllRDdIMk5vaHBiZ1J5TGpDdnVQemNVbWRVU3hTUGVRRFlr?oc=5"
   },
   {
-    "id": "gl-huryz",
-    "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage - SolarQuarter",
-    "summary": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage  SolarQuarter",
+    "id": "gl-z9emm",
+    "title": "India turns to transmission, storage to sustain renewable growth: S&P Global Energy - The Tribune",
+    "summary": "India turns to transmission, storage to sustain renewable growth: S&P Global Energy  The Tribune",
     "source": "Google News Global",
-    "timestamp": "2026-12-21T05:45:00.000Z",
+    "timestamp": "2026-12-21T10:47:27.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFdtT0hRNWJjLXQxTzR0RmZESHg4QXEyQXpEQi1jNnBSTGZrTDBoZnRMUlBSNHBPcm1GcllsWTVDQkR4Y1BHMnRQckt1c2Q1WkVWUGQ1RllaLXpSb2NvSFgxZDlJeEVtOE9yWWdGVEdqOWpLVGVFdXhpaTZRVjVPNFFOY21zd0h1ZjBmekhzOGtQeXVkZEtzZjVnQjEzNFNlZklZY0NvZ0lCd0I5VHpN?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNVJFalZoM09oVEdqbkMtUjdUb1R2ekN1eS0xNVJPbDBpYVVxdFg1b0p5Rm84bFFfQUVaaTkzck1Lc2ZyOC1yT0U4MXF3LWFubGVJbmVibFhlQjBwYl9RdmcwaVpVSXByZEl0dkJhbDhxd0VNdEdfZFVURlotZDExTGVLb0ctRUNrX29UOVUtc29RdVpGTVdFakpIX1dOSWtydjh5WW1fSFBNOU1haDlhcXpsSWk0WlJ0elZCOVVRSzROQdIBxgFBVV95cUxOMkpCa2I0Wl85V1k2aUtoWURQOHRvdzQxY1FLNi00OGNaSnpveHF5RHphbDE0LTNWUWt3Mzh6eHZmOUpSY2JKNWkyUnptb3lyNWpoMkJ2Qlk1N2lvSnNwUEthU1FqcWxzdC1MbnNRTDNYZHFSZXhFSzR5RzdxLVphZFRqNHVSU2tkbWZnZlhqWVJsWWhYemZKeEo5bnRxNWdET0RlRDhTWVBab0YyVTZOTHdWbUlTTUNmWlZPTjRDUFEyZFlLOVE?oc=5"
+  },
+  {
+    "id": "gl-ofool",
+    "title": "Ulrich Helm explores the growing potential for litigation and arbitration as global energy policies evolve, in The Energy Industry Times - Signature Litigation",
+    "summary": "Ulrich Helm explores the growing potential for litigation and arbitration as global energy policies evolve, in The Energy Industry Times  Signature Litigation",
+    "source": "Google News Global",
+    "timestamp": "2026-12-21T10:43:23.000Z",
+    "region": "Globe",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVDN2bEVJMjNfQXpqZ0JDWmRLS05KLTdHdHFMNVNJZl9SODRtbnI2QVZHNkFMSWh0d1VCSk5BMUNDMEExbGdIUFVQSXlXdmVmQWdvWUhQc0VtU2ZrVDhtZ0ZaZXdxcjh4cHBDZU51bThBbHZXSFk5N1BzQ0Y4c3ZLMi1aOFFRWXUxRXRfM3ZzLWpaR3lrdXgtaE5DR1IxQVhEMTRUNy0zM1MwNi0zbDVOOGJIZTU2b3J3X3JKZGJfWmxiYmlYTTN0RHN6RkN3YlJRYzNhUWRTUk9ucWx6T1NLaEpKNng4NDlKbm5iV3lhSUFMdEd6NmxFa00yTGw?oc=5"
   }
 ]
