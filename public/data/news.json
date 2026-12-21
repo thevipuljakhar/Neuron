@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-fd6m4",
+    "id": "in-ywi02",
+    "title": "From promise to execution: India to add 1GW data centre capacity in 2027",
+    "summary": "The growth in data centres faces significant challenges, particularly the availability of adequate power infrastructure to support the expected 1GW capacity addition.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-21T03:01:02.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/infotech/data-centres-capacity-addition-2027-power-infrastructure-challenges-gpus-ai-11797422442801.html"
+  },
+  {
+    "id": "in-3m1rb",
     "title": "ISA to help Indian solar firms tap Africa's green energy market",
     "summary": "The move would help Indian companies gain experience in Africa and grow their market share in a region largely dominated by Chinese players.",
     "source": "LiveMint",
@@ -10,7 +20,7 @@
     "link": "https://www.livemint.com/industry/energy/isa-to-help-indian-green-energy-firms-develop-projects-in-africa-says-chief-ashish-khanna-11797764956182.html"
   },
   {
-    "id": "in-mhk2n",
+    "id": "in-m0mip",
     "title": "Inside POWERGRID’s  ₹440 crore data centre: Why the 14 MW facility matters for India’s digital infra push | Explained",
     "summary": "POWERGRID has entered the commercial data centre business with a  ₹440 crore, 14 MW facility in Haryana. The Manesar centre can expand from 250 to 1,000 racks and offers sovereign cloud and GPU capaci...",
     "source": "LiveMint",
@@ -20,7 +30,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html"
   },
   {
-    "id": "in-7kisi",
+    "id": "in-6l9fj",
     "title": "NHAI launches Structural Health Monitoring of reinforced soil walls: Here’s how it works and what its benefits are",
     "summary": "NHAI has launched a structural health monitoring system for critical reinforced earth and reinforced soil walls along National Highways. The initiative will use geotechnical sensors and an automated w...",
     "source": "LiveMint",
@@ -30,7 +40,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/nhai-launches-structural-health-monitoring-of-reinforced-soil-walls-here-s-how-it-works-and-what-its-benefits-are-11797672073347.html"
   },
   {
-    "id": "in-eg4xg",
+    "id": "in-1vf4h",
     "title": "What is PM-SETU? Govt clears  ₹200 cr plan for Gujarat ITI cluster led by Borosil; what will the investment focus on?",
     "summary": "The Centre has approved a  ₹200 crore plan to upgrade five government ITIs in Gujarat’s Bharuch-Ankleshwar region under PM-SETU, with Borosil Renewables leading the industry consortium.",
     "source": "LiveMint",
@@ -40,7 +50,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/what-is-pm-setu-govt-clears-200-cr-plan-for-gujarat-iti-cluster-led-by-borosil-what-will-the-investment-focus-on-11797616567067.html"
   },
   {
-    "id": "in-0n6nc",
+    "id": "in-lv2q1",
     "title": "No further extension on local sourcing norms for solar cells, says govt",
     "summary": "The ALMM List-II mandate will take effect on 1 January 2027, requiring solar cells used in covered projects to be sourced from approved domestic manufacturers, despite industry concerns over potential...",
     "source": "LiveMint",
@@ -50,7 +60,7 @@
     "link": "https://www.livemint.com/industry/no-further-extension-on-local-sourcing-norms-for-solar-cells-11797593958793.html"
   },
   {
-    "id": "in-4paki",
+    "id": "in-79zy3",
     "title": "105 storeys tall, 2,000MW capacity! China's mega dam set to become world's tallest; 10 key details to know",
     "summary": "Apart from electricity generation, the reservoir is expected to play an important role in water regulation, flood management and supporting downstream hydropower stations along the Dadu River.",
     "source": "LiveMint",
@@ -60,7 +70,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/105-storeys-tall-2-000mw-capacity-chinas-mega-dam-set-to-become-worlds-tallest-10-key-details-to-know-11797593797917.html"
   },
   {
-    "id": "in-tw1n9",
+    "id": "in-s2qiw",
     "title": "Critical minerals: 2027 to test India’s self-reliance push",
     "summary": "After a year of policy announcements and incentives, the focus shifts to execution as India seeks to build domestic refining, recycling and rare earth magnet capacity and reduce import dependence—all...",
     "source": "LiveMint",
@@ -70,7 +80,7 @@
     "link": "https://www.livemint.com/industry/critical-minerals-2027-to-test-india-s-self-reliance-push-11796399399903.html"
   },
   {
-    "id": "in-vnwtg",
+    "id": "in-tj73j",
     "title": "India’s 2027 energy security battle: finding more oil, building bigger buffers",
     "summary": "After 2026's supply disruptions exposed the risks of import dependence, India is looking to diversify crude sourcing, ramp up domestic exploration and expand strategic reserves in 2027.",
     "source": "LiveMint",
@@ -80,7 +90,7 @@
     "link": "https://www.livemint.com/industry/energy/indias-2027-energy-security-battle-finding-more-oil-building-bigger-buffers-11797489719964.html"
   },
   {
-    "id": "in-vo369",
+    "id": "in-ec75t",
     "title": "India’s green energy push in 2027 to focus on storage, grid expansion",
     "summary": "India’s renewable capacity has reached 303GW, but the next phase of its energy transition will depend on storage, transmission and reliable power delivery. Analysts expect hybrid and firm renewable pr...",
     "source": "LiveMint",
@@ -90,7 +100,7 @@
     "link": "https://www.livemint.com/industry/energy/india-green-energy-push-2027-storage-transmission-capacity-hybrid-solar-power-11796398673499.html"
   },
   {
-    "id": "in-1svug",
+    "id": "in-u0wd2",
     "title": "BIS turns up the heat on powerbank makers, Ambrane loses licence",
     "summary": "BIS is tightening scrutiny of powerbank makers following the cancellation of market leader Ambrane’s registration licence.",
     "source": "LiveMint",
@@ -100,17 +110,7 @@
     "link": "https://www.livemint.com/industry/manufacturing/ambrane-india-powerbank-fire-safety-hazard-flights-11797496053465.html"
   },
   {
-    "id": "us-rrt12",
-    "title": "Opinion | Demand Alone Won’t Lower Energy Expenses - WSJ",
-    "summary": "Opinion | Demand Alone Won’t Lower Energy Expenses  WSJ",
-    "source": "Google News US",
-    "timestamp": "2026-12-20T18:16:00.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRGR1LWlFSFhyaWd1QS12Y2p0VEFsU1FabDJ4ZTMzX2YwbTR2YWljUm9tMFdVa0ozNU9CZ2o2eS1CaGl3UXEzdTN4VjhTeDBBSGRzODc1YUh3bUxobjVxQXFJS1ZsUFFpcGMxdFZRMmhGdzVUbTh6eFg2VzVGRW1zbGp3?oc=5"
-  },
-  {
-    "id": "us-znbfo",
+    "id": "us-f3d8n",
     "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid - Yahoo Finance",
     "summary": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid  Yahoo Finance",
     "source": "Google News US",
@@ -120,7 +120,7 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDJzd1Z6aHk4NGtZNmozSDctSHd0NW1vUzM5VHNDZ292YU9KcFByV2FXUWpJLV93MmJEeXJuYS13Qkpocl9XcUFDeENobms0OTJYdFY0d1FiaVpJeTNLYWF0UUM2a0FscGl2R1pEX0ZYcU11TEhWQnRpR2g1Tkx5a0hzTVFCbDBjNXRrbTFCc2U?oc=5"
   },
   {
-    "id": "us-srnwv",
+    "id": "us-edsnj",
     "title": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers - Futurism",
     "summary": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers  Futurism",
     "source": "Google News US",
@@ -128,5 +128,45 @@
     "region": "US",
     "category": "Grid",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUmw4VWY2UFB1b3E4MnVycjA5RmhFT19RRUJhZUtvYW92bWY1c2VLREpyT2NBc2padDQwZ3BTazJWQlB0UjhqdGN0eU9KR1dzazgtZFoxdlpJVTc2Ql8xS09uNjBPWHlwVzR5TldMc3JOX0RTdWF5TnpLX3IzOUEzWVdaOVBaeGlBb2x3bQ?oc=5"
+  },
+  {
+    "id": "us-ktsu1",
+    "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors - Tom's Hardware",
+    "summary": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions — 56 added in eight months, highlighting calls for geothermal and small modular reactors  Tom's Hardwa...",
+    "source": "Google News US",
+    "timestamp": "2026-12-20T11:50:00.000Z",
+    "region": "US",
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbjRxQ1gxTG52bUkwWXBPQkpGQnltU2RtOVJDM0VXSXNMM0ltTnNtVjJJWEZpY0hCWWFxeF9GekxneXRVTUVXbVdXUkI4TTNpSXoxbHpHcFEzSHRmbjA5WllDOFFvWVMtQnlYNVVuaGZqMzFERzdLcmdPbnhrNk1QRTB3YkVlMFE3LVkxeGpqNno3dGp5YlV6V3ZtTFJvbU5lT0ZXY250SzIxT09VVGNFT1drRXJ5ZnNmekxMLW1lWmcza1lKRTdnZXdWaU1WdW8wbUNpa1Z0bWhoaE56SWcxUW05VHFUTEluQXBxUWJFVkMzVVZwNHd1Z2RiUmpWX011RmRITm85VVE0SVBza292SlZtZHdicEtpMjI3Mm8wdlZMeTZGbGZzaFZ0YzZTN1UzUWVTUXcydkc3MzNEQkJLOVJVUGVtMUdpdG1lYlRBRnFFak52bjVLdl9B?oc=5"
+  },
+  {
+    "id": "gl-d0884",
+    "title": "IEA: Morocco Among Four Countries Driving Renewable Energy Capacity Growth Targets - Morocco World News",
+    "summary": "IEA: Morocco Among Four Countries Driving Renewable Energy Capacity Growth Targets  Morocco World News",
+    "source": "Google News Global",
+    "timestamp": "2026-12-20T12:56:23.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNemNFRF9qdzFmdFpqV3FYQXBYN0lEc0VvNDFuM3I0dl80WjYxWldST2xJTHIzS2FkaUhrMTlEeHZKdXNGcWtSc2RXckU4WWtGdWJmVjNWQW81NVdnbzN0NUFYbnRBa1I4QTFYc1haUTZWWklyLVlCNzRqVVFBaGRwR3VMLVpMcURsNkhEMlMtUlFiNmxfajBuaGd1QmxZQ2RGYUdndEl1dGx6eUdORkFhczd1RjhnWW56LTl4cGJUbUlCLWNEYWJhZTBn?oc=5"
+  },
+  {
+    "id": "gl-21dfe",
+    "title": "ISA to help Indian solar firms tap Africa's green energy market - Livemint",
+    "summary": "ISA to help Indian solar firms tap Africa's green energy market  Livemint",
+    "source": "Google News Global",
+    "timestamp": "2026-12-20T12:54:03.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLS1kM1FtVm9iVXNGQVc3WE5fSTZMYnE4VFdISWhaN3BVTmZuSVFjV21nNV9paWNwTlRvd09FbktxQkwxTk9DY0F1emh2eE84UHNLUUlPMWtmVVRROEkxLVNDYkIzeS1fNWZ1MkpBZjlSbWdSVzFlVEhyeXkwSGZRMTJSMFpaNE15RDJmRW5FQWpDQjRVUkNkWVd2V1FWeGlQdnFpZGJQX0MxSEdHSDVXTFRYQTMxOVp1MXVJZ2N3RHYwOW1VdnFoNDBYZTFDZ2JOQ051cWNkNXhQYlVOTklqYnA0em7SAeoBQVVfeXFMUDU1alJSbFg3S0dMai1ubWVOZEN0SW1xX0djeC1NQk96VHBFS0xCV3RrNGJhb3FleVU1VXIwMjVOQjVVWTVrVG1mUXlzcDkwVll3VTdNVVlnbGtMVlQyNVRxQ1R6QTJzcUV5ODBRc1pOVnpzbFdRWFNLMkw4MXo4WUQ1bnhnYjE0NmdNRzh3MGpvdHRWVy1yaWk0WnlKODJvYmktejBQaGRMdFFCdTVlMTVjOVcwMmxVTGZ2LTgyZDN3ejlYSUVTZlNTUGFiaHdLLXF2WkNfZ1U5UmdHWFlqSWtlYlF2bjBWWlBn?oc=5"
+  },
+  {
+    "id": "gl-fsem8",
+    "title": "From Antalya to Addis: Turning Climate Ambition into Action - Sustainable Energy for All | SEforALL",
+    "summary": "From Antalya to Addis: Turning Climate Ambition into Action  Sustainable Energy for All | SEforALL",
+    "source": "Google News Global",
+    "timestamp": "2026-12-18T12:00:00.000Z",
+    "region": "Globe",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpwUWQydWQtT3UxdkNTZ1FmR0Y2ZHI0Z2phdTRnV2Jha09mSUcwZkt2VmdTTHZydGp4bXIyZ0ZPRS1wa25WZnBOWUF5MkZxQi1yeE04cDdxR3ZOWk55dFltdzE0QzIwVEtEYXM5bS1Xb2NQMmdLUkdxRE5BczE4S2R6dEJhMjNnQ2pmMkJadTlTZw?oc=5"
   }
 ]
