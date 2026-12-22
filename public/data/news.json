@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-51a9f",
+    "id": "in-f1jxr",
+    "title": "Mint Explainer: Why has the govt halted fresh applications for its rooftop solar scheme?",
+    "summary": "The PM Suryaghar Muft Bijli Yojana, which aims to install rooftop solar systems across 10 million households by the end of this financial year, has hit its application target, prompting the government...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-22T06:28:24.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/why-has-the-govt-halted-fresh-applications-for-its-rooftop-solar-scheme-mint-explainer-11797910222908.html"
+  },
+  {
+    "id": "in-36r7f",
     "title": "Noida Airport to get CAT III certification soon? What it means for flights during Delhi-NCR fog",
     "summary": "Noida International Airport is expected to receive CAT III certification soon, allowing suitably equipped aircraft to land in significantly reduced visibility. The move could help minimise fog-related...",
     "source": "LiveMint",
@@ -10,7 +20,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/noida-airport-to-get-cat-iii-certification-soon-what-it-means-for-flights-during-delhi-ncr-fog-11797833116380.html"
   },
   {
-    "id": "in-xaaex",
+    "id": "in-lptke",
     "title": "From promise to execution: India to add 1GW data centre capacity in 2027",
     "summary": "The growth in data centres faces significant challenges, particularly the availability of adequate power infrastructure to support the expected 1GW capacity addition.",
     "source": "LiveMint",
@@ -20,7 +30,7 @@
     "link": "https://www.livemint.com/industry/infotech/data-centres-capacity-addition-2027-power-infrastructure-challenges-gpus-ai-11797422442801.html"
   },
   {
-    "id": "in-8hl59",
+    "id": "in-v9awy",
     "title": "ISA to help Indian solar firms tap Africa's green energy market",
     "summary": "The move would help Indian companies gain experience in Africa and grow their market share in a region largely dominated by Chinese players.",
     "source": "LiveMint",
@@ -30,83 +40,63 @@
     "link": "https://www.livemint.com/industry/energy/isa-to-help-indian-green-energy-firms-develop-projects-in-africa-says-chief-ashish-khanna-11797764956182.html"
   },
   {
-    "id": "in-wjg0s",
-    "title": "Inside POWERGRID’s  ₹440 crore data centre: Why the 14 MW facility matters for India’s digital infra push | Explained",
-    "summary": "POWERGRID has entered the commercial data centre business with a  ₹440 crore, 14 MW facility in Haryana. The Manesar centre can expand from 250 to 1,000 racks and offers sovereign cloud and GPU capaci...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-19T17:17:35.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html"
-  },
-  {
-    "id": "in-zp4zr",
-    "title": "NHAI launches Structural Health Monitoring of reinforced soil walls: Here’s how it works and what its benefits are",
-    "summary": "NHAI has launched a structural health monitoring system for critical reinforced earth and reinforced soil walls along National Highways. The initiative will use geotechnical sensors and an automated w...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-19T09:31:46.000Z",
-    "region": "India",
-    "category": "Fossil",
-    "link": "https://www.livemint.com/industry/infrastructure/nhai-launches-structural-health-monitoring-of-reinforced-soil-walls-here-s-how-it-works-and-what-its-benefits-are-11797672073347.html"
-  },
-  {
-    "id": "us-lt6t9",
-    "title": "Minnesota coal plant must stay open to meet electricity demand, U.S. Department of Energy says - kare11.com",
-    "summary": "Minnesota coal plant must stay open to meet electricity demand, U.S. Department of Energy says  kare11.com",
+    "id": "us-gmlt1",
+    "title": "Fights over building power lines to data centers could test the question of who benefits from AI - AP News",
+    "summary": "Fights over building power lines to data centers could test the question of who benefits from AI  AP News",
     "source": "Google News US",
-    "timestamp": "2026-12-22T00:39:01.000Z",
-    "region": "US",
-    "category": "Fossil",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQanFNQXdMSjBZVXZYeWxEUnN3Zl9pcHlhdm43MUFidk9EcnlaenZPUDJETjlWQ2hDTVBUc3RjTTZZMThZeEViLVJQczdHUC1mX2owYWpGVWlGZ1V6TnRkSTQySmlBZmxnT2xkX3VKLXFTWTJCU0I3aVdnaUpKdC10a2FLenlod1JKMWJrS0hSeWRKQVRyd1pKNXBYR3VrMzFURDZDWDZrcjAzdmlpby1UeFVvYVJ2Y2NYYVRmeS1hcW4?oc=5"
-  },
-  {
-    "id": "us-sciuo",
-    "title": "Trump administration orders Minnesota coal plant unit to keep running through March - CBS News",
-    "summary": "Trump administration orders Minnesota coal plant unit to keep running through March  CBS News",
-    "source": "Google News US",
-    "timestamp": "2026-12-22T00:17:16.000Z",
-    "region": "US",
-    "category": "Fossil",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjVaRWxtb0pQQk1DNVhVVDItQ1ZaZlJFRmpOR3pldVduak52eTVURzhCaXBaYzBCWXVIcXNHb1piTmNiR25KWWtOTFVBMjR2R2k0dFVqOFJnU1Z1aEpqOHl1SXdTVU9pUFBqbG9BTy1WZHc5LWdjMW53NmNmZHpGZkxXUmtzZVR6QURkNkc1Mk5NaHdCNjVVNQ?oc=5"
-  },
-  {
-    "id": "us-gapjx",
-    "title": "Cuba’s National Electric Grid Collapses, Reason Unknown - EnergyNow.com",
-    "summary": "Cuba’s National Electric Grid Collapses, Reason Unknown  EnergyNow.com",
-    "source": "Google News US",
-    "timestamp": "2026-12-21T21:53:29.000Z",
+    "timestamp": "2026-12-22T14:58:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA?oc=5"
   },
   {
-    "id": "gl-8te3k",
-    "title": "India becomes World’s third-largest renewable energy capacity holder: Pralhad Joshi - DD News",
-    "summary": "India becomes World’s third-largest renewable energy capacity holder: Pralhad Joshi  DD News",
+    "id": "us-rrrw7",
+    "title": "Major US grid provider warns of power outages to come: What to know - Yahoo Finance",
+    "summary": "Major US grid provider warns of power outages to come: What to know  Yahoo Finance",
+    "source": "Google News US",
+    "timestamp": "2026-12-22T14:34:56.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV1BvZTBreXpxNGJ2VDVEU09Ka203Z0Myd2pmWlVmcG1LS0NsR01qNDBlZmRQZWZxaURBLWtjR1h6MU1uSmZvVnhNWWJ1RE5UQktxTjdJZ1B4elViaUVmeXNybHlzMXNUT3FxUVpnNTdZb3lNUklLYXJBODV3bnNUZkY5SUotX1dRR1hST0FRTFczbFBTUjRFaW1BTnEzWk1lZzNwc3pvVnBHYmVEbjFZeHQyQQ?oc=5"
+  },
+  {
+    "id": "us-hg6ie",
+    "title": "Cuba Plunges into Darkness as Electric Grid Collapses - EnergyNow.com",
+    "summary": "Cuba Plunges into Darkness as Electric Grid Collapses  EnergyNow.com",
+    "source": "Google News US",
+    "timestamp": "2026-12-22T10:16:01.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEQxRUhFOC1kOGVNRDU2VEFRcU02VTNFYlJoblF3TW0ya01SRF9kbXNWbWh0T0Zqbnh4NVhJZElZZ3Jic3NoR0QzLV8zb0c2UWQyeHlhbTkyUHh6MTNFQnRieUFld29mc2FmMHRpUVBKYW9CaHRMbUJmR0twVXZnOEtUNHJjcjl6TnRyag?oc=5"
+  },
+  {
+    "id": "gl-izt6h",
+    "title": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India's Clean Energy Manufacturing Ambitions - SolarQuarter",
+    "summary": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India's Clean Energy Manufacturing Ambitions  SolarQuarter",
     "source": "Google News Global",
-    "timestamp": "2026-12-21T14:39:41.000Z",
+    "timestamp": "2026-12-22T12:05:58.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVy1JYWJIalpkSV8tUlBSUHN6Z0JSQWpQTm85YXRhaDVTcUQ2TWJYYmc3VkJqQkN0ODZ6amMtRnoyTnh4RW1JVDZTV055WnhRRm4zd0EyVzNXMXRPREtsbDB0aW9PbHZNM3dmZXQ2WHVCTVpDTDMtZ0hQb1pPYlRvUVdETnJuUHhFZWZmbUtqTGd0a2Z3eWNoUEI0cHhBV2dySHdGZ2xzc08tU00?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMVFDRFlWWmptUVp0eDN6aUw0YVNyaFBlcUlEMTdQZWhvV1R3bDhmcm0yTVdBam1MVHQ1T3c5ZUFRSXR3eUtvSzBFLUtvRVRJbVk1dFU3LTQ0NDhQUG1ZZ01GSWptdFJVd2M4RE9VVUlrMmVoUjRzalVVR2VpWlRXeDBjRE40aGJjaDgyQlZwNGdtM2hRWTN0SUdxczlyQUVKLVQtY24zUnRxdkZqeXFCMzhHYVpweHphR3Jad0lVYVVRSDBqOTJPdlNLcXFGWC04dWVHWG16eXdCM2d6RWc?oc=5"
   },
   {
-    "id": "gl-e57ys",
-    "title": "India turns to transmission, storage to sustain renewable growth: S&P Global Energy - The Tribune",
-    "summary": "India turns to transmission, storage to sustain renewable growth: S&P Global Energy  The Tribune",
+    "id": "gl-kgzud",
+    "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity? - Renewable Energy World",
+    "summary": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?  Renewable Energy World",
     "source": "Google News Global",
-    "timestamp": "2026-12-21T10:47:27.000Z",
+    "timestamp": "2026-12-22T11:01:11.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNVJFalZoM09oVEdqbkMtUjdUb1R2ekN1eS0xNVJPbDBpYVVxdFg1b0p5Rm84bFFfQUVaaTkzck1Lc2ZyOC1yT0U4MXF3LWFubGVJbmVibFhlQjBwYl9RdmcwaVpVSXByZEl0dkJhbDhxd0VNdEdfZFVURlotZDExTGVLb0ctRUNrX29UOVUtc29RdVpGTVdFakpIX1dOSWtydjh5WW1fSFBNOU1haDlhcXpsSWk0WlJ0elZCOVVRSzROQdIBxgFBVV95cUxOMkpCa2I0Wl85V1k2aUtoWURQOHRvdzQxY1FLNi00OGNaSnpveHF5RHphbDE0LTNWUWt3Mzh6eHZmOUpSY2JKNWkyUnptb3lyNWpoMkJ2Qlk1N2lvSnNwUEthU1FqcWxzdC1MbnNRTDNYZHFSZXhFSzR5RzdxLVphZFRqNHVSU2tkbWZnZlhqWVJsWWhYemZKeEo5bnRxNWdET0RlRDhTWVBab0YyVTZOTHdWbUlTTUNmWlZPTjRDUFEyZFlLOVE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWtVMFFjTlNJVTBBNm9VcHA3bWdJVk42d0FMbWJoZ0pTcW9uM1dUa2QtTXZfal9oWTFmSTNrTUlFZHBYd2dFeGpMYmRReUg2QkVUbF91VHBIaURnUXYwS2tRYXNkX2VmcC1KWV9SaXNrVUZTS0g3MERnNWdrcUFmZk9wZTdWLU8yR2N0Mkw4VjB2WEhfX0lOQ0M3RUUyMmhZVkctWXVzV3RuNW9NaFRMMDQxYVg3c19EMmZ3b29wVWJON1JLaUhlZ0pWRmFGVC1YTFZV?oc=5"
   },
   {
-    "id": "gl-ww5vk",
-    "title": "Ulrich Helm explores the growing potential for litigation and arbitration as global energy policies evolve, in The Energy Industry Times - Signature Litigation",
-    "summary": "Ulrich Helm explores the growing potential for litigation and arbitration as global energy policies evolve, in The Energy Industry Times  Signature Litigation",
+    "id": "gl-gjxqh",
+    "title": "Titumir urges global buyers to co-finance Bangladesh’s green energy transition - The Climate Watch",
+    "summary": "Titumir urges global buyers to co-finance Bangladesh’s green energy transition  The Climate Watch",
     "source": "Google News Global",
-    "timestamp": "2026-12-21T10:43:23.000Z",
+    "timestamp": "2026-12-22T05:00:00.000Z",
     "region": "Globe",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVDN2bEVJMjNfQXpqZ0JDWmRLS05KLTdHdHFMNVNJZl9SODRtbnI2QVZHNkFMSWh0d1VCSk5BMUNDMEExbGdIUFVQSXlXdmVmQWdvWUhQc0VtU2ZrVDhtZ0ZaZXdxcjh4cHBDZU51bThBbHZXSFk5N1BzQ0Y4c3ZLMi1aOFFRWXUxRXRfM3ZzLWpaR3lrdXgtaE5DR1IxQVhEMTRUNy0zM1MwNi0zbDVOOGJIZTU2b3J3X3JKZGJfWmxiYmlYTTN0RHN6RkN3YlJRYzNhUWRTUk9ucWx6T1NLaEpKNng4NDlKbm5iV3lhSUFMdEd6NmxFa00yTGw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1h3TmI5NnBUTFIwbXVaelpEd25BWDBLR3pTTmFTeVhjQzhTRElEZTI2NnFSR3c1TXh5UGlhQkdvX2lPOGhIUC12XzBvT1dZLXlkZlhFZEdERVpRaE40TnprTlotZF94TE1KOENnTFVXUkE5bDJoc0Jtcl9GWEtNM3gzXzhqR2w4NTNFb2RQd1V6UjhObEpWMlhLMDRiRDc3RlFka2pZXzZ5UQ?oc=5"
   }
 ]
