@@ -1,6 +1,16 @@
 [
   {
-    "id": "in-jtep3",
+    "id": "in-9hipm",
+    "title": "Kill switch hiding? New battery rules to thwart cyber mischief in the works",
+    "summary": "Could a battery’s software become a national-security weak spot? After e-rickshaw disruptions and concerns about remote kill switches, a government working group is weighing locally made battery manag...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-23T00:10:13.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/energy/india-battery-management-system-bms-mandate-grid-ev-cybersecurity-11797934457740.html"
+  },
+  {
+    "id": "in-k6nz8",
     "title": "Mint Explainer: Why has the govt halted fresh applications for its rooftop solar scheme?",
     "summary": "The PM Suryaghar Muft Bijli Yojana, which aims to install rooftop solar systems across 10 million households by the end of this financial year, has hit its application target, prompting the government...",
     "source": "LiveMint",
@@ -10,7 +20,7 @@
     "link": "https://www.livemint.com/industry/why-has-the-govt-halted-fresh-applications-for-its-rooftop-solar-scheme-mint-explainer-11797910222908.html"
   },
   {
-    "id": "in-errh9",
+    "id": "in-6pugo",
     "title": "Noida Airport to get CAT III certification soon? What it means for flights during Delhi-NCR fog",
     "summary": "Noida International Airport is expected to receive CAT III certification soon, allowing suitably equipped aircraft to land in significantly reduced visibility. The move could help minimise fog-related...",
     "source": "LiveMint",
@@ -20,7 +30,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/noida-airport-to-get-cat-iii-certification-soon-what-it-means-for-flights-during-delhi-ncr-fog-11797833116380.html"
   },
   {
-    "id": "in-chyp2",
+    "id": "in-cc1y2",
     "title": "From promise to execution: India to add 1GW data centre capacity in 2027",
     "summary": "The growth in data centres faces significant challenges, particularly the availability of adequate power infrastructure to support the expected 1GW capacity addition.",
     "source": "LiveMint",
@@ -30,47 +40,47 @@
     "link": "https://www.livemint.com/industry/infotech/data-centres-capacity-addition-2027-power-infrastructure-challenges-gpus-ai-11797422442801.html"
   },
   {
-    "id": "in-exikz",
-    "title": "ISA to help Indian solar firms tap Africa's green energy market",
-    "summary": "The move would help Indian companies gain experience in Africa and grow their market share in a region largely dominated by Chinese players.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-20T12:54:03.000Z",
-    "region": "India",
+    "id": "us-b2jnd",
+    "title": "Largest US grid operator fails to secure full power supply it targeted - Financial Times",
+    "summary": "Largest US grid operator fails to secure full power supply it targeted  Financial Times",
+    "source": "Google News US",
+    "timestamp": "2026-12-23T01:51:50.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0xMN0hYWUI1d2xTenVPVzBqRl9NbzJaYTZ6bWNYVVRCRC1XaUR6WUJ2QTI4S3NzZEJNU3hKbzF0dVU0b2lja2J5ODE2UjVkWjhKOUdtRm9NWExHMEdWdHJ5VTZ5RVEwMHpPcW1kcFpaRWFnNGFUOTRWT1FvR3o5b1Jzekc?oc=5"
+  },
+  {
+    "id": "us-5y5ti",
+    "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups - Bloomberg.com",
+    "summary": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups  Bloomberg.com",
+    "source": "Google News US",
+    "timestamp": "2026-12-22T23:41:20.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5"
+  },
+  {
+    "id": "us-rkbgl",
+    "title": "PJM Energy Auction Caps at Record High Energy Prices - CleanTechnica",
+    "summary": "PJM Energy Auction Caps at Record High Energy Prices  CleanTechnica",
+    "source": "Google News US",
+    "timestamp": "2026-12-22T22:43:59.000Z",
+    "region": "US",
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOUh0SHlEdERrR0VJUDRHR3oxTUJ4RUlCRVBzTXdUWE5sU3J4QXM5SGQya3FfNGhnNTBMMUZZYXdzMU1vbENBQm9kaHNnNGJYWmVDN2lpUkJZVjhxX00zM1NfLUZacTBSS3htT0l0ZnRKaUdSNTdqVGxkMmFsOXYwRng2dEtGUTRBdVFhTzhGamVoYzBF?oc=5"
+  },
+  {
+    "id": "gl-f6o8c",
+    "title": "Gujarat Signs 305 Renewable Energy MoUs, Projects 5.6 Lakh Jobs - Sarkaritel.com",
+    "summary": "Gujarat Signs 305 Renewable Energy MoUs, Projects 5.6 Lakh Jobs  Sarkaritel.com",
+    "source": "Google News Global",
+    "timestamp": "2026-12-23T00:42:10.000Z",
+    "region": "Globe",
     "category": "Renewable",
-    "link": "https://www.livemint.com/industry/energy/isa-to-help-indian-green-energy-firms-develop-projects-in-africa-says-chief-ashish-khanna-11797764956182.html"
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDV5QkZqRzExYVlNd0ppYkVHWWhpdTFCM3I2VzhyeVZVT2lvUzR2Ym1hQ2RCR3lrY1h6aHBnaGswYUJhdnZURTR1WEwwaXNwUXhmWThUNTRVQW1wTHBHNWJyUFZDWmR2c0tSQnNEb0dxVmN0U1FiOTJ1N3ZaVXZnUw?oc=5"
   },
   {
-    "id": "us-knpom",
-    "title": "Biggest US Grid PJM’s Power Auction Falls Short of Target - Bloomberg.com",
-    "summary": "Biggest US Grid PJM’s Power Auction Falls Short of Target  Bloomberg.com",
-    "source": "Google News US",
-    "timestamp": "2026-12-22T21:02:46.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGdCSjl0NHk1RTlCQWZXWUZ5Z29JUm5BeDVrZ3FtS1hJZURKeWNsLUM1UHVzZWJZZ2ppRmZFQWVZbEdYUnRVdHpiQWkydHVwMExsVkdoTmV2cHlJeExoU1phRkpRdUNDcmxCVGE1aHFzMUx3a1FqcjMyNnlaSWNVNTRlaGtQVHA4TW5jeV9ObG56Z3MxOG1FRkVOOU9pU29HR2l4eUdjenhMZGFD?oc=5"
-  },
-  {
-    "id": "us-j3hox",
-    "title": "500 New Data Centers Could Break The Electricity Grid - Yahoo",
-    "summary": "500 New Data Centers Could Break The Electricity Grid  Yahoo",
-    "source": "Google News US",
-    "timestamp": "2026-12-22T16:17:00.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjRyRkdpdVNDUmgzRnlnUWg0MGxYY25ZUE1uZjVrUTA1NkprUHFaLW1haVg0QXNWX1EtUkZHb0pOU29NNEtSdzlMSUJWc2ZmbG5jMVpQRHAtbGMycmpVYmJ1VFZLdElqMkhGODlpUG53X0R4eVpycl9zaWZQeTZEQ1ZLSQ?oc=5"
-  },
-  {
-    "id": "us-r2pw8",
-    "title": "Coal-burning Craig Unit 1, scheduled to close on Christmas, must remain on stand by to make power - The Colorado Sun",
-    "summary": "Coal-burning Craig Unit 1, scheduled to close on Christmas, must remain on stand by to make power  The Colorado Sun",
-    "source": "Google News US",
-    "timestamp": "2026-12-22T11:12:00.000Z",
-    "region": "US",
-    "category": "Fossil",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVhvWFdqM2w2WXVndy1mdlNLY3RTR3BtRFVReG96SXhyemNtOW1GcU1UdmY1WDFzSXJMdTVaUi16Rk5FWGYwTktDMG9oaXR4cFBDYlZCUXlxci1Ybmt5S19JbnFWVHMwdTNJWFN1eDFWckx4OU40MDBNbl9ldHdIQ1NWMDN5aEgyblcxTzd1MXlLdFRNdlM4?oc=5"
-  },
-  {
-    "id": "gl-s7a89",
+    "id": "gl-lk4vk",
     "title": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India's Clean Energy Manufacturing Ambitions - SolarQuarter",
     "summary": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India's Clean Energy Manufacturing Ambitions  SolarQuarter",
     "source": "Google News Global",
@@ -80,7 +90,7 @@
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMVFDRFlWWmptUVp0eDN6aUw0YVNyaFBlcUlEMTdQZWhvV1R3bDhmcm0yTVdBam1MVHQ1T3c5ZUFRSXR3eUtvSzBFLUtvRVRJbVk1dFU3LTQ0NDhQUG1ZZ01GSWptdFJVd2M4RE9VVUlrMmVoUjRzalVVR2VpWlRXeDBjRE40aGJjaDgyQlZwNGdtM2hRWTN0SUdxczlyQUVKLVQtY24zUnRxdkZqeXFCMzhHYVpweHphR3Jad0lVYVVRSDBqOTJPdlNLcXFGWC04dWVHWG16eXdCM2d6RWc?oc=5"
   },
   {
-    "id": "gl-6othu",
+    "id": "gl-q3r69",
     "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity? - Renewable Energy World",
     "summary": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?  Renewable Energy World",
     "source": "Google News Global",
@@ -88,15 +98,5 @@
     "region": "Globe",
     "category": "Renewable",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWtVMFFjTlNJVTBBNm9VcHA3bWdJVk42d0FMbWJoZ0pTcW9uM1dUa2QtTXZfal9oWTFmSTNrTUlFZHBYd2dFeGpMYmRReUg2QkVUbF91VHBIaURnUXYwS2tRYXNkX2VmcC1KWV9SaXNrVUZTS0g3MERnNWdrcUFmZk9wZTdWLU8yR2N0Mkw4VjB2WEhfX0lOQ0M3RUUyMmhZVkctWXVzV3RuNW9NaFRMMDQxYVg3c19EMmZ3b29wVWJON1JLaUhlZ0pWRmFGVC1YTFZV?oc=5"
-  },
-  {
-    "id": "gl-vx0oo",
-    "title": "Titumir urges global buyers to co-finance Bangladesh’s green energy transition - The Climate Watch",
-    "summary": "Titumir urges global buyers to co-finance Bangladesh’s green energy transition  The Climate Watch",
-    "source": "Google News Global",
-    "timestamp": "2026-12-22T05:00:00.000Z",
-    "region": "Globe",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1h3TmI5NnBUTFIwbXVaelpEd25BWDBLR3pTTmFTeVhjQzhTRElEZTI2NnFSR3c1TXh5UGlhQkdvX2lPOGhIUC12XzBvT1dZLXlkZlhFZEdERVpRaE40TnprTlotZF94TE1KOENnTFVXUkE5bDJoc0Jtcl9GWEtNM3gzXzhqR2w4NTNFb2RQd1V6UjhObEpWMlhLMDRiRDc3RlFka2pZXzZ5UQ?oc=5"
   }
 ]
