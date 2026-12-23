@@ -1,6 +1,46 @@
 [
   {
-    "id": "in-9hipm",
+    "id": "in-bjhcv",
+    "title": "Facing supply disruption, Indian phosphatic fertiliser makers up phosphoric and sulphuric acids domestic investments",
+    "summary": "Indian fertiliser makers are investing in domestic phosphoric and sulphuric acid plants to reduce supply risks amid disruptions in West Asia. But limited supplies of rock phosphate and sulphur mean In...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-23T09:36:49.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/facing-supply-disruption-phosphatic-fertilizer-makers-raise-phosphoric-sulphuric-acids-domestic-investment-11797999985900.html"
+  },
+  {
+    "id": "in-mp9c3",
+    "title": "Indian Bank yet to restore internet banking; outage impacts 1.2 cr customers",
+    "summary": "A prolonged outage has left Indian Bank’s retail and corporate internet banking unavailable, affecting around 1.2 crore users. The lender says technical teams are working on urgent maintenance and rec...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-23T08:19:04.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/banking/indian-bank-yet-to-restore-internet-banking-outage-impacts-1-2-cr-customers-11798013350479.html"
+  },
+  {
+    "id": "in-p69ck",
+    "title": "Electricity and water supply cut, public shaming: How developers and RWAs are recovering unpaid maintenance charges",
+    "summary": "Maintenance charges in gated societies across Delhi-NCR are fuelling disputes between homeowners, builders and RWAs. While residents question steep bills and alleged lack of transparency, associations...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-23T07:26:48.000Z",
+    "region": "India",
+    "category": "Grid",
+    "link": "https://www.livemint.com/industry/real-estate/electricity-and-water-supply-cut-public-shaming-how-developers-rwas-are-recovering-unpaid-maintenance-charges-11798010233830.html"
+  },
+  {
+    "id": "in-zktyt",
+    "title": "Mint Explainer: Why is India increasing its South America outreach?",
+    "summary": "India is deepening ties with South America to secure oil, critical minerals and new markets for its goods and services. With embassies now in all 12 countries, New Delhi is pushing for stronger trade...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-23T05:11:23.000Z",
+    "region": "India",
+    "category": "Fossil",
+    "link": "https://www.livemint.com/industry/india-south-america-trade-economic-ties-mint-explainer-11797997274500.html"
+  },
+  {
+    "id": "in-41l4o",
     "title": "Kill switch hiding? New battery rules to thwart cyber mischief in the works",
     "summary": "Could a battery’s software become a national-security weak spot? After e-rickshaw disruptions and concerns about remote kill switches, a government working group is weighing locally made battery manag...",
     "source": "LiveMint",
@@ -10,7 +50,7 @@
     "link": "https://www.livemint.com/industry/energy/india-battery-management-system-bms-mandate-grid-ev-cybersecurity-11797934457740.html"
   },
   {
-    "id": "in-k6nz8",
+    "id": "in-r4nlt",
     "title": "Mint Explainer: Why has the govt halted fresh applications for its rooftop solar scheme?",
     "summary": "The PM Suryaghar Muft Bijli Yojana, which aims to install rooftop solar systems across 10 million households by the end of this financial year, has hit its application target, prompting the government...",
     "source": "LiveMint",
@@ -20,67 +60,57 @@
     "link": "https://www.livemint.com/industry/why-has-the-govt-halted-fresh-applications-for-its-rooftop-solar-scheme-mint-explainer-11797910222908.html"
   },
   {
-    "id": "in-6pugo",
-    "title": "Noida Airport to get CAT III certification soon? What it means for flights during Delhi-NCR fog",
-    "summary": "Noida International Airport is expected to receive CAT III certification soon, allowing suitably equipped aircraft to land in significantly reduced visibility. The move could help minimise fog-related...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-21T06:17:27.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/infrastructure/noida-airport-to-get-cat-iii-certification-soon-what-it-means-for-flights-during-delhi-ncr-fog-11797833116380.html"
-  },
-  {
-    "id": "in-cc1y2",
-    "title": "From promise to execution: India to add 1GW data centre capacity in 2027",
-    "summary": "The growth in data centres faces significant challenges, particularly the availability of adequate power infrastructure to support the expected 1GW capacity addition.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-21T03:01:02.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/infotech/data-centres-capacity-addition-2027-power-infrastructure-challenges-gpus-ai-11797422442801.html"
-  },
-  {
-    "id": "us-b2jnd",
-    "title": "Largest US grid operator fails to secure full power supply it targeted - Financial Times",
-    "summary": "Largest US grid operator fails to secure full power supply it targeted  Financial Times",
+    "id": "us-h7qld",
+    "title": "US power grid struggles to keep up with massive AI data center electricity demand - Fox Business",
+    "summary": "US power grid struggles to keep up with massive AI data center electricity demand  Fox Business",
     "source": "Google News US",
-    "timestamp": "2026-12-23T01:51:50.000Z",
+    "timestamp": "2026-12-23T14:30:22.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0xMN0hYWUI1d2xTenVPVzBqRl9NbzJaYTZ6bWNYVVRCRC1XaUR6WUJ2QTI4S3NzZEJNU3hKbzF0dVU0b2lja2J5ODE2UjVkWjhKOUdtRm9NWExHMEdWdHJ5VTZ5RVEwMHpPcW1kcFpaRWFnNGFUOTRWT1FvR3o5b1Jzekc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Q0pNTFhMZ0thdDhudGFxXzdkMjdKdFZSbDlYMmF1bzBGaTlEQU5QOXh3bmdtYlNvU3hOMTRBYTVwVm1sS01QQVFXT0pHS2hGcjA0SWNtQTBqVU0?oc=5"
   },
   {
-    "id": "us-5y5ti",
-    "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups - Bloomberg.com",
-    "summary": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups  Bloomberg.com",
+    "id": "us-7tqgh",
+    "title": "COMMENTARY: AI's power grab is rewiring the US grid - Reuters",
+    "summary": "COMMENTARY: AI's power grab is rewiring the US grid  Reuters",
     "source": "Google News US",
-    "timestamp": "2026-12-22T23:41:20.000Z",
+    "timestamp": "2026-12-23T11:02:26.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0lQb1p3eXNCbURxTS1SQUlfWTNPXzdqaUNTdWQyTlVYc1EzODN0MklqYll6QkpIbnZ1T2FxOWkxM0tqVUJSVklxNTdKMmVXUHc0YURnWjNnX3IzZjR6Ujdxd3lDODlwNGxpRUl5ZUVkVTJXVDJYOHRiSkFadVVnWjZDT29rZzJEV1h0TkpYcUZ3alFlT1N1dVQ0bndCWjVuS1pBYjRIU19ZMUU0Z3d1b2Zkbw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5"
   },
   {
-    "id": "us-rkbgl",
-    "title": "PJM Energy Auction Caps at Record High Energy Prices - CleanTechnica",
-    "summary": "PJM Energy Auction Caps at Record High Energy Prices  CleanTechnica",
+    "id": "us-55qws",
+    "title": "Cuba’s National Electric Grid Collapses, Reason Unknown - EnergyNow.com",
+    "summary": "Cuba’s National Electric Grid Collapses, Reason Unknown  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-22T22:43:59.000Z",
+    "timestamp": "2026-12-23T09:35:25.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOUh0SHlEdERrR0VJUDRHR3oxTUJ4RUlCRVBzTXdUWE5sU3J4QXM5SGQya3FfNGhnNTBMMUZZYXdzMU1vbENBQm9kaHNnNGJYWmVDN2lpUkJZVjhxX00zM1NfLUZacTBSS3htT0l0ZnRKaUdSNTdqVGxkMmFsOXYwRng2dEtGUTRBdVFhTzhGamVoYzBF?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5"
   },
   {
-    "id": "gl-f6o8c",
-    "title": "Gujarat Signs 305 Renewable Energy MoUs, Projects 5.6 Lakh Jobs - Sarkaritel.com",
-    "summary": "Gujarat Signs 305 Renewable Energy MoUs, Projects 5.6 Lakh Jobs  Sarkaritel.com",
+    "id": "gl-eoryq",
+    "title": "India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026 - SolarQuarter",
+    "summary": "India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026  SolarQuarter",
     "source": "Google News Global",
-    "timestamp": "2026-12-23T00:42:10.000Z",
+    "timestamp": "2026-12-23T08:30:19.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDV5QkZqRzExYVlNd0ppYkVHWWhpdTFCM3I2VzhyeVZVT2lvUzR2Ym1hQ2RCR3lrY1h6aHBnaGswYUJhdnZURTR1WEwwaXNwUXhmWThUNTRVQW1wTHBHNWJyUFZDWmR2c0tSQnNEb0dxVmN0U1FiOTJ1N3ZaVXZnUw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSkI3ZFBseXo1a2ZOZ0JNZHRKam5mWUVCVEk1TGNTYzhsUGppZUhGTzdQclJEZlIxbTR0TU5FSDJUczZxSWp0d1dPeUFEbFdJcGNxOFFKZlFsT0VENU9ROW9IVkdMekRMcmJNOHlfX0xxa0puYnFLUU5uanpWNXAzODdvZENtNlliMmREa29JdU8wMWY2WnI1LTlsTFpEeUNGNlkxTkREYmlIX1VScWNFZXVTelU3dW1Tckd6dkNHazVONFlxNjNEVXh3dVIzMDMwTG5ZXzRjQjY3a1FHY3l2LWJiOTlQVU56aHE3REV1cGdoV0xoemh0YU1pbmpIaHpfUUlfSU9rb3lGdTJhR0tSdWlIMk5CUQ?oc=5"
   },
   {
-    "id": "gl-lk4vk",
+    "id": "gl-l3tvj",
+    "title": "India Attracts USD 123 Billion in Renewable Energy Investments Between 2021 and H1 2026 - SolarQuarter",
+    "summary": "India Attracts USD 123 Billion in Renewable Energy Investments Between 2021 and H1 2026  SolarQuarter",
+    "source": "Google News Global",
+    "timestamp": "2026-12-23T06:46:13.000Z",
+    "region": "Globe",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnRBS0NOYTdHd1gwS2JvTXZVSGppVUo2cW1CUS1mZ21Ga2lkZkdHZENkb2JBU193alY1NVZhWE9nZXQ0bHFUT3VXQ0Y1STVNdDRPMU50N0kwTmpvZ1p3V3dmOWl4UFFXUTQ0bHBZYnlvZ0NGTDRMX19pUXpaWDhTZWxfSE9GZGd1TTJPdlJJcHF6bHB5ZDdGNkFMWW12SWNwMkVMamN1S2lKbUF2NUM3UklnOHBreHRmcEZGRVM0VVd6Zw?oc=5"
+  },
+  {
+    "id": "gl-iw7dg",
     "title": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India's Clean Energy Manufacturing Ambitions - SolarQuarter",
     "summary": "REMAKE India 2026 Brings Together Industry Leaders to Accelerate India's Clean Energy Manufacturing Ambitions  SolarQuarter",
     "source": "Google News Global",
@@ -88,15 +118,5 @@
     "region": "Globe",
     "category": "Renewable",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMVFDRFlWWmptUVp0eDN6aUw0YVNyaFBlcUlEMTdQZWhvV1R3bDhmcm0yTVdBam1MVHQ1T3c5ZUFRSXR3eUtvSzBFLUtvRVRJbVk1dFU3LTQ0NDhQUG1ZZ01GSWptdFJVd2M4RE9VVUlrMmVoUjRzalVVR2VpWlRXeDBjRE40aGJjaDgyQlZwNGdtM2hRWTN0SUdxczlyQUVKLVQtY24zUnRxdkZqeXFCMzhHYVpweHphR3Jad0lVYVVRSDBqOTJPdlNLcXFGWC04dWVHWG16eXdCM2d6RWc?oc=5"
-  },
-  {
-    "id": "gl-q3r69",
-    "title": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity? - Renewable Energy World",
-    "summary": "Renewable energy is getting cheaper. Why doesn’t that always mean cheaper electricity?  Renewable Energy World",
-    "source": "Google News Global",
-    "timestamp": "2026-12-22T11:01:11.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWtVMFFjTlNJVTBBNm9VcHA3bWdJVk42d0FMbWJoZ0pTcW9uM1dUa2QtTXZfal9oWTFmSTNrTUlFZHBYd2dFeGpMYmRReUg2QkVUbF91VHBIaURnUXYwS2tRYXNkX2VmcC1KWV9SaXNrVUZTS0g3MERnNWdrcUFmZk9wZTdWLU8yR2N0Mkw4VjB2WEhfX0lOQ0M3RUUyMmhZVkctWXVzV3RuNW9NaFRMMDQxYVg3c19EMmZ3b29wVWJON1JLaUhlZ0pWRmFGVC1YTFZV?oc=5"
   }
 ]
