@@ -39,7 +39,7 @@
     },
     {
       "name": "Nuclear",
-      "value": 18.5,
+      "value": 18.6,
       "color": "#a855f7"
     },
     {
@@ -49,12 +49,12 @@
     },
     {
       "name": "Wind",
-      "value": 10.7,
+      "value": 10.1,
       "color": "#22c55e"
     },
     {
       "name": "Solar",
-      "value": 6.6,
+      "value": 7.1,
       "color": "#eab308"
     },
     {
