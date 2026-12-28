@@ -2,7 +2,7 @@
   "india": [
     {
       "name": "Coal",
-      "value": 57.9,
+      "value": 57.6,
       "color": "#7f1d1d"
     },
     {
@@ -12,7 +12,7 @@
     },
     {
       "name": "Wind",
-      "value": 9.9,
+      "value": 10.3,
       "color": "#22c55e"
     },
     {
@@ -34,7 +34,7 @@
   "us": [
     {
       "name": "Gas",
-      "value": 42.1,
+      "value": 42.3,
       "color": "#ea580c"
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "name": "Coal",
-      "value": 16.1,
+      "value": 16.2,
       "color": "#7f1d1d"
     },
     {
       "name": "Wind",
-      "value": 10.4,
+      "value": 10.2,
       "color": "#22c55e"
     },
     {
