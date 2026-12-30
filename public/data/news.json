@@ -1,6 +1,6 @@
 [
   {
-    "id": "in-7ote1",
+    "id": "in-0rwo6",
     "title": "Mint Explainer | Key changes in the railways amendment bill",
     "summary": "The legislation provides a technology neutral framework for high-speed rail and other emerging transport systems, expands Railways’ infrastructure financing powers and introduces stricter penalties fo...",
     "source": "LiveMint",
@@ -10,7 +10,7 @@
     "link": "https://www.livemint.com/industry/railways-amendment-bill-six-key-changes-from-bullet-train-technology-to-tougher-passenger-safety-rules-11798517617859.html"
   },
   {
-    "id": "in-hsxmi",
+    "id": "in-cylub",
     "title": "Built at a cost of  ₹708 crore, 18 UDAN airports do not have scheduled flights, 191 routes discontinued: Government",
     "summary": "Parliament was told that 18 of 97 aerodromes developed under UDAN have no scheduled flights, despite total expenditure of  ₹707.91 crore. The government said 191 routes were discontinued after viabili...",
     "source": "LiveMint",
@@ -20,7 +20,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/built-at-a-cost-of-rs-708-crore-18-udan-airports-do-not-have-scheduled-flights-191-routes-discontinued-government-11798519780140.html"
   },
   {
-    "id": "in-nxipa",
+    "id": "in-9p3px",
     "title": "Amid recent AI-powered attacks, finance ministry asks public sector banks to review cybersecurity preparedness",
     "summary": "The Finance Ministry has asked public sector banks to review their cybersecurity preparedness amid a spate of reported breaches. The move comes as the RBI flags rising cyber threats, including AI-enab...",
     "source": "LiveMint",
@@ -30,57 +30,37 @@
     "link": "https://www.livemint.com/industry/banking/amid-recent-ai-powered-attacks-finance-ministry-asks-public-sector-banks-to-review-cybersecurity-preparedness-11798511120800.html"
   },
   {
-    "id": "in-4tl94",
-    "title": "Govt weighs  ₹1,400 crore wind turbine component push",
-    "summary": "Wind power generation and indigenization of components have been a key target of the government for reducing import dependence in its energy transition journey.",
-    "source": "LiveMint",
-    "timestamp": "2026-12-28T08:46:51.000Z",
-    "region": "India",
-    "category": "Renewable",
-    "link": "https://www.livemint.com/industry/energy/centre-weighs-rs-1400-crore-incentive-scheme-for-wind-turbine-component-11798428365625.html"
-  },
-  {
-    "id": "in-jguwg",
-    "title": "Mint Explainer: Winter power demand is defying seasonal trends. What’s driving the rise?",
-    "summary": "Lower reservoir levels have pushed farmers to rely more on groundwater pumps for Rabi crops, lifting agricultural power consumption. Strong manufacturing activity, rising industrial output and winter...",
-    "source": "LiveMint",
-    "timestamp": "2026-12-28T07:29:39.000Z",
-    "region": "India",
-    "category": "Grid",
-    "link": "https://www.livemint.com/industry/india-winter-power-demand-rise-farm-industrial-consumption-11798436542133.html"
-  },
-  {
-    "id": "us-wnge2",
-    "title": "The Trump administration has taken 6 actions on the U.S. power grid - qz.com",
-    "summary": "The Trump administration has taken 6 actions on the U.S. power grid  qz.com",
+    "id": "us-osf6d",
+    "title": "Power Grid Warning: US Keeps Ageing Power Plants Running as Rising Demand Puts Electricity Supply Under Pressure - International Business Times UK",
+    "summary": "Power Grid Warning: US Keeps Ageing Power Plants Running as Rising Demand Puts Electricity Supply Under Pressure  International Business Times UK",
     "source": "Google News US",
-    "timestamp": "2026-12-29T21:51:58.000Z",
+    "timestamp": "2026-12-30T07:18:38.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzQzdXZJWEpGZmxzN0RRcWpEa0Znczd2WnhqQjBNOHd1ZjBTOV9fNG5RUzlOeFZRYmV0S1oxSDBUZl9EeURyWlVFR2pHMVk2RktERTdQcnhHRkJhSk5IUUhOaXQ2Zlc4MVhHSVJwN3FpWWlKS1FHVDktNGFLNmVMYg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQXgySmlDcUhfbE12RUtIbUM1U2NyWWk2T1MxS0pzQjU1bkpwbkV1eU9qR1hMaWV5ZUIwMV9QYXFFVzFWUktUMkEtclNjcl9oaTBENlN4bmdKa2dNamNneHBuVl9zZ1JiaTVWWExDUm1ERUc3SVVjZFM1RldMU3JCY1dQU0lRZnc?oc=5"
   },
   {
-    "id": "us-6a6ya",
-    "title": "Power Grid Emergency Declared Across 5 US States as Officials Race to Prevent Blackouts - Yahoo",
-    "summary": "Power Grid Emergency Declared Across 5 US States as Officials Race to Prevent Blackouts  Yahoo",
+    "id": "us-o71z3",
+    "title": "Will the power grid emergency raise my electric bill? Possibly, but the cost isn't known yet - Nacionale",
+    "summary": "Will the power grid emergency raise my electric bill? Possibly, but the cost isn't known yet  Nacionale",
     "source": "Google News US",
-    "timestamp": "2026-12-29T19:18:08.000Z",
+    "timestamp": "2026-12-30T03:46:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnBuUFNaa3RMVzVrZER4bUM2Q0xtZWpiV1pKU0Q3MUZ6Y2pHSGhCTjBiLUJTVEtzYm1LNHpFMXA1RURUQVZYbkhBNnB1cVhpT1cxVjVXMXpxUkNtb3JDRzE3el9FS0g0RDBmT2dXQ1FwMXJvcnh5SWxtaUI3bXByOGNvbkt3OG9NV1RDSEJZSEx0LWFs?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVNXVVB3V1dpaGZGdU1YRXF0TXI3eDFYOHpYQWg5M0JFZTV4VGk1RnJFbHo1NHhmSENuelNLZUZGd1Ita2w1MzA1bDlrR0tCMkpwVDFxR3I2SEZiWUNsTTlUTEFiQkZsSHpXb1pyLXpjVmxQZk0zOTdzQTNqRzlTRnBJQlV2WkpleHZzUHdlejlMaDBhaC1pZFNkT2x6N01hckNRcFZzMkdyRGhRMGJZ?oc=5"
   },
   {
-    "id": "us-9t7cn",
-    "title": "The Trillion-Dollar Race to Fix the World's Power Grids - Crude Oil Prices Today | OilPrice.com",
-    "summary": "The Trillion-Dollar Race to Fix the World's Power Grids  Crude Oil Prices Today | OilPrice.com",
+    "id": "us-v7iwc",
+    "title": "Is there a power grid emergency in 5 states? Coal plants kept on standby, no blackouts ordered - Nacionale",
+    "summary": "Is there a power grid emergency in 5 states? Coal plants kept on standby, no blackouts ordered  Nacionale",
     "source": "Google News US",
-    "timestamp": "2026-12-29T18:00:00.000Z",
+    "timestamp": "2026-12-29T23:48:04.000Z",
     "region": "US",
     "category": "Fossil",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTm9MamR1NER1LXUtQk1VcGdTV1YzVHVQeG9UektFUERxb0FwQ21nWW9IbDJSVnNoVFhMOVZ1dHdIS0hGU2ZHWktUOU5mS3l6V0Y0dHM2ZlFYMHVuc29NeDl6REREdExMcXhrQ1dVUmN4ZS1MaFAteXNNa0JEcC1hV2x6bS10MnFOZjVaaGIwUWwtbG90VkFBcUlNN3g4ckFzcW4xVtIBqgFBVV95cUxNUnJDTVB0aUZCbHptamZ0aWJuWndIbC1ERmhYNzd6d1ozV3dBX1ZESWkzbWVzZVhiYkVscWtEM0VjLU1YbnprX0RwbWpJNV9Xand2LUhucHZfODI5Z0VnNGY5bTRRSmFiQ1VWY3pVR3VPeUdKejh1Q1h5YzJSSVV6NXNDaUtCMHZFNDJZTVJGcmFIX2NFWDdwMlF1eXhaMlAwRjRSMlo0akFiUQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaDhKRW1MYVE3NDNsTnV6aV9LSHIyZFdPNHRiWGlSWm44U19tcVMzYksyRFl1SVBYeF9jVUNCeVI4SUgxMy1NODhTb0lHV0tWamFoUEpNOHJ4d0QtTnhzRmI4bS1jbU82VGpqUjZtcmVxVklvM3V6ZERQSVNaVzhBa0xQcU10M25zeHV0V2FhR1A2WWZ2bUlHdjQ4b29VNlA2VVhVdUJnUEdBams?oc=5"
   },
   {
-    "id": "gl-xoy8h",
+    "id": "gl-ribhq",
     "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
     "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
     "source": "Google News Global",
@@ -90,7 +70,7 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
   },
   {
-    "id": "gl-dy9fq",
+    "id": "gl-6yxru",
     "title": "The hidden supply chain challenges facing the energy sector - Renewable Energy World",
     "summary": "The hidden supply chain challenges facing the energy sector  Renewable Energy World",
     "source": "Google News Global",
@@ -100,7 +80,7 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWx1QVJ4VjhlbFJQYlIxSU84cnctWkZVcno1TExySk5iZ0d0cDZSdk1EdW5HVFJ0a3lNMmxhTnVxTFFLVV92UlpzRjNZRGh4bWdUaHhrekNUVkU0TFJSc1RKLWlqdG9yTEFRei01ek1QUV9UbHNMY0hOMlRqN0NfTWsyRjdzNlVsSVVLQjFwSkFhWU9KeHpJVjI5MUo1ajZSb0NwX1JMb1VLMlliMXRtQmwzNA?oc=5"
   },
   {
-    "id": "gl-71kx6",
+    "id": "gl-36ckc",
     "title": "World economic growth weathering an energy storm - China Daily",
     "summary": "World economic growth weathering an energy storm  China Daily",
     "source": "Google News Global",
