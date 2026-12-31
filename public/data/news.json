@@ -1,7 +1,27 @@
 [
   {
-    "id": "in-f79b9",
-    "title": "ICICI Bank outage today: Customers report iMobile app issues- What happened on December 31?",
+    "id": "in-3gsqo",
+    "title": "US copper tariffs may raise costs for Indian manufacturers, unsettle supply chains",
+    "summary": "India's exposure is primarily indirect, through global price volatility, with higher copper costs potentially raising expenses for infrastructure, renewable energy, data centres and semiconductor inve...",
+    "source": "LiveMint",
+    "timestamp": "2026-12-31T13:34:13.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/manufacturing/us-copper-tariffs-may-raise-costs-for-indian-manufacturers-unsettle-supply-chains-11798706975153.html"
+  },
+  {
+    "id": "in-ccviq",
+    "title": "India’s first hydrogen train set for Delhi entry after Sonipat trials; CRS clearance awaited",
+    "summary": "Once approved, the 2,400-kW train, currently restricted to an 89-km stretch in Haryana between Jind and Sonipat, will be extended all the way to Delhi.",
+    "source": "LiveMint",
+    "timestamp": "2026-12-31T12:33:48.000Z",
+    "region": "India",
+    "category": "Renewable",
+    "link": "https://www.livemint.com/industry/infrastructure/indias-first-hydrogen-train-set-for-delhi-entry-after-sonipat-trials-crs-clearance-awaited-11798719062103.html"
+  },
+  {
+    "id": "in-9alfw",
+    "title": "ICICI Bank outage today: Customers report iMobile app issues- What happened on Dec 31? Bank responds",
     "summary": "ICICI Bank customers report iMobile app login errors, balance display issues and online banking disruptions as Downdetector records a surge in complaints.",
     "source": "LiveMint",
     "timestamp": "2026-12-31T10:30:40.000Z",
@@ -10,7 +30,7 @@
     "link": "https://www.livemint.com/industry/banking/icici-bank-outage-today-customers-report-imobile-app-issues-what-happened-on-december-31-11798712523652.html"
   },
   {
-    "id": "in-lomhr",
+    "id": "in-0ierb",
     "title": "Mint Explainer | What do the new solar cell rules mean for projects, tariffs and exports",
     "summary": "Approved list of models and manufacturers (ALMM-II) for solar cells takes effect on 1 January. The mandate will extend the government's localization push beyond solar modules to cells, a key component...",
     "source": "LiveMint",
@@ -20,47 +40,37 @@
     "link": "https://www.livemint.com/industry/solar-industry-india-localisation-norms-solar-cells-china-imports-11798696919876.html"
   },
   {
-    "id": "us-s6ob7",
-    "title": "US power grid emergency declared in five states to prevent winter blackouts - India News Network",
-    "summary": "US power grid emergency declared in five states to prevent winter blackouts  India News Network",
+    "id": "us-gh1op",
+    "title": "AI Power Boom Revives Natural Gas as Infrastructure Bet - EnergyNow.com",
+    "summary": "AI Power Boom Revives Natural Gas as Infrastructure Bet  EnergyNow.com",
     "source": "Google News US",
-    "timestamp": "2026-12-31T05:57:51.000Z",
+    "timestamp": "2026-12-31T15:42:10.000Z",
+    "region": "US",
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0tSMm96OW5sMFBibjFHdFdKWTlJRzQtdE5seGFtNmFhaWUtNS1Tc1J2ZHVZVU5NZC1KbGsydk81WEVMUDQyejZwdjVtTEpjdWhQcENqZURlcTFYT09mZjdiMUo0aWJJQmdFRi1nM3JkR2t6VFRIX25OWVVCR210Qjd0YWNER19fNDlERUVEcw?oc=5"
+  },
+  {
+    "id": "us-04obh",
+    "title": "2026’s biggest power play - The Verge",
+    "summary": "2026’s biggest power play  The Verge",
+    "source": "Google News US",
+    "timestamp": "2026-12-31T12:00:00.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEVYR3B3NEpTN3R2RmJxNU56cVY5VlRjanUxY2tndlN4OHN4RWk5SlJxZFRmVXczWEE0MF95UmJCZU9LdkJJWXdLQWM5R1NLTnI4ZkNXTW10M1pxeHJ6S3JfY3N4N1FtU2kxYzdYczBvTm1XTkc5SndiT3JMS04zclduZHo4cHhpeWVsVnFYUGtKS3ZIRjhGZUNueDFFZmRkZTVxZFlzSE9jcV83MWRjdzVHV3Q?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUxQQ3BNcGRhajNKVGl6Tm9CblBaa1JwOXBhTHA2VXJhQTIzNk51ckRmNVIzT1hINTNMOGE4Tkx1Z1FTeV83SEw0QWNRY2ctRlFkS1NXd3lucFc2cFd6MnZ1NF9sdzhQMmZnODhrQy1jN2IzSVdNZEZpZTNvOVpscC1GZTBpM0VVTkVNbE1xNHN3eDhvT2pZNE1B?oc=5"
   },
   {
-    "id": "us-lfnus",
-    "title": "Distributed energy resources shape critical power grid infrastructure - ET Datacenters",
-    "summary": "Distributed energy resources shape critical power grid infrastructure  ET Datacenters",
+    "id": "us-fuf3n",
+    "title": "COMMENTARY: The year security trumped climate in the energy transition - Reuters",
+    "summary": "COMMENTARY: The year security trumped climate in the energy transition  Reuters",
     "source": "Google News US",
-    "timestamp": "2026-12-31T03:44:54.000Z",
+    "timestamp": "2026-12-31T11:02:23.000Z",
     "region": "US",
     "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN1RpbFdaYXFrVGhRb0RJSkI1T3A3NHNMa3NweUp4aWktTXBYbDRwOTJuWjlQbGt1V1ZLRERIbkV6OHdGRVk5U3otRnBoT1FTb3lSRkJxWGd3WkNadklILVpGd080ODdzazljbFotelBEMGtFVUd1dl9fSDFwNHRxeGk5ZWNuaU9UbkhoWjJzdF9rMDlfN2hGQ2owdDAwSGZINGhLc0d4OGZhQnNMOVM1aGxIbHZtN2ZRbW5FUWYwaE9aZGJ1N3Roc3paN2JYNzloLW82WUJrSVA1ajZ6MTFZUHZjLTEySF9FQTVweXBRYUtGNG81cXfSAfsBQVVfeXFMTUhKSjdqZHFJLVlHQ0wtNlJLNld4ckVtdFhxNjZYX2hEWW14NkQ1T0k5M2dVTENsaEZOZnNxTDhibDJhYUdJRll0bHdaN19hb3Y3NG0tUE9KdENfLUdjeVJpNnA4TEw0WE9wUXlMRVI1NmtNVXJjNHdwMWxLUW5zNHJ1WmVIeEtLeWEtUHA4bEFmUm1raER3Wmh0Q0xzZjlpVk80am12dHRPSnQwV3RYckoxaEtSVVRMbVNGOWFiWGdDWXRSSC1sUEpVX01CNzM0UXhCYUtmbzdKVEdENEl1ejFPNkVIYUllSG85YWJyQ1ZfX3d0Uzd3UjZHN2s?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVBNUkg4ME9uV3RZWVh2MXQwWmVnekY5czctbkZyWXRfQWFQb3o4VXZwN3loNnEwUUlnb3NVdjVqRFdySHJuTXAzYkd3MC1xX3pldnU4MUh0ZngzZm5LYjBkZ1dab3M0NEswZHRoaTFkREN6cmRVZndzajFybFNBcEFCR1FOTk55LUtGVENQNGtLV1k2d203ZERudG1QazhMc1FheXRELUVOUW1yWlI2NHBlYXAyZmc?oc=5"
   },
   {
-    "id": "us-srok9",
-    "title": "Is NC's power grid at risk this winter? What the DOE orders mean - The Asheville Citizen Times",
-    "summary": "Is NC's power grid at risk this winter? What the DOE orders mean  The Asheville Citizen Times",
-    "source": "Google News US",
-    "timestamp": "2026-12-30T21:52:00.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2JkOVZWbGNONTBqa3RUU1ZWS1VkQUZGdmVvcl9TdENjd0hkSUZ3emxyOG0yOXpMckhIUUJjbC1Wamg4UjFLeEdxYnlQbHcxem9vdjVMWmw0UVBhbzBmMzA4dF8tOV92S0pxV0RNcnFZN3ZhdmVJWkk1X3AtNWdaWjFRQ0Zkd3U3V1ZnV3c0NFMwZmxCVDlkVmdCQkJiaXNiOFRqWDg2SEp4djF5MUh5X0E0OXl6TnkwOGpxSEVsbW1LLW13T3E3VEZmcDk?oc=5"
-  },
-  {
-    "id": "gl-bxqwx",
-    "title": "India becomes World’s third-largest renewable energy capacity holder: Pralhad Joshi - DD News",
-    "summary": "India becomes World’s third-largest renewable energy capacity holder: Pralhad Joshi  DD News",
-    "source": "Google News Global",
-    "timestamp": "2026-12-30T18:32:10.000Z",
-    "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVy1JYWJIalpkSV8tUlBSUHN6Z0JSQWpQTm85YXRhaDVTcUQ2TWJYYmc3VkJqQkN0ODZ6amMtRnoyTnh4RW1JVDZTV055WnhRRm4zd0EyVzNXMXRPREtsbDB0aW9PbHZNM3dmZXQ2WHVCTVpDTDMtZ0hQb1pPYlRvUVdETnJuUHhFZWZmbUtqTGd0a2Z3eWNoUEI0cHhBV2dySHdGZ2xzc08tU00?oc=5"
-  },
-  {
-    "id": "gl-s92ck",
+    "id": "gl-crl5o",
     "title": "Bharat crosses 300 GW non-fossil energy capacity milestone in 2026; Renewable power capacity reaches 309.70 GW - Organiser",
     "summary": "Bharat crosses 300 GW non-fossil energy capacity milestone in 2026; Renewable power capacity reaches 309.70 GW  Organiser",
     "source": "Google News Global",
@@ -70,13 +80,23 @@
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR2NZY2lZOWlpYWZ6bmhnS1RoTm4wLUtiMU5Bd2N3eHJvQjhvN1ZoTXJ3R0NfWFFLYzNaemxRTE9TRXp3VGhjOTFCckgzNnVYVE5QWTVFSm1zM0huczlmc1hObFhLS2xfWUZhcjd4Z1hMWE5URUhOWVVnaFBKbXlQNzd5S053aHZRZTJQY2dKWGd5U1pXNEtqZ0FDamxBNDZxbEY0d3FOaTVkVU9PUjNsaGg1VEJXZ0w2R05XZG9MamxQZThlWHBoOWthQlVmYW5EVFdzU0lqVmRyMTRVV01DdUZDdGlicnR5aWRpVHVB0gHzAUFVX3lxTE1fajYzc1JLb0poUzNwZ2l2NERSSW1jN3lDX3B0ZnVNYjhSRU5lcWZlZzJMM0hsU1VDRDBob2Q0aDFDZHZCS3VUakV6Um9WdXlWeFZSbDV1YVVRUTNfaXlmMEFOSVhKU2pEZHloeEhGR1k0dGZiYzhwYjdHSGVtOHZjS3VYLV85bWJGaU1HSGhwRTJhQ3lBdFBoLXBsRGczOWhXSldtUjlIRXM3bjg1cGlnS3ZXRWg4YzZZTmJNZUpTaENIQjdxTlJtbFBDT2tVMjEzMGFBS1U2dXpaMXFaakxXS2d6SmVpUzZMXzRVRy1fQTZqRQ?oc=5"
   },
   {
-    "id": "gl-g5a8p",
-    "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
-    "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
+    "id": "gl-y1tlp",
+    "title": "World economic growth weathering an energy storm - China Daily",
+    "summary": "World economic growth weathering an energy storm  China Daily",
     "source": "Google News Global",
-    "timestamp": "2026-12-29T13:01:12.000Z",
+    "timestamp": "2026-12-29T01:35:21.000Z",
     "region": "Globe",
-    "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
+    "category": "Grid",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aWjZNQ0wyNmNZZUhlZlZhY1pBV18yTEpGSlUxTUdVX1VrWlZrUDd0Mm9XZjRFWVNJZkNmRkpmS1p0T203c0w1dmg5WjFhRHRzc2t2VWtabW9FeGd0LUJRbF9kUk9nTnJ1Q0FOa3VVZGkxYU12SVZ6cFBvT3VmQQ?oc=5"
+  },
+  {
+    "id": "gl-qkljz",
+    "title": "The 10 Biggest Energy Stories of 2026 - Crude Oil Prices Today | OilPrice.com",
+    "summary": "The 10 Biggest Energy Stories of 2026  Crude Oil Prices Today | OilPrice.com",
+    "source": "Google News Global",
+    "timestamp": "2026-12-28T15:00:00.000Z",
+    "region": "Globe",
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDFSalB4SzVybjdLSFctUW9wMm00cndrT0xySnFIczI3dmszRmExbEhQa1RNcHhwUzFJbVQ5VjlGZ0l2YzRHMXVWSUZ6RFhMRDA4UWVhZDFFTTc4djZHVENfM0kwVThYSE5sRUptZXFrYmtncWhFcWh2LTktUlFBNXBfN0c1WXU3dHdFSVVB0gGTAUFVX3lxTE1zR0lsU2Y0VzByUk5udlpnRXN5cFh5TTNlY0gxUlFZMkhMczAzdnBOaHU4UG56TmpvdFlPdjdwQjJIdXFWNWlBSlF1Sk9KbkY4VlpLSmx0LXRXVVg5TmVQeVJZMUEyeHpEM1FCOVNwSVFPRklMcGU2NHQ5bEpuTHd4a29ncW1KbVJzcXRIR3FSOUtPaw?oc=5"
   }
 ]
