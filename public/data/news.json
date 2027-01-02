@@ -1,6 +1,6 @@
 [
   {
-    "id": "in-47jfs",
+    "id": "in-aiyen",
     "title": "Battery storage tariffs may shoot up amid war, China constraints",
     "summary": "The price rebound exposes projects bid at aggressive tariffs without firm battery-supply arrangements to procurement-price and currency risks.",
     "source": "LiveMint",
@@ -10,7 +10,7 @@
     "link": "https://www.livemint.com/industry/energy/bess-costs-tariffs-battery-pack-prices-rise-supply-constraints-11798778813429.html"
   },
   {
-    "id": "in-e1ytj",
+    "id": "in-qt0ld",
     "title": "US copper tariffs may raise costs for Indian manufacturers, unsettle supply chains",
     "summary": "India's exposure is primarily indirect, through global price volatility, with higher copper costs potentially raising expenses for infrastructure, renewable energy, data centres and semiconductor inve...",
     "source": "LiveMint",
@@ -20,7 +20,7 @@
     "link": "https://www.livemint.com/industry/manufacturing/us-copper-tariffs-may-raise-costs-for-indian-manufacturers-unsettle-supply-chains-11798706975153.html"
   },
   {
-    "id": "in-2wc4s",
+    "id": "in-736oy",
     "title": "India’s first hydrogen train set for Delhi entry after Sonipat trials; CRS clearance awaited",
     "summary": "Once approved, the 2,400-kW train, currently restricted to an 89-km stretch in Haryana between Jind and Sonipat, will be extended all the way to Delhi.",
     "source": "LiveMint",
@@ -30,7 +30,7 @@
     "link": "https://www.livemint.com/industry/infrastructure/indias-first-hydrogen-train-set-for-delhi-entry-after-sonipat-trials-crs-clearance-awaited-11798719062103.html"
   },
   {
-    "id": "in-93d65",
+    "id": "in-che01",
     "title": "ICICI Bank outage today: Customers report iMobile app issues- What happened on Dec 31? Bank responds",
     "summary": "ICICI Bank customers report iMobile app login errors, balance display issues and online banking disruptions as Downdetector records a surge in complaints.",
     "source": "LiveMint",
@@ -40,7 +40,7 @@
     "link": "https://www.livemint.com/industry/banking/icici-bank-outage-today-customers-report-imobile-app-issues-what-happened-on-december-31-11798712523652.html"
   },
   {
-    "id": "in-dzgb5",
+    "id": "in-bzo88",
     "title": "Mint Explainer | What do the new solar cell rules mean for projects, tariffs and exports",
     "summary": "Approved list of models and manufacturers (ALMM-II) for solar cells takes effect on 1 January. The mandate will extend the government's localization push beyond solar modules to cells, a key component...",
     "source": "LiveMint",
@@ -50,17 +50,27 @@
     "link": "https://www.livemint.com/industry/solar-industry-india-localisation-norms-solar-cells-china-imports-11798696919876.html"
   },
   {
-    "id": "us-ie7f1",
-    "title": "Lawmakers push back as National Grid plans 2028 rate hike bid - WRGB",
-    "summary": "Lawmakers push back as National Grid plans 2028 rate hike bid  WRGB",
+    "id": "us-sspfu",
+    "title": "Rivers powered America's early electric grid before soaring demand helped coal take over - Yahoo",
+    "summary": "Rivers powered America's early electric grid before soaring demand helped coal take over  Yahoo",
     "source": "Google News US",
-    "timestamp": "2027-01-02T11:34:48.000Z",
+    "timestamp": "2027-01-02T15:00:00.000Z",
     "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObUlsdHZJakFiS21sUGxMVnZ0U1AwRVJRT2daU0VPUVI3cHNaRWVTSlBvNEJGODY2bzh3cV9yVnFmNEdpVG9fak42SWFLNnl4OFlzdHlnTUl3Q2wzeEhPZ1hrQlBPX2NWT3pJUFRQNTM4SFF5d090TE1wMlFKdk1yQWdpenFUZmJncWRFYTFWUnM3LWhWRTNMN1pjc3ZBazhlZUkxeUtzXzU1ak84dU8tN25PQzZkRGktS3lWRU5nSUlGeS1EbGEtcWVMQmJJdDRRWFkzVURxM1ZPYmtnYllwM19fWjhhblFhYmNycm1pdFo?oc=5"
+    "category": "Fossil",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLUtsRlhmQ0hfMnpzZXNLYW0tMWF5VzlDVUJSTUV2cGs4Q1IyLUFtQUVISzAzeE5SemVQWXB6YkJMSm1mdTI5emVXRVlmal91dkxub2F6UEQzV1BmaVhfcFdNUk5qaWk1aEhCZDBJbHNyVnlYWHhzVktVNm1MUnUtWFVpcVd4VGNhZi1xd2l6bXBLbHJpRm5v?oc=5"
   },
   {
-    "id": "us-1yms8",
+    "id": "us-8b2bq",
+    "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
+    "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy  EnergyNow.com",
+    "source": "Google News US",
+    "timestamp": "2027-01-02T14:00:37.000Z",
+    "region": "US",
+    "category": "Renewable",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5"
+  },
+  {
+    "id": "us-9nzf4",
     "title": "Balcony solar panels offer a new way to cut utility bills - PBS",
     "summary": "Balcony solar panels offer a new way to cut utility bills  PBS",
     "source": "Google News US",
@@ -70,17 +80,7 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUtGZ1BOc0hET3FUTGN2dzRLbjZyalBfeWRpaEViT092eEx6SUdwdVhMdEM4aGFwT0RQQl85VDJaMGwwbk5jb0FRY0tuU3VHSkhDaF9ESmhrb0xKekNxdi1reTZfcmJJZWt4WjZfZHJyNWczLUJMNkU0ekE1YWN4eGJEeGtwaG9lX1FlLUlsajdOcGJWakE?oc=5"
   },
   {
-    "id": "us-8t7xb",
-    "title": "'I'm just scared': Virginia family's power payment is up $91 a month as data centers strain the grid - Fortune",
-    "summary": "'I'm just scared': Virginia family's power payment is up $91 a month as data centers strain the grid  Fortune",
-    "source": "Google News US",
-    "timestamp": "2027-01-01T15:38:00.000Z",
-    "region": "US",
-    "category": "Grid",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vRmxmV3ZUeGhYeW9nek1YbzJLdHF1emFleFBIQ1FBZ2dmUnRDbXNLY09ycUtkWlZ6akJ3VnFoWXZ4V1FqRnJ3Rkl1dWFTblRVRUF0bUhDbnp6T21tT0xmbC16ei1OdXNneXMyd3pfN3gyc09Tc1JxV09FNA?oc=5"
-  },
-  {
-    "id": "gl-dyml5",
+    "id": "gl-skj63",
     "title": "Oman Inaugurates 327 MW Wind And Solar Projects With RO 110 Million Investment - SolarQuarter",
     "summary": "Oman Inaugurates 327 MW Wind And Solar Projects With RO 110 Million Investment  SolarQuarter",
     "source": "Google News Global",
@@ -90,7 +90,7 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzdfaXhOZFNFdi1VUWpZMnNaM0ZlSEd1dG9uRklhY01DRDdPejhNQ24zNzNfeUNCVHJXQk00X1F3NmVuai1IVExqRjB6QWN1bjdZaUt1X2hfUDZKNV9zbGg2dkx4U2d1TVA3VGFIUkxhSmplOTM0WE82NXVldXJuSE5HQmJvbmFaWFNFVWRLOWpWd3FKLTk0VVFLV1B5ZzN5djdPdEVudmcyMWVyR0w4b19SX2JiZw?oc=5"
   },
   {
-    "id": "gl-jxiqw",
+    "id": "gl-3694f",
     "title": "IEA Projects Global Renewable Energy Capacity To Reach 9,700 GW By 2030, Missing COP28 Tripling Target - SolarQuarter",
     "summary": "IEA Projects Global Renewable Energy Capacity To Reach 9,700 GW By 2030, Missing COP28 Tripling Target  SolarQuarter",
     "source": "Google News Global",
@@ -100,13 +100,13 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTHd6a3ZCdGJSamxTRWpLX2FZck5nUnlsYXA1d0QwOXE3aFhiX2tNaDFxdnZFOEhYSkY5elNpWlJEUW03cVRKWU9pdC1MRktWaWVtbGN3MElCS2oyb016UmV4OUZpcmJKNW8zcUhVRHlMbkhNRjE5WW4wTGQwR0c0RG5kdGkzaFZUZ2NwQS1tV2YyQzJxOGU2dUE1dVBqTExLdk5qd01JY2tZVjJLa0Zia0dnSXpENU9PdGoyVk1RdTJjd3Y0NnY4Ukt5SGFGQWVKZUlj?oc=5"
   },
   {
-    "id": "gl-0jy31",
-    "title": "GSU Adds 80 MW of Solar Capacity Across Four African Countries Through Six Projects in 2026 - SolarQuarter",
-    "summary": "GSU Adds 80 MW of Solar Capacity Across Four African Countries Through Six Projects in 2026  SolarQuarter",
+    "id": "gl-sg2av",
+    "title": "India Adds Record 51.69 GW Renewable Energy Capacity in 2026, Takes Non-Fossil Capacity to 318.48 GW - MNRE - SolarQuarter",
+    "summary": "India Adds Record 51.69 GW Renewable Energy Capacity in 2026, Takes Non-Fossil Capacity to 318.48 GW - MNRE  SolarQuarter",
     "source": "Google News Global",
-    "timestamp": "2027-01-02T07:21:04.000Z",
+    "timestamp": "2027-01-02T07:09:19.000Z",
     "region": "Globe",
     "category": "Renewable",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaUdINWpiSk9odm8yQ2c5cUdUWGlBWHV1LWZLOFhNSEdiVkNGOUUyNndPYm1aZnBOMk5VX0c4ZkVfSndEZUQ1MzJkMjU2YV83WDNWWjhaRWpsdy1NT2lCR1dCQWxNNEUtc25fVWU2M2IzbnJRWUpyOEhtWW14NDB0cExlbnVhNTVxa2VFbkQtS1RRWXdodVU3eGw5TXdjSDJtSk1pMVBPVHpIcWlHTFpCaWE4c2xpRWxFUDcwZ1NqbUNGX0VhVnZF?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN3RuUjJ3VzVRSE5DT09ZZjg5YVpLTGdBQkZjSDRFakk1UVduR08wdWhSTnh3RnlFWW1mZmgyOWhFQi1RbjFuNlhwLUdPTmJlSEtPRlVRdldkZWlKNHlja2szemJxZk9zMEVVSFJXQmRpb01BaGhkejdCNWF6YS1lLTcwa01LSmhqVmFVNTdsb2ZlRC0tZUNDU3FHbmVRTmVONGxXWThsblk4Y2RQRV9vU2Z5aTBzRzAwQ0FDN3R4RmdIbmROX1hLamhqWFVSdm1vOEZ1VzVubFY?oc=5"
   }
 ]
